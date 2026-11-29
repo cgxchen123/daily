@@ -219,7 +219,7 @@ class SafeJsonTests(unittest.TestCase):
 
     def test_invalid_utf8(self):
         with self.assertRaises(InputRejected):
-            parse_untrusted_json(b'{"name":"\\xff"}')
+            parse_untrusted_json(b'{"name":"' + bytes([0xFF]) + b'"}')
 
 
 if __name__ == "__main__":
