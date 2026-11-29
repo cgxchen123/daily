@@ -1,3 +1,7 @@
+## 2026-10-28
+
+- [接收不可信 JSON 前，先限制体积和嵌套深度](2026/10-October/security/2026-10-28-bound-untrusted-json-size-depth.md) — security
+
 ## 2026-10-27
 
 - [AI 工具调用先做离线回放：用 JSONL 回归适配器](2026/10-October/ai-tools/2026-10-27-ai-tool-call-offline-replay.md) — ai-tools
