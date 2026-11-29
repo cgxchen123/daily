@@ -127,6 +127,7 @@
 
 ## Git / GitHub
 
+- 2026-10-29 — [rebase 后别只看最终 diff：用 git range-diff 审查提交序列](2026/10-October/git-github/2026-10-29-git-range-diff-review-rebased-series.md)
 - 2026-10-15 — [提交前先看清改了什么：用 Git diff 降低误提交](2026/10-October/git-github/2026-10-15-review-staged-diff.md)
 - 2026-10-08 — [github actions permission auditor](2026/10-October/git-github/2026-10-08-github-actions-permission-auditor.md)
 - 2026-09-28 — [为关键目录设置代码所有者](2026/09-September/git-github/2026-09-28-为关键目录设置代码所有者.md)

@@ -1,3 +1,9 @@
+# 按日期索引
+
+## 2026-10-29
+
+- [rebase 后别只看最终 diff：用 git range-diff 审查提交序列](2026/10-October/git-github/2026-10-29-git-range-diff-review-rebased-series.md) — git-github
+
 ## 2026-10-28
 
 - [接收不可信 JSON 前，先限制体积和嵌套深度](2026/10-October/security/2026-10-28-bound-untrusted-json-size-depth.md) — security
@@ -9,8 +15,6 @@
 ## 2026-10-26
 
 - [批量重命名前先做计划：用 Python 预览冲突并回滚](2026/10-October/python/2026-10-26-python-safe-batch-rename.md) — python
-
-# 按日期索引
 
 ## 2026-10-25
 
