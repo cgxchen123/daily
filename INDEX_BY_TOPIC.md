@@ -205,6 +205,8 @@
 
 ## Open Source
 
+- 2026-10-30 — [别在源码目录里测发布包：用临时虚拟环境验证 wheel 安装](2026/10-October/open-source/2026-10-30-python-wheel-installed-smoke-test.md)
+- 2026-10-23 — [发布 Python wheel 前，先核对包内文件与 RECORD](2026/10-October/open-source/2026-10-23-python-wheel-record-auditor.md)
 - 2026-10-17 — [引入开源依赖前先做清单：版本、许可证与来源都要留证](2026/10-October/open-source/2026-10-17-dependency-inventory.md)
 - 2026-10-09 — [verify release sha256](2026/10-October/open-source/2026-10-09-verify-release-sha256.md)
 - 2026-09-30 — [检查开源发布包的许可证文件](2026/09-September/open-source/2026-09-30-检查开源发布包的许可证文件.md)
@@ -240,7 +242,7 @@
 - 2026-01-15 — [引入开源项目之前，先核对许可证和使用方式](2026/01-January/open-source/2026-01-15-read-license-before-adopting.md)
 - 2026-01-06 — [依赖版本要可复现：不要把安装结果交给运气](2026/01-January/open-source/2026-01-06-pin-dependencies.md)
 
-- 2026-10-23 — [发布 Python wheel 前，先核对包内文件与 RECORD](2026/10-October/open-source/2026-10-23-python-wheel-record-auditor.md)
+
 ## Engineering
 
 - 2026-10-24 — [Python 长任务如何优雅停机：完成当前任务，再从结果文件续跑](2026/10-October/engineering/2026-10-24-python-graceful-shutdown-batch-jobs.md)

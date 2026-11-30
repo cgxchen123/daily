@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：304
-- 最后更新：2026-11-29（最新归档文章日期：2026-10-29）
+- 总文章数：305
+- 最后更新：2026-11-30（最新归档文章日期：2026-10-30）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 42、ai-tools 37、security 36、git-github 36、automation 36、open-source 35、engineering 43、trends 39
+- 分类统计：python 42、ai-tools 37、security 36、git-github 36、automation 36、open-source 36、engineering 43、trends 39
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2026-10-29，共 302 个已覆盖自然日；现有文章文件 304 篇。当前仍缺 2026-10-30 至 2026-11-29 的 31 个自然日；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2026-10-30，共 303 个已覆盖自然日；现有文章文件 305 篇。当前仍缺 2026-10-31 至 2026-11-30 的 31 个自然日；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2026-10-30 — 别在源码目录里测发布包：用临时虚拟环境验证 wheel 安装](2026/10-October/open-source/2026-10-30-python-wheel-installed-smoke-test.md)
 - [2026-10-29 — rebase 后别只看最终 diff：用 git range-diff 审查提交序列](2026/10-October/git-github/2026-10-29-git-range-diff-review-rebased-series.md)
 - [2026-10-28 — 接收不可信 JSON 前，先限制体积和嵌套深度](2026/10-October/security/2026-10-28-bound-untrusted-json-size-depth.md)
 - [2026-10-27 — AI 工具调用先做离线回放：用 JSONL 回归适配器](2026/10-October/ai-tools/2026-10-27-ai-tool-call-offline-replay.md)

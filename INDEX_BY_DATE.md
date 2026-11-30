@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-10-30
+
+- [别在源码目录里测发布包：用临时虚拟环境验证 wheel 安装](2026/10-October/open-source/2026-10-30-python-wheel-installed-smoke-test.md) — open-source
+
 ## 2026-10-29
 
 - [rebase 后别只看最终 diff：用 git range-diff 审查提交序列](2026/10-October/git-github/2026-10-29-git-range-diff-review-rebased-series.md) — git-github
