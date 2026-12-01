@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-10-31
+
+- [故障发生后才开日志太晚：用有界事件缓冲区保留现场](2026/10-October/engineering/2026-10-31-bounded-event-buffer.md) — engineering
+
 ## 2026-10-30
 
 - [别在源码目录里测发布包：用临时虚拟环境验证 wheel 安装](2026/10-October/open-source/2026-10-30-python-wheel-installed-smoke-test.md) — open-source
