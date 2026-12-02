@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：306
-- 最后更新：2026-12-01（最新归档文章日期：2026-10-31）
+- 总文章数：307
+- 最后更新：2026-12-02（最新归档文章日期：2026-11-01）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 42、ai-tools 37、security 36、git-github 36、automation 36、open-source 36、engineering 44、trends 39
+- 分类统计：python 42、ai-tools 37、security 36、git-github 36、automation 36、open-source 36、engineering 44、trends 40
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2026-10-31，共 304 个已覆盖自然日；现有文章文件 306 篇。当前仍缺 2026-11-01 至 2026-12-01 的 31 个自然日；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2026-11-01，共 305 个已覆盖自然日；现有文章文件 307 篇。当前仍缺 2026-11-02 至 2026-12-02 的 31 个自然日；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2026-11-01 — 离线协作不是传文件：用最小 CRDT 看懂多端状态合并](2026/11-November/trends/2026-11-01-local-first-crdt-grow-only-set.md)
 - [2026-10-31 — 故障发生后才开日志太晚：用有界事件缓冲区保留现场](2026/10-October/engineering/2026-10-31-bounded-event-buffer.md)
 - [2026-10-30 — 别在源码目录里测发布包：用临时虚拟环境验证 wheel 安装](2026/10-October/open-source/2026-10-30-python-wheel-installed-smoke-test.md)
 - [2026-10-29 — rebase 后别只看最终 diff：用 git range-diff 审查提交序列](2026/10-October/git-github/2026-10-29-git-range-diff-review-rebased-series.md)
@@ -45,6 +46,7 @@
 
 ## 按日期浏览
 
+- [2026-11-01](INDEX_BY_DATE.md#2026-11-01)
 - [2026-10-29](INDEX_BY_DATE.md#2026-10-29)
 - [2026-10-28](INDEX_BY_DATE.md#2026-10-28)
 - [2026-10-27](INDEX_BY_DATE.md#2026-10-27)

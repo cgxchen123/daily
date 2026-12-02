@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-11-01
+
+- [离线协作不是传文件：用最小 CRDT 看懂多端状态合并](2026/11-November/trends/2026-11-01-local-first-crdt-grow-only-set.md) — trends
+
 ## 2026-10-31
 
 - [故障发生后才开日志太晚：用有界事件缓冲区保留现场](2026/10-October/engineering/2026-10-31-bounded-event-buffer.md) — engineering
