@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-11-02
+
+- [处理跨时区时间前，先拒绝无时区时间并统一 UTC](2026/11-November/python/2026-11-02-utc-timestamp-normalization.md) — python
+
 ## 2026-11-01
 
 - [离线协作不是传文件：用最小 CRDT 看懂多端状态合并](2026/11-November/trends/2026-11-01-local-first-crdt-grow-only-set.md) — trends
