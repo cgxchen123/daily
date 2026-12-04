@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-11-03
+
+- [工具结果回填上下文前，先脱敏并设置输出预算](2026/11-November/ai-tools/2026-11-03-sanitize-and-bound-tool-results.md) — ai-tools
+
 ## 2026-11-02
 
 - [处理跨时区时间前，先拒绝无时区时间并统一 UTC](2026/11-November/python/2026-11-02-utc-timestamp-normalization.md) — python
