@@ -90,6 +90,7 @@
 
 ## Security
 
+- 2026-11-04 — [对象 ID 不是权限：用 owner_id 把每次数据库读取绑定到当前用户](2026/11-November/security/2026-11-04-object-level-authorization-owner-scope.md)
 - 2026-10-28 — [接收不可信 JSON 前，先限制体积和嵌套深度](2026/10-October/security/2026-10-28-bound-untrusted-json-size-depth.md)
 - 2026-10-21 — [依赖漏洞扫描结果如何处理：从告警到可追踪修复](2026/10-October/security/2026-10-21-vulnerability-triage-record.md)
 - 2026-10-14 — [避免把 API 密钥写进仓库：用环境变量与启动前检查](2026/10-October/security/2026-10-14-environment-secret-check.md)

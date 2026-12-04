@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：309
-- 最后更新：2026-12-04（最新归档文章日期：2026-11-03）
+- 总文章数：310
+- 最后更新：2026-12-04（最新归档文章日期：2026-11-04）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 43、ai-tools 38、security 36、git-github 36、automation 36、open-source 36、engineering 44、trends 40
+- 分类统计：python 43、ai-tools 38、security 37、git-github 36、automation 36、open-source 36、engineering 44、trends 40
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2026-11-03，共 307 个已覆盖自然日；现有文章文件 309 篇。当前仍缺 2026-11-04 至 2026-12-03 的 30 个自然日；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2026-11-04，共 308 个已覆盖自然日；现有文章文件 310 篇。当前仍缺 2026-11-05 至 2026-12-04 的 30 个自然日；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2026-11-04 — 对象 ID 不是权限：用 owner_id 把每次数据库读取绑定到当前用户](2026/11-November/security/2026-11-04-object-level-authorization-owner-scope.md)
 - [2026-11-03 — 工具结果回填上下文前，先脱敏并设置输出预算](2026/11-November/ai-tools/2026-11-03-sanitize-and-bound-tool-results.md)
 - [2026-11-02 — 处理跨时区时间前，先拒绝无时区时间并统一 UTC](2026/11-November/python/2026-11-02-utc-timestamp-normalization.md)
 - [2026-11-01 — 离线协作不是传文件：用最小 CRDT 看懂多端状态合并](2026/11-November/trends/2026-11-01-local-first-crdt-grow-only-set.md)
@@ -48,6 +49,7 @@
 
 ## 按日期浏览
 
+- [2026-11-04](INDEX_BY_DATE.md#2026-11-04)
 - [2026-11-03](INDEX_BY_DATE.md#2026-11-03)
 - [2026-11-02](INDEX_BY_DATE.md#2026-11-02)
 - [2026-11-01](INDEX_BY_DATE.md#2026-11-01)
@@ -77,7 +79,6 @@
 - [2026-10-06](INDEX_BY_DATE.md#2026-10-06)
 - [2026-10-05](INDEX_BY_DATE.md#2026-10-05)
 - [2026-10-04](INDEX_BY_DATE.md#2026-10-04)
-
 ## 工程化机制
 
 - [持续改进机制](CONTINUOUS_IMPROVEMENT.md)

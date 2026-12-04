@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-11-04
+
+- [对象 ID 不是权限：用 owner_id 把每次数据库读取绑定到当前用户](2026/11-November/security/2026-11-04-object-level-authorization-owner-scope.md) — security
+
 ## 2026-11-03
 
 - [工具结果回填上下文前，先脱敏并设置输出预算](2026/11-November/ai-tools/2026-11-03-sanitize-and-bound-tool-results.md) — ai-tools
