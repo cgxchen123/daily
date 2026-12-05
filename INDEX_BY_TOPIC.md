@@ -169,6 +169,8 @@
 
 ## Automation
 
+- 2026-11-05 — [增量同步别只记最后运行时间：用 watermark 与重叠窗口接住迟到数据](2026/11-November/automation/2026-11-05-watermark-overlap-late-arrivals.md)
+
 - 2026-10-16 — [接口失败别无限重试：实现带上限的指数退避](2026/10-October/automation/2026-10-16-bounded-retry-backoff.md)
 - 2026-10-07 — [idempotent job lock](2026/10-October/automation/2026-10-07-idempotent-job-lock.md)
 - 2026-09-29 — [发布后验证索引和文档链接](2026/09-September/automation/2026-09-29-发布后验证索引和文档链接.md)
