@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-11-06
+
+- [提交代码前先检查 Markdown 本地链接：给开源仓库加一个轻量守门器](2026/11-November/open-source/2026-11-06-markdown-local-link-checker.md) — open-source
+
 ## 2026-11-05
 
 - [增量同步别只记最后运行时间：用 watermark 与重叠窗口接住迟到数据](2026/11-November/automation/2026-11-05-watermark-overlap-late-arrivals.md) — automation
