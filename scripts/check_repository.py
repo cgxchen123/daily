@@ -1,0 +1,220 @@
+#!/usr/bin/env python3
+"""Repository quality gate for Daily-Tech-Share.
+
+Checks that articles, indexes and README statistics stay consistent.
+"""
+
+import re
+import sys
+from collections import Counter
+from datetime import date
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+
+CATEGORIES = (
+    "python",
+    "ai-tools",
+    "security",
+    "git-github",
+    "automation",
+    "open-source",
+    "engineering",
+    "trends",
+)
+MONTHS = (
+    "January", "February", "March", "April", "May", "June",
+    "July", "August", "September", "October", "November", "December",
+)
+REQUIRED_FRONTMATTER = (
+    "title", "date", "category", "tags", "difficulty",
+    "reading_time", "python_version", "dependencies", "series",
+)
+LINK_RE = re.compile(r"\[[^\]]*\]\(([^)]+)\)")
+FENCE_RE = re.compile(r"^(`{3,}|~{3,}).*?^\1\s*$", re.S | re.M)
+INLINE_CODE_RE = re.compile(r"`[^`\n]*`")
+
+
+def collect_articles():
+    articles = []
+    for year_dir in sorted(ROOT.iterdir()):
+        if not (year_dir.is_dir() and re.fullmatch(r"\d{4}", year_dir.name)):
+            continue
+        for path in sorted(year_dir.rglob("*.md")):
+            articles.append(path.relative_to(ROOT).as_posix())
+    return articles
+
+
+def parse_frontmatter(text):
+    if not text.startswith("---"):
+        return None
+    end = text.find("\n---", 3)
+    if end == -1:
+        return None
+    data = {}
+    for line in text[3:end].splitlines():
+        match = re.match(r"^([A-Za-z_][\w-]*):\s*(.*)$", line)
+        if match:
+            data[match.group(1)] = match.group(2).strip()
+    return data
+
+
+def strip_code(text):
+    text = FENCE_RE.sub("", text)
+    return INLINE_CODE_RE.sub("", text)
+
+
+def local_links(text):
+    links = []
+    for target in LINK_RE.findall(text):
+        target = target.strip()
+        if target.startswith(("http://", "https://", "mailto:", "#")):
+            continue
+        links.append(target)
+    return links
+
+
+def resolve_link(source, target):
+    path_part = target.split("#")[0]
+    if not path_part:
+        return None
+    return (source.parent / path_part).resolve()
+
+
+def main():
+    errors = []
+    articles = collect_articles()
+    if not articles:
+        print("FAIL: no articles found")
+        return 1
+
+    article_set = set(articles)
+    category_counts = Counter()
+    article_dates = []
+
+    for rel in articles:
+        path = ROOT / rel
+        text = path.read_text(encoding="utf-8")
+        parts = rel.split("/")
+        filename = parts[-1]
+
+        if len(parts) != 4:
+            errors.append(f"{rel}: expected YYYY/MM-Month/category/file.md layout")
+            continue
+        year, month_folder, category, _ = parts
+        match = re.match(r"^(\d{4})-(\d{2})-(\d{2})-.+\.md$", filename)
+        if not match:
+            errors.append(f"{rel}: filename must start with YYYY-MM-DD-")
+            continue
+        file_year, file_month, file_day = match.groups()
+        try:
+            file_date = date(int(file_year), int(file_month), int(file_day))
+        except ValueError:
+            errors.append(f"{rel}: invalid date in filename")
+            continue
+        article_dates.append(file_date)
+        expected_folder = f"{file_month}-{MONTHS[int(file_month) - 1]}"
+        if year != file_year or month_folder != expected_folder:
+            errors.append(f"{rel}: path does not match date {file_date.isoformat()}")
+        if category not in CATEGORIES:
+            errors.append(f"{rel}: unknown category {category}")
+        category_counts[category] += 1
+
+        frontmatter = parse_frontmatter(text)
+        if frontmatter is None:
+            errors.append(f"{rel}: missing frontmatter block")
+            continue
+        for key in REQUIRED_FRONTMATTER:
+            if not frontmatter.get(key):
+                errors.append(f"{rel}: frontmatter missing {key}")
+        if frontmatter.get("date") and frontmatter["date"] != file_date.isoformat():
+            errors.append(f"{rel}: frontmatter date does not match filename")
+        if frontmatter.get("category") and frontmatter["category"] != category:
+            errors.append(f"{rel}: frontmatter category does not match directory")
+
+        cleaned = strip_code(text)
+        for target in local_links(cleaned):
+            resolved = resolve_link(path, target)
+            if resolved is not None and not resolved.exists():
+                errors.append(f"{rel}: broken local link {target}")
+
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    index_date = (ROOT / "INDEX_BY_DATE.md").read_text(encoding="utf-8")
+    index_topic = (ROOT / "INDEX_BY_TOPIC.md").read_text(encoding="utf-8")
+
+    for name, text in (("README.md", readme), ("INDEX_BY_DATE.md", index_date), ("INDEX_BY_TOPIC.md", index_topic)):
+        source = ROOT / name
+        for target in local_links(text):
+            resolved = resolve_link(source, target)
+            if resolved is not None and not resolved.exists():
+                errors.append(f"{name}: broken link {target}")
+
+    for name, text in (("INDEX_BY_DATE.md", index_date), ("INDEX_BY_TOPIC.md", index_topic)):
+        links = [target.split("#")[0] for target in local_links(text)]
+        duplicates = [item for item, count in Counter(links).items() if count > 1]
+        for item in duplicates:
+            errors.append(f"{name}: duplicate link {item}")
+        linked = set(links)
+        for rel in sorted(article_set - linked):
+            errors.append(f"{name}: missing article {rel}")
+        for rel in sorted(linked - article_set):
+            errors.append(f"{name}: links to unknown article {rel}")
+
+    headings = re.findall(r"^## (\d{4}-\d{2}-\d{2})$", index_date, re.M)
+    if headings != sorted(headings, reverse=True):
+        errors.append("INDEX_BY_DATE.md: date headings are not in descending order")
+    topic_headings = {
+        re.sub(r"[^\w\s-]", "", heading.strip().lower()).replace(" ", "-")
+        for heading in re.findall(r"^## (.+)$", index_topic, re.M)
+    }
+    for target in local_links(readme):
+        if "#" not in target:
+            continue
+        file_part, anchor = target.split("#", 1)
+        if file_part == "INDEX_BY_DATE.md" and anchor not in headings:
+            errors.append(f"README.md: anchor {target} not found in INDEX_BY_DATE.md")
+        elif file_part == "INDEX_BY_TOPIC.md" and anchor not in topic_headings:
+            errors.append(f"README.md: anchor {target} not found in INDEX_BY_TOPIC.md")
+
+    match = re.search(r"总文章数：(\d+)", readme)
+    if not match or int(match.group(1)) != len(articles):
+        errors.append("README.md: 总文章数 does not match actual article count")
+
+    match = re.search(r"覆盖分类：(.+)", readme)
+    if match:
+        listed = {item.strip() for item in match.group(1).split("、") if item.strip()}
+        if listed != set(CATEGORIES):
+            errors.append("README.md: 覆盖分类 does not match fixed categories")
+
+    match = re.search(r"分类统计：(.+)", readme)
+    if match:
+        listed = dict(re.findall(r"([\w-]+) (\d+)", match.group(1)))
+        actual = {key: str(value) for key, value in category_counts.items()}
+        if listed != actual:
+            errors.append(f"README.md: 分类统计 {listed} != actual {actual}")
+
+    if article_dates:
+        latest = max(article_dates).isoformat()
+        latest_paths = [
+            rel for rel in articles
+            if rel.split("/")[-1].startswith(latest)
+        ]
+        for rel in latest_paths:
+            if rel not in readme:
+                errors.append(f"README.md: latest article {rel} not listed")
+
+    if errors:
+        print(f"FAIL: {len(errors)} issue(s)")
+        for error in errors:
+            print(" -", error)
+        return 1
+
+    print(
+        f"OK: {len(articles)} articles, {len(category_counts)} categories, "
+        f"indexes in sync, README statistics match"
+    )
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
