@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-11-13
+
+- [RAG 切分要可复现：固定窗口、重叠与句子边界规则](2026/11-November/trends/2026-11-13-rag-chunking-reproducible.md) — trends
+
 ## 2026-11-12
 
 - [流式响应别无限等：给首 token 与总时长设置独立超时预算](2026/11-November/ai-tools/2026-11-12-stream-first-token-total-timeout.md) — ai-tools
