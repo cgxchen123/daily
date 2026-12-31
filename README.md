@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：346
-- 最后更新：2027-01-01（最新归档文章日期：2026-12-10）
+- 总文章数：347
+- 最后更新：2027-01-01（最新归档文章日期：2026-12-11）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 48、ai-tools 42、security 43、git-github 40、automation 42、open-source 39、engineering 47、trends 45
+- 分类统计：python 48、ai-tools 43、security 43、git-github 40、automation 42、open-source 39、engineering 47、trends 45
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2026-12-10，共 344 个已覆盖自然日；现有文章文件 346 篇。当前仍缺 2026-12-11 至 2026-12-31 的 21 个自然日；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2026-12-11，共 345 个已覆盖自然日；现有文章文件 347 篇。当前仍缺 2026-12-12 至 2026-12-31 的 20 个自然日；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2026-12-11 — Agent 别在同一个工具调用上打转：用步数上限与重复调用检测兜底](2026/12-December/ai-tools/2026-12-11-agent-call-guard.md)
 - [2026-12-10 — 别自己发明验证码算法：用 HOTP/TOTP 实现可验证的两步验证](2026/12-December/security/2026-12-10-totp-hotp-rfc6238.md)
 - [2026-12-09 — 贡献者名单别手抄：解析 git log 并按邮箱合并作者](2026/12-December/git-github/2026-12-09-contributors-from-git-log.md)
 - [2026-12-08 — 二进制协议别靠字符串拼：用 struct 解析帧、长度与 CRC 校验](2026/12-December/python/2026-12-08-struct-binary-frame-parser.md)
@@ -85,6 +86,7 @@
 
 ## 按日期浏览
 
+- [2026-12-11](INDEX_BY_DATE.md#2026-12-11)
 - [2026-12-10](INDEX_BY_DATE.md#2026-12-10)
 - [2026-12-09](INDEX_BY_DATE.md#2026-12-09)
 - [2026-12-08](INDEX_BY_DATE.md#2026-12-08)

@@ -53,6 +53,7 @@
 
 ## AI Tools
 
+- 2026-12-11 — [Agent 别在同一个工具调用上打转：用步数上限与重复调用检测兜底](2026/12-December/ai-tools/2026-12-11-agent-call-guard.md)
 - 2026-12-06 — [流式响应别用 split 硬切：按规范解析 SSE 事件流](2026/12-December/ai-tools/2026-12-06-sse-event-stream-parser.md)
 - 2026-12-01 — [提示词模板别到线上才缺变量：渲染前校验占位符与多余参数](2026/12-December/ai-tools/2026-12-01-prompt-template-variables.md)
 - 2026-11-26 — [模型调用客户端别写死网络：注入传输层与时钟，让重试和超时可测试](2026/11-November/ai-tools/2026-11-26-llm-client-injectable-transport-clock.md)

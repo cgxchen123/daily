@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-12-11
+
+- [Agent 别在同一个工具调用上打转：用步数上限与重复调用检测兜底](2026/12-December/ai-tools/2026-12-11-agent-call-guard.md) — ai-tools
+
 ## 2026-12-10
 
 - [别自己发明验证码算法：用 HOTP/TOTP 实现可验证的两步验证](2026/12-December/security/2026-12-10-totp-hotp-rfc6238.md) — security
