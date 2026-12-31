@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-11-19
+
+- [cron 表达式别写错：写一个校验器与下次执行时间预览](2026/11-November/automation/2026-11-19-cron-expression-preview.md) — automation
+
 ## 2026-11-18
 
 - [SQLite 写入别只靠自动提交：用显式事务与批量插入保证原子性](2026/11-November/python/2026-11-18-sqlite-explicit-transactions.md) — python
