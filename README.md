@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：380
-- 最后更新：2027-01-01（最新归档文章日期：2027-01-13）
+- 总文章数：381
+- 最后更新：2027-01-01（最新归档文章日期：2027-01-14）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 52、ai-tools 46、security 47、git-github 44、automation 47、open-source 43、engineering 52、trends 49
+- 分类统计：python 52、ai-tools 46、security 48、git-github 44、automation 47、open-source 43、engineering 52、trends 49
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-01-13，共 378 个已覆盖自然日；现有文章文件 380 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-01-14，共 379 个已覆盖自然日；现有文章文件 381 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-01-14 — 用户输入写进日志前先清洗：防换行注入伪造日志行](2027/01-January/security/2027-01-14-log-injection-sanitize.md)
 - [2027-01-13 — 大文件下载断了别从头来：用 HTTP Range 与 Content-Range 做断点续传](2027/01-January/automation/2027-01-13-http-range-resume.md)
 - [2027-01-12 — 团队共享 Git 钩子：用 core.hooksPath 统一 pre-commit 检查](2027/01-January/git-github/2027-01-12-precommit-hooks-path.md)
 - [2027-01-11 — 缓存节点增减别全量迁移：用一致性哈希环与虚拟节点分散键](2027/01-January/engineering/2027-01-11-consistent-hash-ring.md)
@@ -119,6 +120,7 @@
 
 ## 按日期浏览
 
+- [2027-01-14](INDEX_BY_DATE.md#2027-01-14)
 - [2027-01-13](INDEX_BY_DATE.md#2027-01-13)
 - [2027-01-12](INDEX_BY_DATE.md#2027-01-12)
 - [2027-01-11](INDEX_BY_DATE.md#2027-01-11)

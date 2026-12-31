@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-01-14
+
+- [用户输入写进日志前先清洗：防换行注入伪造日志行](2027/01-January/security/2027-01-14-log-injection-sanitize.md) — security
+
 ## 2027-01-13
 
 - [大文件下载断了别从头来：用 HTTP Range 与 Content-Range 做断点续传](2027/01-January/automation/2027-01-13-http-range-resume.md) — automation
