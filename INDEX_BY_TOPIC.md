@@ -2,6 +2,7 @@
 
 ## Python
 
+- 2026-12-23 — [日志和导出别存成 JSON 数组：用 JSON Lines 逐行解析并报告行号](2026/12-December/python/2026-12-23-ndjson-stream-parse.md)
 - 2026-12-08 — [二进制协议别靠字符串拼：用 struct 解析帧、长度与 CRC 校验](2026/12-December/python/2026-12-08-struct-binary-frame-parser.md)
 - 2026-12-04 — [日志里缺请求 ID？用 contextvars 在线程和协程间传递上下文](2026/12-December/python/2026-12-04-contextvars-request-id.md)
 - 2026-11-24 — [文件编码别靠系统默认：显式 UTF-8、BOM 与换行处理](2026/11-November/python/2026-11-24-utf8-text-io-bom-newlines.md)

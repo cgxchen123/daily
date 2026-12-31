@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-12-23
+
+- [日志和导出别存成 JSON 数组：用 JSON Lines 逐行解析并报告行号](2026/12-December/python/2026-12-23-ndjson-stream-parse.md) — python
+
 ## 2026-12-22
 
 - [下载链接别永久有效：用 HMAC 签名与过期时间保护资源 URL](2026/12-December/security/2026-12-22-signed-url-expiring-hmac.md) — security
