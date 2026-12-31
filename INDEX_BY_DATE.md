@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-11-26
+
+- [模型调用客户端别写死网络：注入传输层与时钟，让重试和超时可测试](2026/11-November/ai-tools/2026-11-26-llm-client-injectable-transport-clock.md) — ai-tools
+
 ## 2026-11-25
 
 - [JWT 校验别只解码不验签：固定算法白名单并检查 exp、nbf 与 aud](2026/11-November/security/2026-11-25-jwt-verify-algorithm-claims.md) — security
