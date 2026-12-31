@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-12-18
+
+- [分支名别随手起：用脚本校验 type/slug 并自动从标题生成](2026/12-December/git-github/2026-12-18-branch-name-convention.md) — git-github
+
 ## 2026-12-17
 
 - [重试别所有客户端一起冲：用 full/equal/decorrelated jitter 打散退避](2026/12-December/automation/2026-12-17-retry-backoff-jitter.md) — automation
