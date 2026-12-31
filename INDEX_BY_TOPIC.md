@@ -269,6 +269,7 @@
 
 ## Open Source
 
+- 2027-02-05 — [新贡献者的 PR 能不能合：CLA 签署检查](2027/02-February/open-source/2027-02-05-cla-check.md)
 - 2027-02-02 — [Windows 上拉不下来？检查文件名的跨平台可移植性](2027/02-February/open-source/2027-02-02-portable-paths.md)
 - 2027-01-29 — [论文和软件怎么被正确引用：CITATION.cff 校验](2027/01-January/open-source/2027-01-29-citation-cff.md)
 - 2027-01-21 — [发布前先审一遍 pyproject.toml：用 tomllib 检查必填字段与常见遗漏](2027/01-January/open-source/2027-01-21-pyproject-audit.md)

@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-02-05
+
+- [新贡献者的 PR 能不能合：CLA 签署检查](2027/02-February/open-source/2027-02-05-cla-check.md) — open-source
+
 ## 2027-02-04
 
 - [登录后的 next 参数别乱跳：开放重定向校验](2027/02-February/security/2027-02-04-redirect-guard.md) — security
