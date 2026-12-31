@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-02-21
+
+- [配置文件改了三次只保存一次：事件去抖 Debouncer](2027/02-February/automation/2027-02-21-debounce.md) — automation
+
 ## 2027-02-20
 
 - [用户给的 URL 别直接请求：SSRF 防护检查](2027/02-February/security/2027-02-20-ssrf-guard.md) — security

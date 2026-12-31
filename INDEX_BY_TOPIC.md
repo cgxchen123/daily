@@ -224,6 +224,7 @@
 
 ## Automation
 
+- 2027-02-21 — [配置文件改了三次只保存一次：事件去抖 Debouncer](2027/02-February/automation/2027-02-21-debounce.md)
 - 2027-02-16 — [Ctrl+C 别让任务停在半路：优雅停止标志与安全点退出](2027/02-February/automation/2027-02-16-graceful-shutdown.md)
 - 2027-02-11 — [服务启动后别急着跑测试：等待端口与 HTTP 就绪](2027/02-February/automation/2027-02-11-wait-port.md)
 - 2027-01-31 — [默认配置加环境覆盖：配置分层合并与拼写校验](2027/01-January/automation/2027-01-31-config-merge.md)
