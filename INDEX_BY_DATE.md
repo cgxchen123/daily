@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-11-14
+
+- [发布版本号要对得上：用脚本校验 tag、清单文件与 CHANGELOG 一致](2026/11-November/open-source/2026-11-14-release-version-consistency.md) — open-source
+
 ## 2026-11-13
 
 - [RAG 切分要可复现：固定窗口、重叠与句子边界规则](2026/11-November/trends/2026-11-13-rag-chunking-reproducible.md) — trends
