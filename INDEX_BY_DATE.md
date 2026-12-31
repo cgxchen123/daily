@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-12-08
+
+- [二进制协议别靠字符串拼：用 struct 解析帧、长度与 CRC 校验](2026/12-December/python/2026-12-08-struct-binary-frame-parser.md) — python
+
 ## 2026-12-07
 
 - [模型说“90% 确定”真的准吗：用 ECE 衡量置信度校准](2026/12-December/trends/2026-12-07-confidence-calibration-ece.md) — trends

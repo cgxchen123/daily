@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：343
-- 最后更新：2027-01-01（最新归档文章日期：2026-12-07）
+- 总文章数：344
+- 最后更新：2027-01-01（最新归档文章日期：2026-12-08）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 47、ai-tools 42、security 42、git-github 39、automation 42、open-source 39、engineering 47、trends 45
+- 分类统计：python 48、ai-tools 42、security 42、git-github 39、automation 42、open-source 39、engineering 47、trends 45
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2026-12-07，共 341 个已覆盖自然日；现有文章文件 343 篇。当前仍缺 2026-12-08 至 2026-12-31 的 24 个自然日；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2026-12-08，共 342 个已覆盖自然日；现有文章文件 344 篇。当前仍缺 2026-12-09 至 2026-12-31 的 23 个自然日；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2026-12-08 — 二进制协议别靠字符串拼：用 struct 解析帧、长度与 CRC 校验](2026/12-December/python/2026-12-08-struct-binary-frame-parser.md)
 - [2026-12-07 — 模型说“90% 确定”真的准吗：用 ECE 衡量置信度校准](2026/12-December/trends/2026-12-07-confidence-calibration-ece.md)
 - [2026-12-06 — 流式响应别用 split 硬切：按规范解析 SSE 事件流](2026/12-December/ai-tools/2026-12-06-sse-event-stream-parser.md)
 - [2026-12-05 — 批处理别一次开一百个线程：用有界线程池收集每个任务的成败](2026/12-December/automation/2026-12-05-bounded-batch-runner.md)
@@ -82,6 +83,7 @@
 
 ## 按日期浏览
 
+- [2026-12-08](INDEX_BY_DATE.md#2026-12-08)
 - [2026-12-07](INDEX_BY_DATE.md#2026-12-07)
 - [2026-12-06](INDEX_BY_DATE.md#2026-12-06)
 - [2026-12-05](INDEX_BY_DATE.md#2026-12-05)
