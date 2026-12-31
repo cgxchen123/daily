@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-02-14
+
+- [下载文件名别直接拼路径：safe_join 防目录穿越](2027/02-February/security/2027-02-14-safe-path.md) — security
+
 ## 2027-02-13
 
 - [CHANGELOG 别写成一锅粥：Keep a Changelog 格式检查](2027/02-February/open-source/2027-02-13-changelog-lint.md) — open-source

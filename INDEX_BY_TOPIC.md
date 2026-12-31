@@ -114,6 +114,7 @@
 
 ## Security
 
+- 2027-02-14 — [下载文件名别直接拼路径：safe_join 防目录穿越](2027/02-February/security/2027-02-14-safe-path.md)
 - 2027-02-04 — [登录后的 next 参数别乱跳：开放重定向校验](2027/02-February/security/2027-02-04-redirect-guard.md)
 - 2027-01-23 — [别把 TLS 证书校验关掉：用默认上下文与配置审计守住连接](2027/01-January/security/2027-01-23-tls-context-audit.md)
 - 2027-01-14 — [用户输入写进日志前先清洗：防换行注入伪造日志行](2027/01-January/security/2027-01-14-log-injection-sanitize.md)
