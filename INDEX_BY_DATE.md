@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-03-02
+
+- [发布归档前检查 export-ignore：别把测试和 CI 配置打进源码包](2027/03-March/git-github/2027-03-02-export-ignore-check.md) — git-github
+
 ## 2027-03-01
 
 - [CODEOWNERS 写错了谁来审：语法校验与归属匹配](2027/03-March/open-source/2027-03-01-codeowners-check.md) — open-source
