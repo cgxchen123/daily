@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：362
-- 最后更新：2027-01-01（最新归档文章日期：2026-12-26）
+- 总文章数：363
+- 最后更新：2027-01-01（最新归档文章日期：2026-12-27）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 50、ai-tools 44、security 45、git-github 41、automation 44、open-source 41、engineering 50、trends 47
+- 分类统计：python 50、ai-tools 44、security 45、git-github 41、automation 45、open-source 41、engineering 50、trends 47
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2026-12-26，共 360 个已覆盖自然日；现有文章文件 362 篇。当前仍缺 2026-12-27 至 2026-12-31 的 5 个自然日；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2026-12-27，共 361 个已覆盖自然日；现有文章文件 363 篇。当前仍缺 2026-12-28 至 2026-12-31 的 4 个自然日；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2026-12-27 — 批处理跑完别只打一行 done：用结果报告汇总成败与耗时](2026/12-December/automation/2026-12-27-batch-run-report.md)
 - [2026-12-26 — JSON 序列化别堆 if：用 singledispatch 按类型扩展编码器](2026/12-December/python/2026-12-26-singledispatch-json-encoder.md)
 - [2026-12-25 — 下游挂了别一直硬等：用断路器在失败过多时快速拒绝](2026/12-December/engineering/2026-12-25-circuit-breaker.md)
 - [2026-12-24 — 代码生成评测别只看一次通过率：用 pass@k 的无偏估计衡量多次采样](2026/12-December/trends/2026-12-24-pass-at-k-estimator.md)
@@ -101,6 +102,7 @@
 
 ## 按日期浏览
 
+- [2026-12-27](INDEX_BY_DATE.md#2026-12-27)
 - [2026-12-26](INDEX_BY_DATE.md#2026-12-26)
 - [2026-12-25](INDEX_BY_DATE.md#2026-12-25)
 - [2026-12-24](INDEX_BY_DATE.md#2026-12-24)

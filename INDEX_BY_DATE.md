@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-12-27
+
+- [批处理跑完别只打一行 done：用结果报告汇总成败与耗时](2026/12-December/automation/2026-12-27-batch-run-report.md) — automation
+
 ## 2026-12-26
 
 - [JSON 序列化别堆 if：用 singledispatch 按类型扩展编码器](2026/12-December/python/2026-12-26-singledispatch-json-encoder.md) — python
