@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：339
-- 最后更新：2027-01-01（最新归档文章日期：2026-12-03）
+- 总文章数：340
+- 最后更新：2027-01-01（最新归档文章日期：2026-12-04）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 46、ai-tools 41、security 42、git-github 39、automation 41、open-source 39、engineering 47、trends 44
+- 分类统计：python 47、ai-tools 41、security 42、git-github 39、automation 41、open-source 39、engineering 47、trends 44
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2026-12-03，共 337 个已覆盖自然日；现有文章文件 339 篇。当前仍缺 2026-12-04 至 2026-12-31 的 28 个自然日；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2026-12-04，共 338 个已覆盖自然日；现有文章文件 340 篇。当前仍缺 2026-12-05 至 2026-12-31 的 27 个自然日；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2026-12-04 — 日志里缺请求 ID？用 contextvars 在线程和协程间传递上下文](2026/12-December/python/2026-12-04-contextvars-request-id.md)
 - [2026-12-03 — 导出表格别让单元格变成公式：CSV 公式注入与防护前缀](2026/12-December/security/2026-12-03-csv-formula-injection-guard.md)
 - [2026-12-02 — RAG 检索别把相似片段都塞进去：用 MMR 做多样性重排](2026/12-December/trends/2026-12-02-mmr-diversity-rerank.md)
 - [2026-12-01 — 提示词模板别到线上才缺变量：渲染前校验占位符与多余参数](2026/12-December/ai-tools/2026-12-01-prompt-template-variables.md)
@@ -78,6 +79,7 @@
 
 ## 按日期浏览
 
+- [2026-12-04](INDEX_BY_DATE.md#2026-12-04)
 - [2026-12-03](INDEX_BY_DATE.md#2026-12-03)
 - [2026-12-02](INDEX_BY_DATE.md#2026-12-02)
 - [2026-12-01](INDEX_BY_DATE.md#2026-12-01)

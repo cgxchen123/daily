@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-12-04
+
+- [日志里缺请求 ID？用 contextvars 在线程和协程间传递上下文](2026/12-December/python/2026-12-04-contextvars-request-id.md) — python
+
 ## 2026-12-03
 
 - [导出表格别让单元格变成公式：CSV 公式注入与防护前缀](2026/12-December/security/2026-12-03-csv-formula-injection-guard.md) — security
