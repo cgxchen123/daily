@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-02-12
+
+- [审查记录别只留在 PR 评论里：git notes 状态汇总](2027/02-February/git-github/2027-02-12-review-notes.md) — git-github
+
 ## 2027-02-11
 
 - [服务启动后别急着跑测试：等待端口与 HTTP 就绪](2027/02-February/automation/2027-02-11-wait-port.md) — automation
