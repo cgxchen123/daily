@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：415
-- 最后更新：2027-01-01（最新归档文章日期：2027-02-17）
+- 总文章数：416
+- 最后更新：2027-01-01（最新归档文章日期：2027-02-18）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 55、ai-tools 51、security 51、git-github 51、automation 51、open-source 50、engineering 54、trends 52
+- 分类统计：python 55、ai-tools 51、security 51、git-github 51、automation 51、open-source 51、engineering 54、trends 52
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-02-17，共 413 个已覆盖自然日；现有文章文件 415 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-02-18，共 414 个已覆盖自然日；现有文章文件 416 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-02-18 — 下个版本该升哪一位：从提交计算下一个版本号](2027/02-February/open-source/2027-02-18-next-version.md)
 - [2027-02-17 — 删未跟踪文件前先看清单：git clean 干跑审查](2027/02-February/git-github/2027-02-17-clean-dryrun.md)
 - [2027-02-16 — Ctrl+C 别让任务停在半路：优雅停止标志与安全点退出](2027/02-February/automation/2027-02-16-graceful-shutdown.md)
 - [2027-02-15 — 评测集太大跑不完：分层抽样与固定种子](2027/02-February/ai-tools/2027-02-15-stratified-sample.md)
@@ -154,6 +155,7 @@
 
 ## 按日期浏览
 
+- [2027-02-18](INDEX_BY_DATE.md#2027-02-18)
 - [2027-02-17](INDEX_BY_DATE.md#2027-02-17)
 - [2027-02-16](INDEX_BY_DATE.md#2027-02-16)
 - [2027-02-15](INDEX_BY_DATE.md#2027-02-15)

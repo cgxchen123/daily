@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-02-18
+
+- [下个版本该升哪一位：从提交计算下一个版本号](2027/02-February/open-source/2027-02-18-next-version.md) — open-source
+
 ## 2027-02-17
 
 - [删未跟踪文件前先看清单：git clean 干跑审查](2027/02-February/git-github/2027-02-17-clean-dryrun.md) — git-github
