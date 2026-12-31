@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-12-10
+
+- [别自己发明验证码算法：用 HOTP/TOTP 实现可验证的两步验证](2026/12-December/security/2026-12-10-totp-hotp-rfc6238.md) — security
+
 ## 2026-12-09
 
 - [贡献者名单别手抄：解析 git log 并按邮箱合并作者](2026/12-December/git-github/2026-12-09-contributors-from-git-log.md) — git-github
