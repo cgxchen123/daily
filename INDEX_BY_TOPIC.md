@@ -58,6 +58,7 @@
 
 ## AI Tools
 
+- 2027-01-25 — [别为同一段文本反复算向量：用内容寻址缓存 embedding 调用](2027/01-January/ai-tools/2027-01-25-embedding-cache.md)
 - 2027-01-17 — [模型当裁判也会偏心：用位置交换与长度统计检查裁判偏差](2027/01-January/ai-tools/2027-01-17-judge-bias-check.md)
 - 2027-01-09 — [主模型限流了别整个请求失败：按优先级回退到备用模型并记录尝试](2027/01-January/ai-tools/2027-01-09-model-fallback-chain.md)
 - 2027-01-02 — [向量检索前先归一化：余弦相似度与 top-k 的几个坑](2027/01-January/ai-tools/2027-01-02-vector-search-normalization.md)

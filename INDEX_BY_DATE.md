@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-01-25
+
+- [别为同一段文本反复算向量：用内容寻址缓存 embedding 调用](2027/01-January/ai-tools/2027-01-25-embedding-cache.md) — ai-tools
+
 ## 2027-01-24
 
 - [评测分数突然变高？先查评测集污染：用 n-gram 重叠做近似检测](2027/01-January/trends/2027-01-24-contamination-ngram-check.md) — trends
