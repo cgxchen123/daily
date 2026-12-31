@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-01-11
+
+- [缓存节点增减别全量迁移：用一致性哈希环与虚拟节点分散键](2027/01-January/engineering/2027-01-11-consistent-hash-ring.md) — engineering
+
 ## 2027-01-10
 
 - [缓存别把对象锁死在内存里：用 WeakValueDictionary 做自动回收的缓存](2027/01-January/python/2027-01-10-weak-value-cache.md) — python
