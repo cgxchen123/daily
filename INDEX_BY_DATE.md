@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-01-18
+
+- [批处理别先转成 list：用 itertools.batched 与 islice 惰性分块](2027/01-January/python/2027-01-18-itertools-batched-chunks.md) — python
+
 ## 2027-01-17
 
 - [模型当裁判也会偏心：用位置交换与长度统计检查裁判偏差](2027/01-January/ai-tools/2027-01-17-judge-bias-check.md) — ai-tools

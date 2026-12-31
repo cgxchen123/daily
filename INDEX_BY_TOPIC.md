@@ -2,6 +2,7 @@
 
 ## Python
 
+- 2027-01-18 — [批处理别先转成 list：用 itertools.batched 与 islice 惰性分块](2027/01-January/python/2027-01-18-itertools-batched-chunks.md)
 - 2027-01-10 — [缓存别把对象锁死在内存里：用 WeakValueDictionary 做自动回收的缓存](2027/01-January/python/2027-01-10-weak-value-cache.md)
 - 2026-12-31 — [看起来一样的字符为什么不相等：比较与存储前先做 Unicode 规范化](2026/12-December/python/2026-12-31-unicode-normalization.md)
 - 2026-12-26 — [JSON 序列化别堆 if：用 singledispatch 按类型扩展编码器](2026/12-December/python/2026-12-26-singledispatch-json-encoder.md)
