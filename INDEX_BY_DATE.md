@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-02-01
+
+- [模型一次要调多个工具：并发执行、保序与超时隔离](2027/02-February/ai-tools/2027-02-01-tool-fanout.md) — ai-tools
+
 ## 2027-01-31
 
 - [默认配置加环境覆盖：配置分层合并与拼写校验](2027/01-January/automation/2027-01-31-config-merge.md) — automation
