@@ -157,6 +157,7 @@
 
 ## Git / GitHub
 
+- 2027-01-12 — [团队共享 Git 钩子：用 core.hooksPath 统一 pre-commit 检查](2027/01-January/git-github/2027-01-12-precommit-hooks-path.md)
 - 2027-01-05 — [合并冲突别把标记提交进去：写一个残留冲突标记扫描器](2027/01-January/git-github/2027-01-05-conflict-marker-scanner.md)
 - 2026-12-30 — [.gitignore 别漏掉该忽略的：用简化匹配规则审计常见敏感与生成文件](2026/12-December/git-github/2026-12-30-gitignore-audit.md)
 - 2026-12-18 — [分支名别随手起：用脚本校验 type/slug 并自动从标题生成](2026/12-December/git-github/2026-12-18-branch-name-convention.md)

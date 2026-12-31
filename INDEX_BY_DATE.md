@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-01-12
+
+- [团队共享 Git 钩子：用 core.hooksPath 统一 pre-commit 检查](2027/01-January/git-github/2027-01-12-precommit-hooks-path.md) — git-github
+
 ## 2027-01-11
 
 - [缓存节点增减别全量迁移：用一致性哈希环与虚拟节点分散键](2027/01-January/engineering/2027-01-11-consistent-hash-ring.md) — engineering
