@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-01-01
+
+- [引入依赖前先查许可证兼容性：用规则矩阵挡住 GPL/AGPL 混入宽松项目](2027/01-January/open-source/2027-01-01-license-compatibility-check.md) — open-source
+
 ## 2026-12-31
 
 - [看起来一样的字符为什么不相等：比较与存储前先做 Unicode 规范化](2026/12-December/python/2026-12-31-unicode-normalization.md) — python

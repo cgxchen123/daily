@@ -247,6 +247,7 @@
 
 ## Open Source
 
+- 2027-01-01 — [引入依赖前先查许可证兼容性：用规则矩阵挡住 GPL/AGPL 混入宽松项目](2027/01-January/open-source/2027-01-01-license-compatibility-check.md)
 - 2026-12-20 — [发布说明别手写：从规范提交生成分组 CHANGELOG](2026/12-December/open-source/2026-12-20-changelog-from-commits.md)
 - 2026-12-13 — [开源仓库别缺治理文件：用一个脚本检查 README、LICENSE、贡献与安全说明](2026/12-December/open-source/2026-12-13-repo-governance-files-check.md)
 - 2026-11-21 — [开源贡献要能追溯：用 DCO 签名检查每个提交的 Signed-off-by](2026/11-November/open-source/2026-11-21-dco-signoff-check.md)
