@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-11-29
+
+- [评测分数差 2% 别急着换模型：用置信区间与配对检验判断差异是否可信](2026/11-November/trends/2026-11-29-eval-confidence-and-paired-test.md) — trends
+
 ## 2026-11-28
 
 - [提交信息别随手写：用 Conventional Commits 校验器守住提交历史](2026/11-November/git-github/2026-11-28-commit-message-lint.md) — git-github
