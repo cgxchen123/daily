@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：383
-- 最后更新：2027-01-01（最新归档文章日期：2027-01-16）
+- 总文章数：384
+- 最后更新：2027-01-01（最新归档文章日期：2027-01-17）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 52、ai-tools 46、security 48、git-github 44、automation 47、open-source 44、engineering 52、trends 50
+- 分类统计：python 52、ai-tools 47、security 48、git-github 44、automation 47、open-source 44、engineering 52、trends 50
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-01-16，共 381 个已覆盖自然日；现有文章文件 383 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-01-17，共 382 个已覆盖自然日；现有文章文件 384 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-01-17 — 模型当裁判也会偏心：用位置交换与长度统计检查裁判偏差](2027/01-January/ai-tools/2027-01-17-judge-bias-check.md)
 - [2027-01-16 — 排序结果别只看对没对：用 nDCG@k 衡量多级相关性](2027/01-January/trends/2027-01-16-ndcg-at-k.md)
 - [2027-01-15 — 源文件别漏许可证头：用 SPDX 标识符扫描缺失与不一致](2027/01-January/open-source/2027-01-15-spdx-header-scan.md)
 - [2027-01-14 — 用户输入写进日志前先清洗：防换行注入伪造日志行](2027/01-January/security/2027-01-14-log-injection-sanitize.md)
@@ -122,6 +123,7 @@
 
 ## 按日期浏览
 
+- [2027-01-17](INDEX_BY_DATE.md#2027-01-17)
 - [2027-01-16](INDEX_BY_DATE.md#2027-01-16)
 - [2027-01-15](INDEX_BY_DATE.md#2027-01-15)
 - [2027-01-14](INDEX_BY_DATE.md#2027-01-14)

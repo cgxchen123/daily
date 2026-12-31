@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-01-17
+
+- [模型当裁判也会偏心：用位置交换与长度统计检查裁判偏差](2027/01-January/ai-tools/2027-01-17-judge-bias-check.md) — ai-tools
+
 ## 2027-01-16
 
 - [排序结果别只看对没对：用 nDCG@k 衡量多级相关性](2027/01-January/trends/2027-01-16-ndcg-at-k.md) — trends

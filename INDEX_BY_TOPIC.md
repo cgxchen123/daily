@@ -57,6 +57,7 @@
 
 ## AI Tools
 
+- 2027-01-17 — [模型当裁判也会偏心：用位置交换与长度统计检查裁判偏差](2027/01-January/ai-tools/2027-01-17-judge-bias-check.md)
 - 2027-01-09 — [主模型限流了别整个请求失败：按优先级回退到备用模型并记录尝试](2027/01-January/ai-tools/2027-01-09-model-fallback-chain.md)
 - 2027-01-02 — [向量检索前先归一化：余弦相似度与 top-k 的几个坑](2027/01-January/ai-tools/2027-01-02-vector-search-normalization.md)
 - 2026-12-21 — [上下文快满了？用可解释的字符规则估算 token 并裁剪消息](2026/12-December/ai-tools/2026-12-21-token-estimate-and-trim.md)
