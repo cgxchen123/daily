@@ -278,6 +278,7 @@
 
 ## Engineering
 
+- 2026-12-12 — [接口限流别用固定窗口：用令牌桶控制突发与平均速率](2026/12-December/engineering/2026-12-12-token-bucket-rate-limit.md)
 - 2026-11-22 — [清理旧文件先别直接删：用保留窗口、dry-run 与路径边界保护](2026/11-November/engineering/2026-11-22-prune-files-safely.md)
 - 2026-11-16 — [翻页别用 offset：用稳定排序键实现游标分页](2026/11-November/engineering/2026-11-16-cursor-pagination.md)
 - 2026-11-10 — [同一错误刷屏会淹没日志：用去重计数与时间窗口保留信号](2026/11-November/engineering/2026-11-10-log-dedup-window.md)

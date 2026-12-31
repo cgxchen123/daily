@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-12-12
+
+- [接口限流别用固定窗口：用令牌桶控制突发与平均速率](2026/12-December/engineering/2026-12-12-token-bucket-rate-limit.md) — engineering
+
 ## 2026-12-11
 
 - [Agent 别在同一个工具调用上打转：用步数上限与重复调用检测兜底](2026/12-December/ai-tools/2026-12-11-agent-call-guard.md) — ai-tools
