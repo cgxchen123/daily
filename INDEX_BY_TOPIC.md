@@ -61,6 +61,7 @@
 
 ## AI Tools
 
+- 2027-03-11 — [提示词模板变量校验：缺失、多余与转义大括号](2027/03-March/ai-tools/2027-03-11-prompt-template-check.md)
 - 2027-03-03 — [模型输出夹带解释文字：稳健提取 JSON 结果](2027/03-March/ai-tools/2027-03-03-json-output-extract.md)
 - 2027-02-27 — [评测跑三次分数不一样：找出不稳定的样本](2027/02-February/ai-tools/2027-02-27-eval-repeat.md)
 - 2027-02-22 — [相同的模型请求别重复花钱：响应缓存](2027/02-February/ai-tools/2027-02-22-response-cache.md)

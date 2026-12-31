@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-03-11
+
+- [提示词模板变量校验：缺失、多余与转义大括号](2027/03-March/ai-tools/2027-03-11-prompt-template-check.md) — ai-tools
+
 ## 2027-03-10
 
 - [带过期时间的租约锁：获取、续约与抢占](2027/03-March/engineering/2027-03-10-lease-lock.md) — engineering
