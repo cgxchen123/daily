@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-11-28
+
+- [提交信息别随手写：用 Conventional Commits 校验器守住提交历史](2026/11-November/git-github/2026-11-28-commit-message-lint.md) — git-github
+
 ## 2026-11-27
 
 - [环境变量别等跑一半才报错：启动前一次性校验必填项、类型与格式](2026/11-November/automation/2026-11-27-env-config-validate-at-startup.md) — automation
