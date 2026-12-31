@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-12-05
+
+- [批处理别一次开一百个线程：用有界线程池收集每个任务的成败](2026/12-December/automation/2026-12-05-bounded-batch-runner.md) — automation
+
 ## 2026-12-04
 
 - [日志里缺请求 ID？用 contextvars 在线程和协程间传递上下文](2026/12-December/python/2026-12-04-contextvars-request-id.md) — python
