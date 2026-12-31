@@ -135,6 +135,7 @@
 
 ## Git / GitHub
 
+- 2026-11-20 — [换行别让 diff 整文件变红：用 .gitattributes 与检查脚本统一文本换行](2026/11-November/git-github/2026-11-20-line-endings-check.md)
 - 2026-11-08 — [合并前先预演冲突：用 git merge-tree 在 CI 里检查合并结果](2026/11-November/git-github/2026-11-08-merge-tree-conflict-preview.md)
 - 2026-10-29 — [rebase 后别只看最终 diff：用 git range-diff 审查提交序列](2026/10-October/git-github/2026-10-29-git-range-diff-review-rebased-series.md)
 - 2026-10-15 — [提交前先看清改了什么：用 Git diff 降低误提交](2026/10-October/git-github/2026-10-15-review-staged-diff.md)

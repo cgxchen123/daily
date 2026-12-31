@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-11-20
+
+- [换行别让 diff 整文件变红：用 .gitattributes 与检查脚本统一文本换行](2026/11-November/git-github/2026-11-20-line-endings-check.md) — git-github
+
 ## 2026-11-19
 
 - [cron 表达式别写错：写一个校验器与下次执行时间预览](2026/11-November/automation/2026-11-19-cron-expression-preview.md) — automation
