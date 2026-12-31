@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-11-25
+
+- [JWT 校验别只解码不验签：固定算法白名单并检查 exp、nbf 与 aud](2026/11-November/security/2026-11-25-jwt-verify-algorithm-claims.md) — security
+
 ## 2026-11-24
 
 - [文件编码别靠系统默认：显式 UTF-8、BOM 与换行处理](2026/11-November/python/2026-11-24-utf8-text-io-bom-newlines.md) — python

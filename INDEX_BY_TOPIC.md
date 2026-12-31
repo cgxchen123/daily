@@ -94,6 +94,7 @@
 
 ## Security
 
+- 2026-11-25 — [JWT 校验别只解码不验签：固定算法白名单并检查 exp、nbf 与 aud](2026/11-November/security/2026-11-25-jwt-verify-algorithm-claims.md)
 - 2026-11-17 — [给静态站点加 CSP 前先做审计：脚本来源、内联脚本与策略覆盖检查](2026/11-November/security/2026-11-17-csp-audit.md)
 - 2026-11-11 — [别把密码明文存库：用 PBKDF2、随机盐与恒定时间比较实现可升级的密码哈希](2026/11-November/security/2026-11-11-password-pbkdf2-storage.md)
 - 2026-11-04 — [对象 ID 不是权限：用 owner_id 把每次数据库读取绑定到当前用户](2026/11-November/security/2026-11-04-object-level-authorization-owner-scope.md)
