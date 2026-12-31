@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-02-25
+
+- [100 条样本涨了 2 分算不算提升：bootstrap 置信区间](2027/02-February/trends/2027-02-25-bootstrap-ci.md) — trends
+
 ## 2027-02-24
 
 - [依赖更新机器人没动静？检查 dependabot.yml](2027/02-February/open-source/2027-02-24-dependabot-audit.md) — open-source

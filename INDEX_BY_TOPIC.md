@@ -396,6 +396,7 @@
 
 ## Trends
 
+- 2027-02-25 — [100 条样本涨了 2 分算不算提升：bootstrap 置信区间](2027/02-February/trends/2027-02-25-bootstrap-ci.md)
 - 2027-02-06 — [模型和 API 都有退役日期：弃用日历检查](2027/02-February/trends/2027-02-06-deprecation-radar.md)
 - 2027-01-24 — [评测分数突然变高？先查评测集污染：用 n-gram 重叠做近似检测](2027/01-January/trends/2027-01-24-contamination-ngram-check.md)
 - 2027-01-16 — [排序结果别只看对没对：用 nDCG@k 衡量多级相关性](2027/01-January/trends/2027-01-16-ndcg-at-k.md)
