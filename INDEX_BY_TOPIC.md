@@ -204,6 +204,7 @@
 
 ## Automation
 
+- 2027-01-13 — [大文件下载断了别从头来：用 HTTP Range 与 Content-Range 做断点续传](2027/01-January/automation/2027-01-13-http-range-resume.md)
 - 2027-01-04 — [任务依赖别靠手排顺序：用拓扑排序检测环并生成执行计划](2027/01-January/automation/2027-01-04-task-dag-topological-sort.md)
 - 2026-12-27 — [批处理跑完别只打一行 done：用结果报告汇总成败与耗时](2026/12-December/automation/2026-12-27-batch-run-report.md)
 - 2026-12-17 — [重试别所有客户端一起冲：用 full/equal/decorrelated jitter 打散退避](2026/12-December/automation/2026-12-17-retry-backoff-jitter.md)

@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-01-13
+
+- [大文件下载断了别从头来：用 HTTP Range 与 Content-Range 做断点续传](2027/01-January/automation/2027-01-13-http-range-resume.md) — automation
+
 ## 2027-01-12
 
 - [团队共享 Git 钩子：用 core.hooksPath 统一 pre-commit 检查](2027/01-January/git-github/2027-01-12-precommit-hooks-path.md) — git-github
