@@ -166,6 +166,7 @@
 
 ## Git / GitHub
 
+- 2027-02-08 — [审查意见别单独堆提交：fixup! 与 autosquash 计划](2027/02-February/git-github/2027-02-08-fixup-plan.md)
 - 2027-02-03 — [git config 里别留这几个危险设置：配置审计](2027/02-February/git-github/2027-02-03-git-config-audit.md)
 - 2027-01-30 — [同一个作者三个邮箱：用 .mailmap 归并贡献者身份](2027/01-January/git-github/2027-01-30-mailmap-audit.md)
 - 2027-01-27 — [Git 对象到底存了什么：手算 blob 哈希理解内容寻址](2027/01-January/git-github/2027-01-27-git-objects-blob-hash.md)

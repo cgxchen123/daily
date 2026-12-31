@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：405
-- 最后更新：2027-01-01（最新归档文章日期：2027-02-07）
+- 总文章数：406
+- 最后更新：2027-01-01（最新归档文章日期：2027-02-08）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 55、ai-tools 49、security 50、git-github 48、automation 49、open-source 48、engineering 54、trends 52
+- 分类统计：python 55、ai-tools 49、security 50、git-github 49、automation 49、open-source 48、engineering 54、trends 52
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-02-07，共 403 个已覆盖自然日；现有文章文件 405 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-02-08，共 404 个已覆盖自然日；现有文章文件 406 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-02-08 — 审查意见别单独堆提交：fixup! 与 autosquash 计划](2027/02-February/git-github/2027-02-08-fixup-plan.md)
 - [2027-02-07 — 别再手工加 8 小时：用 zoneinfo 处理时区与夏令时](2027/02-February/python/2027-02-07-timezone-convert.md)
 - [2027-02-06 — 模型和 API 都有退役日期：弃用日历检查](2027/02-February/trends/2027-02-06-deprecation-radar.md)
 - [2027-02-05 — 新贡献者的 PR 能不能合：CLA 签署检查](2027/02-February/open-source/2027-02-05-cla-check.md)
@@ -144,6 +145,7 @@
 
 ## 按日期浏览
 
+- [2027-02-08](INDEX_BY_DATE.md#2027-02-08)
 - [2027-02-07](INDEX_BY_DATE.md#2027-02-07)
 - [2027-02-06](INDEX_BY_DATE.md#2027-02-06)
 - [2027-02-05](INDEX_BY_DATE.md#2027-02-05)

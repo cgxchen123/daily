@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-02-08
+
+- [审查意见别单独堆提交：fixup! 与 autosquash 计划](2027/02-February/git-github/2027-02-08-fixup-plan.md) — git-github
+
 ## 2027-02-07
 
 - [别再手工加 8 小时：用 zoneinfo 处理时区与夏令时](2027/02-February/python/2027-02-07-timezone-convert.md) — python
