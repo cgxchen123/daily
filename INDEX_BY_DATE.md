@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-01-27
+
+- [Git 对象到底存了什么：手算 blob 哈希理解内容寻址](2027/01-January/git-github/2027-01-27-git-objects-blob-hash.md) — git-github
+
 ## 2027-01-26
 
 - [配置改了什么一眼看清：用 difflib 生成统一差异与相似度](2027/01-January/python/2027-01-26-difflib-text-diff.md) — python
