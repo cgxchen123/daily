@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-01-03
+
+- [接口重试怕重复扣款：用幂等键缓存结果并检测请求冲突](2027/01-January/engineering/2027-01-03-idempotency-key-store.md) — engineering
+
 ## 2027-01-02
 
 - [向量检索前先归一化：余弦相似度与 top-k 的几个坑](2027/01-January/ai-tools/2027-01-02-vector-search-normalization.md) — ai-tools

@@ -294,6 +294,7 @@
 
 ## Engineering
 
+- 2027-01-03 — [接口重试怕重复扣款：用幂等键缓存结果并检测请求冲突](2027/01-January/engineering/2027-01-03-idempotency-key-store.md)
 - 2026-12-25 — [下游挂了别一直硬等：用断路器在失败过多时快速拒绝](2026/12-December/engineering/2026-12-25-circuit-breaker.md)
 - 2026-12-19 — [缓存别只存不管：用 TTL 与 LRU 控制过期和容量](2026/12-December/engineering/2026-12-19-ttl-lru-cache.md)
 - 2026-12-12 — [接口限流别用固定窗口：用令牌桶控制突发与平均速率](2026/12-December/engineering/2026-12-12-token-bucket-rate-limit.md)
