@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：385
-- 最后更新：2027-01-01（最新归档文章日期：2027-01-18）
+- 总文章数：386
+- 最后更新：2027-01-01（最新归档文章日期：2027-01-19）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 53、ai-tools 47、security 48、git-github 44、automation 47、open-source 44、engineering 52、trends 50
+- 分类统计：python 53、ai-tools 47、security 48、git-github 45、automation 47、open-source 44、engineering 52、trends 50
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-01-18，共 383 个已覆盖自然日；现有文章文件 385 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-01-19，共 384 个已覆盖自然日；现有文章文件 386 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-01-19 — 子模块配置别随手写：解析 .gitmodules 并审计路径与协议](2027/01-January/git-github/2027-01-19-gitmodules-audit.md)
 - [2027-01-18 — 批处理别先转成 list：用 itertools.batched 与 islice 惰性分块](2027/01-January/python/2027-01-18-itertools-batched-chunks.md)
 - [2027-01-17 — 模型当裁判也会偏心：用位置交换与长度统计检查裁判偏差](2027/01-January/ai-tools/2027-01-17-judge-bias-check.md)
 - [2027-01-16 — 排序结果别只看对没对：用 nDCG@k 衡量多级相关性](2027/01-January/trends/2027-01-16-ndcg-at-k.md)
@@ -124,6 +125,7 @@
 
 ## 按日期浏览
 
+- [2027-01-19](INDEX_BY_DATE.md#2027-01-19)
 - [2027-01-18](INDEX_BY_DATE.md#2027-01-18)
 - [2027-01-17](INDEX_BY_DATE.md#2027-01-17)
 - [2027-01-16](INDEX_BY_DATE.md#2027-01-16)

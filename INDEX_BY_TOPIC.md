@@ -160,6 +160,7 @@
 
 ## Git / GitHub
 
+- 2027-01-19 — [子模块配置别随手写：解析 .gitmodules 并审计路径与协议](2027/01-January/git-github/2027-01-19-gitmodules-audit.md)
 - 2027-01-12 — [团队共享 Git 钩子：用 core.hooksPath 统一 pre-commit 检查](2027/01-January/git-github/2027-01-12-precommit-hooks-path.md)
 - 2027-01-05 — [合并冲突别把标记提交进去：写一个残留冲突标记扫描器](2027/01-January/git-github/2027-01-05-conflict-marker-scanner.md)
 - 2026-12-30 — [.gitignore 别漏掉该忽略的：用简化匹配规则审计常见敏感与生成文件](2026/12-December/git-github/2026-12-30-gitignore-audit.md)

@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-01-19
+
+- [子模块配置别随手写：解析 .gitmodules 并审计路径与协议](2027/01-January/git-github/2027-01-19-gitmodules-audit.md) — git-github
+
 ## 2027-01-18
 
 - [批处理别先转成 list：用 itertools.batched 与 islice 惰性分块](2027/01-January/python/2027-01-18-itertools-batched-chunks.md) — python
