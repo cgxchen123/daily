@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：372
-- 最后更新：2027-01-01（最新归档文章日期：2027-01-05）
+- 总文章数：373
+- 最后更新：2027-01-01（最新归档文章日期：2027-01-06）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 51、ai-tools 45、security 46、git-github 43、automation 46、open-source 42、engineering 51、trends 48
+- 分类统计：python 51、ai-tools 45、security 47、git-github 43、automation 46、open-source 42、engineering 51、trends 48
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-01-05，共 370 个已覆盖自然日；现有文章文件 372 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-01-06，共 371 个已覆盖自然日；现有文章文件 373 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-01-06 — CORS 别配成反射任意来源：写一个响应头审计器](2027/01-January/security/2027-01-06-cors-header-audit.md)
 - [2027-01-05 — 合并冲突别把标记提交进去：写一个残留冲突标记扫描器](2027/01-January/git-github/2027-01-05-conflict-marker-scanner.md)
 - [2027-01-04 — 任务依赖别靠手排顺序：用拓扑排序检测环并生成执行计划](2027/01-January/automation/2027-01-04-task-dag-topological-sort.md)
 - [2027-01-03 — 接口重试怕重复扣款：用幂等键缓存结果并检测请求冲突](2027/01-January/engineering/2027-01-03-idempotency-key-store.md)
@@ -111,6 +112,7 @@
 
 ## 按日期浏览
 
+- [2027-01-06](INDEX_BY_DATE.md#2027-01-06)
 - [2027-01-05](INDEX_BY_DATE.md#2027-01-05)
 - [2027-01-04](INDEX_BY_DATE.md#2027-01-04)
 - [2027-01-03](INDEX_BY_DATE.md#2027-01-03)

@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-01-06
+
+- [CORS 别配成反射任意来源：写一个响应头审计器](2027/01-January/security/2027-01-06-cors-header-audit.md) — security
+
 ## 2027-01-05
 
 - [合并冲突别把标记提交进去：写一个残留冲突标记扫描器](2027/01-January/git-github/2027-01-05-conflict-marker-scanner.md) — git-github

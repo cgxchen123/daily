@@ -105,6 +105,7 @@
 
 ## Security
 
+- 2027-01-06 — [CORS 别配成反射任意来源：写一个响应头审计器](2027/01-January/security/2027-01-06-cors-header-audit.md)
 - 2026-12-29 — [别只要求 8 位加数字：用长度、黑名单与熵估算检查密码强度](2026/12-December/security/2026-12-29-password-strength-check.md)
 - 2026-12-22 — [下载链接别永久有效：用 HMAC 签名与过期时间保护资源 URL](2026/12-December/security/2026-12-22-signed-url-expiring-hmac.md)
 - 2026-12-16 — [API Key 别自己拼随机数：用 secrets 生成、哈希存储与脱敏展示](2026/12-December/security/2026-12-16-secrets-api-key-lifecycle.md)
