@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：323
-- 最后更新：2027-01-01（最新归档文章日期：2026-11-17）
+- 总文章数：324
+- 最后更新：2027-01-01（最新归档文章日期：2026-11-18）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 44、ai-tools 39、security 39、git-github 37、automation 39、open-source 38、engineering 46、trends 41
+- 分类统计：python 45、ai-tools 39、security 39、git-github 37、automation 39、open-source 38、engineering 46、trends 41
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2026-11-17，共 321 个已覆盖自然日；现有文章文件 323 篇。当前仍缺 2026-11-18 至 2026-12-31 的 44 个自然日；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2026-11-18，共 322 个已覆盖自然日；现有文章文件 324 篇。当前仍缺 2026-11-19 至 2026-12-31 的 43 个自然日；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2026-11-18 — SQLite 写入别只靠自动提交：用显式事务与批量插入保证原子性](2026/11-November/python/2026-11-18-sqlite-explicit-transactions.md)
 - [2026-11-17 — 给静态站点加 CSP 前先做审计：脚本来源、内联脚本与策略覆盖检查](2026/11-November/security/2026-11-17-csp-audit.md)
 - [2026-11-16 — 翻页别用 offset：用稳定排序键实现游标分页](2026/11-November/engineering/2026-11-16-cursor-pagination.md)
 - [2026-11-15 — 文件到达后别立刻处理：等文件稳定再读取](2026/11-November/automation/2026-11-15-wait-until-file-stable.md)
@@ -62,6 +63,7 @@
 
 ## 按日期浏览
 
+- [2026-11-18](INDEX_BY_DATE.md#2026-11-18)
 - [2026-11-17](INDEX_BY_DATE.md#2026-11-17)
 - [2026-11-16](INDEX_BY_DATE.md#2026-11-16)
 - [2026-11-15](INDEX_BY_DATE.md#2026-11-15)

@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-11-18
+
+- [SQLite 写入别只靠自动提交：用显式事务与批量插入保证原子性](2026/11-November/python/2026-11-18-sqlite-explicit-transactions.md) — python
+
 ## 2026-11-17
 
 - [给静态站点加 CSP 前先做审计：脚本来源、内联脚本与策略覆盖检查](2026/11-November/security/2026-11-17-csp-audit.md) — security
