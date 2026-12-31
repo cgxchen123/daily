@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-12-30
+
+- [.gitignore 别漏掉该忽略的：用简化匹配规则审计常见敏感与生成文件](2026/12-December/git-github/2026-12-30-gitignore-audit.md) — git-github
+
 ## 2026-12-29
 
 - [别只要求 8 位加数字：用长度、黑名单与熵估算检查密码强度](2026/12-December/security/2026-12-29-password-strength-check.md) — security
