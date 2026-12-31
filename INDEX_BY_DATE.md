@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-12-20
+
+- [发布说明别手写：从规范提交生成分组 CHANGELOG](2026/12-December/open-source/2026-12-20-changelog-from-commits.md) — open-source
+
 ## 2026-12-19
 
 - [缓存别只存不管：用 TTL 与 LRU 控制过期和容量](2026/12-December/engineering/2026-12-19-ttl-lru-cache.md) — engineering
