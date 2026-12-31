@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-03-07
+
+- [拿到一个 LICENSE 文件：识别协议与版权年份](2027/03-March/open-source/2027-03-07-license-identify.md) — open-source
+
 ## 2027-03-06
 
 - [成对比较怎么排名：Bradley-Terry 强度估计](2027/03-March/trends/2027-03-06-bradley-terry.md) — trends

@@ -289,6 +289,7 @@
 
 ## Open Source
 
+- 2027-03-07 — [拿到一个 LICENSE 文件：识别协议与版权年份](2027/03-March/open-source/2027-03-07-license-identify.md)
 - 2027-03-01 — [CODEOWNERS 写错了谁来审：语法校验与归属匹配](2027/03-March/open-source/2027-03-01-codeowners-check.md)
 - 2027-02-24 — [依赖更新机器人没动静？检查 dependabot.yml](2027/02-February/open-source/2027-02-24-dependabot-audit.md)
 - 2027-02-18 — [下个版本该升哪一位：从提交计算下一个版本号](2027/02-February/open-source/2027-02-18-next-version.md)
