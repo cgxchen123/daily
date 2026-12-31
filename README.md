@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：396
-- 最后更新：2027-01-01（最新归档文章日期：2027-01-29）
+- 总文章数：397
+- 最后更新：2027-01-01（最新归档文章日期：2027-01-30）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 54、ai-tools 48、security 49、git-github 46、automation 48、open-source 46、engineering 54、trends 51
+- 分类统计：python 54、ai-tools 48、security 49、git-github 47、automation 48、open-source 46、engineering 54、trends 51
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-01-29，共 394 个已覆盖自然日；现有文章文件 396 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-01-30，共 395 个已覆盖自然日；现有文章文件 397 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-01-30 — 同一个作者三个邮箱：用 .mailmap 归并贡献者身份](2027/01-January/git-github/2027-01-30-mailmap-audit.md)
 - [2027-01-29 — 论文和软件怎么被正确引用：CITATION.cff 校验](2027/01-January/open-source/2027-01-29-citation-cff.md)
 - [2027-01-28 — 别每次都新建连接：用资源池限制数量、超时等待与归还复用](2027/01-January/engineering/2027-01-28-resource-pool.md)
 - [2027-01-27 — Git 对象到底存了什么：手算 blob 哈希理解内容寻址](2027/01-January/git-github/2027-01-27-git-objects-blob-hash.md)
@@ -135,6 +136,7 @@
 
 ## 按日期浏览
 
+- [2027-01-30](INDEX_BY_DATE.md#2027-01-30)
 - [2027-01-29](INDEX_BY_DATE.md#2027-01-29)
 - [2027-01-28](INDEX_BY_DATE.md#2027-01-28)
 - [2027-01-27](INDEX_BY_DATE.md#2027-01-27)

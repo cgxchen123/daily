@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-01-30
+
+- [同一个作者三个邮箱：用 .mailmap 归并贡献者身份](2027/01-January/git-github/2027-01-30-mailmap-audit.md) — git-github
+
 ## 2027-01-29
 
 - [论文和软件怎么被正确引用：CITATION.cff 校验](2027/01-January/open-source/2027-01-29-citation-cff.md) — open-source
