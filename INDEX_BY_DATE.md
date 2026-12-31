@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-01-02
+
+- [向量检索前先归一化：余弦相似度与 top-k 的几个坑](2027/01-January/ai-tools/2027-01-02-vector-search-normalization.md) — ai-tools
+
 ## 2027-01-01
 
 - [引入依赖前先查许可证兼容性：用规则矩阵挡住 GPL/AGPL 混入宽松项目](2027/01-January/open-source/2027-01-01-license-compatibility-check.md) — open-source

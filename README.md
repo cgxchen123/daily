@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：368
-- 最后更新：2027-01-01（最新归档文章日期：2027-01-01）
+- 总文章数：369
+- 最后更新：2027-01-01（最新归档文章日期：2027-01-02）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 51、ai-tools 44、security 46、git-github 42、automation 45、open-source 42、engineering 50、trends 48
+- 分类统计：python 51、ai-tools 45、security 46、git-github 42、automation 45、open-source 42、engineering 50、trends 48
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-01-01，共 366 个已覆盖自然日；现有文章文件 368 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-01-02，共 367 个已覆盖自然日；现有文章文件 369 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-01-02 — 向量检索前先归一化：余弦相似度与 top-k 的几个坑](2027/01-January/ai-tools/2027-01-02-vector-search-normalization.md)
 - [2027-01-01 — 引入依赖前先查许可证兼容性：用规则矩阵挡住 GPL/AGPL 混入宽松项目](2027/01-January/open-source/2027-01-01-license-compatibility-check.md)
 - [2026-12-31 — 看起来一样的字符为什么不相等：比较与存储前先做 Unicode 规范化](2026/12-December/python/2026-12-31-unicode-normalization.md)
 - [2026-12-30 — .gitignore 别漏掉该忽略的：用简化匹配规则审计常见敏感与生成文件](2026/12-December/git-github/2026-12-30-gitignore-audit.md)
@@ -107,6 +108,7 @@
 
 ## 按日期浏览
 
+- [2027-01-02](INDEX_BY_DATE.md#2027-01-02)
 - [2027-01-01](INDEX_BY_DATE.md#2027-01-01)
 - [2026-12-31](INDEX_BY_DATE.md#2026-12-31)
 - [2026-12-30](INDEX_BY_DATE.md#2026-12-30)
