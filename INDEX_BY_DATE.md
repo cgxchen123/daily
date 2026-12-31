@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-12-07
+
+- [模型说“90% 确定”真的准吗：用 ECE 衡量置信度校准](2026/12-December/trends/2026-12-07-confidence-calibration-ece.md) — trends
+
 ## 2026-12-06
 
 - [流式响应别用 split 硬切：按规范解析 SSE 事件流](2026/12-December/ai-tools/2026-12-06-sse-event-stream-parser.md) — ai-tools

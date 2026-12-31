@@ -324,6 +324,7 @@
 
 ## Trends
 
+- 2026-12-07 — [模型说“90% 确定”真的准吗：用 ECE 衡量置信度校准](2026/12-December/trends/2026-12-07-confidence-calibration-ece.md)
 - 2026-12-02 — [RAG 检索别把相似片段都塞进去：用 MMR 做多样性重排](2026/12-December/trends/2026-12-02-mmr-diversity-rerank.md)
 - 2026-11-29 — [评测分数差 2% 别急着换模型：用置信区间与配对检验判断差异是否可信](2026/11-November/trends/2026-11-29-eval-confidence-and-paired-test.md)
 - 2026-11-23 — [提示词缓存别假设命中：从 usage 字段统计缓存命中率与节省](2026/11-November/trends/2026-11-23-prompt-cache-usage-report.md)
