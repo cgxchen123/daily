@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-03-06
+
+- [成对比较怎么排名：Bradley-Terry 强度估计](2027/03-March/trends/2027-03-06-bradley-terry.md) — trends
+
 ## 2027-03-05
 
 - [cron 表达式解析：算出下一次运行时间](2027/03-March/automation/2027-03-05-cron-next-run.md) — automation
