@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-03-01
+
+- [CODEOWNERS 写错了谁来审：语法校验与归属匹配](2027/03-March/open-source/2027-03-01-codeowners-check.md) — open-source
+
 ## 2027-02-28
 
 - [日志别一条一条发：按大小与时间批量聚合](2027/02-February/automation/2027-02-28-batcher.md) — automation
