@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-12-28
+
+- [检索结果别只看最高分：用阈值与 top1-top2 间隔判断是否可信](2026/12-December/trends/2026-12-28-retrieval-confidence-gate.md) — trends
+
 ## 2026-12-27
 
 - [批处理跑完别只打一行 done：用结果报告汇总成败与耗时](2026/12-December/automation/2026-12-27-batch-run-report.md) — automation

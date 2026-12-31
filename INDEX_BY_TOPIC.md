@@ -342,6 +342,7 @@
 
 ## Trends
 
+- 2026-12-28 — [检索结果别只看最高分：用阈值与 top1-top2 间隔判断是否可信](2026/12-December/trends/2026-12-28-retrieval-confidence-gate.md)
 - 2026-12-24 — [代码生成评测别只看一次通过率：用 pass@k 的无偏估计衡量多次采样](2026/12-December/trends/2026-12-24-pass-at-k-estimator.md)
 - 2026-12-15 — [关键词和向量分数不能直接相加：用 RRF 融合两路检索结果](2026/12-December/trends/2026-12-15-rrf-hybrid-retrieval.md)
 - 2026-12-07 — [模型说“90% 确定”真的准吗：用 ECE 衡量置信度校准](2026/12-December/trends/2026-12-07-confidence-calibration-ece.md)
