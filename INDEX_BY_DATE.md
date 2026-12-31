@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-12-17
+
+- [重试别所有客户端一起冲：用 full/equal/decorrelated jitter 打散退避](2026/12-December/automation/2026-12-17-retry-backoff-jitter.md) — automation
+
 ## 2026-12-16
 
 - [API Key 别自己拼随机数：用 secrets 生成、哈希存储与脱敏展示](2026/12-December/security/2026-12-16-secrets-api-key-lifecycle.md) — security
