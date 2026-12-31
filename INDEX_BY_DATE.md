@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-03-09
+
+- [金额分摊别用浮点数：Decimal 均分与按权重分配](2027/03-March/python/2027-03-09-money-split.md) — python
+
 ## 2027-03-08
 
 - [git tag 版本序列校验：排序、重复与预发布](2027/03-March/git-github/2027-03-08-tag-sequence.md) — git-github

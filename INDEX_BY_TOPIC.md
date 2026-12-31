@@ -2,6 +2,7 @@
 
 ## Python
 
+- 2027-03-09 — [金额分摊别用浮点数：Decimal 均分与按权重分配](2027/03-March/python/2027-03-09-money-split.md)
 - 2027-02-07 — [别再手工加 8 小时：用 zoneinfo 处理时区与夏令时](2027/02-February/python/2027-02-07-timezone-convert.md)
 - 2027-01-26 — [配置改了什么一眼看清：用 difflib 生成统一差异与相似度](2027/01-January/python/2027-01-26-difflib-text-diff.md)
 - 2027-01-18 — [批处理别先转成 list：用 itertools.batched 与 islice 惰性分块](2027/01-January/python/2027-01-18-itertools-batched-chunks.md)
