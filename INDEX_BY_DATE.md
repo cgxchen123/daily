@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-01-24
+
+- [评测分数突然变高？先查评测集污染：用 n-gram 重叠做近似检测](2027/01-January/trends/2027-01-24-contamination-ngram-check.md) — trends
+
 ## 2027-01-23
 
 - [别把 TLS 证书校验关掉：用默认上下文与配置审计守住连接](2027/01-January/security/2027-01-23-tls-context-audit.md) — security

@@ -366,6 +366,7 @@
 
 ## Trends
 
+- 2027-01-24 — [评测分数突然变高？先查评测集污染：用 n-gram 重叠做近似检测](2027/01-January/trends/2027-01-24-contamination-ngram-check.md)
 - 2027-01-16 — [排序结果别只看对没对：用 nDCG@k 衡量多级相关性](2027/01-January/trends/2027-01-16-ndcg-at-k.md)
 - 2027-01-08 — [一致率 90% 不代表标注靠谱：用 Cohen's kappa 扣除随机一致](2027/01-January/trends/2027-01-08-cohen-kappa-agreement.md)
 - 2026-12-28 — [检索结果别只看最高分：用阈值与 top1-top2 间隔判断是否可信](2026/12-December/trends/2026-12-28-retrieval-confidence-gate.md)

@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：390
-- 最后更新：2027-01-01（最新归档文章日期：2027-01-23）
+- 总文章数：391
+- 最后更新：2027-01-01（最新归档文章日期：2027-01-24）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 53、ai-tools 47、security 49、git-github 45、automation 48、open-source 45、engineering 53、trends 50
+- 分类统计：python 53、ai-tools 47、security 49、git-github 45、automation 48、open-source 45、engineering 53、trends 51
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-01-23，共 388 个已覆盖自然日；现有文章文件 390 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-01-24，共 389 个已覆盖自然日；现有文章文件 391 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-01-24 — 评测分数突然变高？先查评测集污染：用 n-gram 重叠做近似检测](2027/01-January/trends/2027-01-24-contamination-ngram-check.md)
 - [2027-01-23 — 别把 TLS 证书校验关掉：用默认上下文与配置审计守住连接](2027/01-January/security/2027-01-23-tls-context-audit.md)
 - [2027-01-22 — 目录被改了什么？用哈希清单校验发布包与备份](2027/01-January/automation/2027-01-22-dir-manifest-verify.md)
 - [2027-01-21 — 发布前先审一遍 pyproject.toml：用 tomllib 检查必填字段与常见遗漏](2027/01-January/open-source/2027-01-21-pyproject-audit.md)
@@ -129,6 +130,7 @@
 
 ## 按日期浏览
 
+- [2027-01-24](INDEX_BY_DATE.md#2027-01-24)
 - [2027-01-23](INDEX_BY_DATE.md#2027-01-23)
 - [2027-01-22](INDEX_BY_DATE.md#2027-01-22)
 - [2027-01-21](INDEX_BY_DATE.md#2027-01-21)
