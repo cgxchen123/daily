@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：328
-- 最后更新：2027-01-01（最新归档文章日期：2026-11-22）
+- 总文章数：329
+- 最后更新：2027-01-01（最新归档文章日期：2026-11-23）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 45、ai-tools 39、security 39、git-github 38、automation 40、open-source 39、engineering 47、trends 41
+- 分类统计：python 45、ai-tools 39、security 39、git-github 38、automation 40、open-source 39、engineering 47、trends 42
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2026-11-22，共 326 个已覆盖自然日；现有文章文件 328 篇。当前仍缺 2026-11-23 至 2026-12-31 的 39 个自然日；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2026-11-23，共 327 个已覆盖自然日；现有文章文件 329 篇。当前仍缺 2026-11-24 至 2026-12-31 的 38 个自然日；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2026-11-23 — 提示词缓存别假设命中：从 usage 字段统计缓存命中率与节省](2026/11-November/trends/2026-11-23-prompt-cache-usage-report.md)
 - [2026-11-22 — 清理旧文件先别直接删：用保留窗口、dry-run 与路径边界保护](2026/11-November/engineering/2026-11-22-prune-files-safely.md)
 - [2026-11-21 — 开源贡献要能追溯：用 DCO 签名检查每个提交的 Signed-off-by](2026/11-November/open-source/2026-11-21-dco-signoff-check.md)
 - [2026-11-20 — 换行别让 diff 整文件变红：用 .gitattributes 与检查脚本统一文本换行](2026/11-November/git-github/2026-11-20-line-endings-check.md)
@@ -67,6 +68,7 @@
 
 ## 按日期浏览
 
+- [2026-11-23](INDEX_BY_DATE.md#2026-11-23)
 - [2026-11-22](INDEX_BY_DATE.md#2026-11-22)
 - [2026-11-21](INDEX_BY_DATE.md#2026-11-21)
 - [2026-11-20](INDEX_BY_DATE.md#2026-11-20)

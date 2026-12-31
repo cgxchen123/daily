@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-11-23
+
+- [提示词缓存别假设命中：从 usage 字段统计缓存命中率与节省](2026/11-November/trends/2026-11-23-prompt-cache-usage-report.md) — trends
+
 ## 2026-11-22
 
 - [清理旧文件先别直接删：用保留窗口、dry-run 与路径边界保护](2026/11-November/engineering/2026-11-22-prune-files-safely.md) — engineering

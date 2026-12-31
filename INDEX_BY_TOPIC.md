@@ -313,6 +313,7 @@
 
 ## Trends
 
+- 2026-11-23 — [提示词缓存别假设命中：从 usage 字段统计缓存命中率与节省](2026/11-November/trends/2026-11-23-prompt-cache-usage-report.md)
 - 2026-11-13 — [RAG 切分要可复现：固定窗口、重叠与句子边界规则](2026/11-November/trends/2026-11-13-rag-chunking-reproducible.md)
 - 2026-11-01 — [离线协作不是传文件：用最小 CRDT 看懂多端状态合并](2026/11-November/trends/2026-11-01-local-first-crdt-grow-only-set.md)
 - 2026-10-25 — [Agent 工作流别只记最终答案：用 trace_id 串起工具调用](2026/10-October/trends/2026-10-25-agent-workflow-trace-context.md)
