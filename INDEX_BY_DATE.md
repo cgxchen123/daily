@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-12-02
+
+- [RAG 检索别把相似片段都塞进去：用 MMR 做多样性重排](2026/12-December/trends/2026-12-02-mmr-diversity-rerank.md) — trends
+
 ## 2026-12-01
 
 - [提示词模板别到线上才缺变量：渲染前校验占位符与多余参数](2026/12-December/ai-tools/2026-12-01-prompt-template-variables.md) — ai-tools
