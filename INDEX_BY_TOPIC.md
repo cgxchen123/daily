@@ -169,6 +169,7 @@
 
 ## Git / GitHub
 
+- 2027-02-17 — [删未跟踪文件前先看清单：git clean 干跑审查](2027/02-February/git-github/2027-02-17-clean-dryrun.md)
 - 2027-02-12 — [审查记录别只留在 PR 评论里：git notes 状态汇总](2027/02-February/git-github/2027-02-12-review-notes.md)
 - 2027-02-08 — [审查意见别单独堆提交：fixup! 与 autosquash 计划](2027/02-February/git-github/2027-02-08-fixup-plan.md)
 - 2027-02-03 — [git config 里别留这几个危险设置：配置审计](2027/02-February/git-github/2027-02-03-git-config-audit.md)

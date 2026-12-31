@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-02-17
+
+- [删未跟踪文件前先看清单：git clean 干跑审查](2027/02-February/git-github/2027-02-17-clean-dryrun.md) — git-github
+
 ## 2027-02-16
 
 - [Ctrl+C 别让任务停在半路：优雅停止标志与安全点退出](2027/02-February/automation/2027-02-16-graceful-shutdown.md) — automation
