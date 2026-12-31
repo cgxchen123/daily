@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-02-24
+
+- [依赖更新机器人没动静？检查 dependabot.yml](2027/02-February/open-source/2027-02-24-dependabot-audit.md) — open-source
+
 ## 2027-02-23
 
 - [stash 越攒越多：清理遗留的临时保存](2027/02-February/git-github/2027-02-23-stash-audit.md) — git-github
