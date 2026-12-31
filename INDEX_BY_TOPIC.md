@@ -349,6 +349,7 @@
 
 ## Engineering
 
+- 2027-03-10 — [带过期时间的租约锁：获取、续约与抢占](2027/03-March/engineering/2027-03-10-lease-lock.md)
 - 2027-02-19 — [缓存穿透别全打到数据库：布隆过滤器](2027/02-February/engineering/2027-02-19-bloom-filter.md)
 - 2027-01-28 — [别每次都新建连接：用资源池限制数量、超时等待与归还复用](2027/01-January/engineering/2027-01-28-resource-pool.md)
 - 2027-01-20 — [相同请求别重复打下游：用 singleflight 合并并发调用](2027/01-January/engineering/2027-01-20-singleflight-request-coalescing.md)

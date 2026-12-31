@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-03-10
+
+- [带过期时间的租约锁：获取、续约与抢占](2027/03-March/engineering/2027-03-10-lease-lock.md) — engineering
+
 ## 2027-03-09
 
 - [金额分摊别用浮点数：Decimal 均分与按权重分配](2027/03-March/python/2027-03-09-money-split.md) — python
