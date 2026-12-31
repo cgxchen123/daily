@@ -115,6 +115,7 @@
 
 ## Security
 
+- 2027-02-20 — [用户给的 URL 别直接请求：SSRF 防护检查](2027/02-February/security/2027-02-20-ssrf-guard.md)
 - 2027-02-14 — [下载文件名别直接拼路径：safe_join 防目录穿越](2027/02-February/security/2027-02-14-safe-path.md)
 - 2027-02-04 — [登录后的 next 参数别乱跳：开放重定向校验](2027/02-February/security/2027-02-04-redirect-guard.md)
 - 2027-01-23 — [别把 TLS 证书校验关掉：用默认上下文与配置审计守住连接](2027/01-January/security/2027-01-23-tls-context-audit.md)

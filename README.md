@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：417
-- 最后更新：2027-01-01（最新归档文章日期：2027-02-19）
+- 总文章数：418
+- 最后更新：2027-01-01（最新归档文章日期：2027-02-20）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 55、ai-tools 51、security 51、git-github 51、automation 51、open-source 51、engineering 55、trends 52
+- 分类统计：python 55、ai-tools 51、security 52、git-github 51、automation 51、open-source 51、engineering 55、trends 52
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-02-19，共 415 个已覆盖自然日；现有文章文件 417 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-02-20，共 416 个已覆盖自然日；现有文章文件 418 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-02-20 — 用户给的 URL 别直接请求：SSRF 防护检查](2027/02-February/security/2027-02-20-ssrf-guard.md)
 - [2027-02-19 — 缓存穿透别全打到数据库：布隆过滤器](2027/02-February/engineering/2027-02-19-bloom-filter.md)
 - [2027-02-18 — 下个版本该升哪一位：从提交计算下一个版本号](2027/02-February/open-source/2027-02-18-next-version.md)
 - [2027-02-17 — 删未跟踪文件前先看清单：git clean 干跑审查](2027/02-February/git-github/2027-02-17-clean-dryrun.md)
@@ -156,6 +157,7 @@
 
 ## 按日期浏览
 
+- [2027-02-20](INDEX_BY_DATE.md#2027-02-20)
 - [2027-02-19](INDEX_BY_DATE.md#2027-02-19)
 - [2027-02-18](INDEX_BY_DATE.md#2027-02-18)
 - [2027-02-17](INDEX_BY_DATE.md#2027-02-17)

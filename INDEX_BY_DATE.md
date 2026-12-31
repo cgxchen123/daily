@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-02-20
+
+- [用户给的 URL 别直接请求：SSRF 防护检查](2027/02-February/security/2027-02-20-ssrf-guard.md) — security
+
 ## 2027-02-19
 
 - [缓存穿透别全打到数据库：布隆过滤器](2027/02-February/engineering/2027-02-19-bloom-filter.md) — engineering
