@@ -352,6 +352,7 @@
 
 ## Trends
 
+- 2027-01-08 — [一致率 90% 不代表标注靠谱：用 Cohen's kappa 扣除随机一致](2027/01-January/trends/2027-01-08-cohen-kappa-agreement.md)
 - 2026-12-28 — [检索结果别只看最高分：用阈值与 top1-top2 间隔判断是否可信](2026/12-December/trends/2026-12-28-retrieval-confidence-gate.md)
 - 2026-12-24 — [代码生成评测别只看一次通过率：用 pass@k 的无偏估计衡量多次采样](2026/12-December/trends/2026-12-24-pass-at-k-estimator.md)
 - 2026-12-15 — [关键词和向量分数不能直接相加：用 RRF 融合两路检索结果](2026/12-December/trends/2026-12-15-rrf-hybrid-retrieval.md)

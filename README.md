@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：374
-- 最后更新：2027-01-01（最新归档文章日期：2027-01-07）
+- 总文章数：375
+- 最后更新：2027-01-01（最新归档文章日期：2027-01-08）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 51、ai-tools 45、security 47、git-github 43、automation 46、open-source 43、engineering 51、trends 48
+- 分类统计：python 51、ai-tools 45、security 47、git-github 43、automation 46、open-source 43、engineering 51、trends 49
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-01-07，共 372 个已覆盖自然日；现有文章文件 374 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-01-08，共 373 个已覆盖自然日；现有文章文件 375 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-01-08 — 一致率 90% 不代表标注靠谱：用 Cohen's kappa 扣除随机一致](2027/01-January/trends/2027-01-08-cohen-kappa-agreement.md)
 - [2027-01-07 — 依赖版本范围别凭感觉写：解析 ^ 与 ~ 并判断版本是否满足](2027/01-January/open-source/2027-01-07-semver-range-matcher.md)
 - [2027-01-06 — CORS 别配成反射任意来源：写一个响应头审计器](2027/01-January/security/2027-01-06-cors-header-audit.md)
 - [2027-01-05 — 合并冲突别把标记提交进去：写一个残留冲突标记扫描器](2027/01-January/git-github/2027-01-05-conflict-marker-scanner.md)
@@ -113,6 +114,7 @@
 
 ## 按日期浏览
 
+- [2027-01-08](INDEX_BY_DATE.md#2027-01-08)
 - [2027-01-07](INDEX_BY_DATE.md#2027-01-07)
 - [2027-01-06](INDEX_BY_DATE.md#2027-01-06)
 - [2027-01-05](INDEX_BY_DATE.md#2027-01-05)
