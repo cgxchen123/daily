@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-12-19
+
+- [缓存别只存不管：用 TTL 与 LRU 控制过期和容量](2026/12-December/engineering/2026-12-19-ttl-lru-cache.md) — engineering
+
 ## 2026-12-18
 
 - [分支名别随手起：用脚本校验 type/slug 并自动从标题生成](2026/12-December/git-github/2026-12-18-branch-name-convention.md) — git-github
