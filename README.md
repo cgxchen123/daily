@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：419
-- 最后更新：2027-01-01（最新归档文章日期：2027-02-21）
+- 总文章数：420
+- 最后更新：2027-01-01（最新归档文章日期：2027-02-22）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 55、ai-tools 51、security 52、git-github 51、automation 52、open-source 51、engineering 55、trends 52
+- 分类统计：python 55、ai-tools 52、security 52、git-github 51、automation 52、open-source 51、engineering 55、trends 52
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-02-21，共 417 个已覆盖自然日；现有文章文件 419 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-02-22，共 418 个已覆盖自然日；现有文章文件 420 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-02-22 — 相同的模型请求别重复花钱：响应缓存](2027/02-February/ai-tools/2027-02-22-response-cache.md)
 - [2027-02-21 — 配置文件改了三次只保存一次：事件去抖 Debouncer](2027/02-February/automation/2027-02-21-debounce.md)
 - [2027-02-20 — 用户给的 URL 别直接请求：SSRF 防护检查](2027/02-February/security/2027-02-20-ssrf-guard.md)
 - [2027-02-19 — 缓存穿透别全打到数据库：布隆过滤器](2027/02-February/engineering/2027-02-19-bloom-filter.md)
@@ -158,6 +159,7 @@
 
 ## 按日期浏览
 
+- [2027-02-22](INDEX_BY_DATE.md#2027-02-22)
 - [2027-02-21](INDEX_BY_DATE.md#2027-02-21)
 - [2027-02-20](INDEX_BY_DATE.md#2027-02-20)
 - [2027-02-19](INDEX_BY_DATE.md#2027-02-19)

@@ -60,6 +60,7 @@
 
 ## AI Tools
 
+- 2027-02-22 — [相同的模型请求别重复花钱：响应缓存](2027/02-February/ai-tools/2027-02-22-response-cache.md)
 - 2027-02-15 — [评测集太大跑不完：分层抽样与固定种子](2027/02-February/ai-tools/2027-02-15-stratified-sample.md)
 - 2027-02-09 — [别等月底账单才发现：模型调用费用预算熔断](2027/02-February/ai-tools/2027-02-09-cost-budget.md)
 - 2027-02-01 — [模型一次要调多个工具：并发执行、保序与超时隔离](2027/02-February/ai-tools/2027-02-01-tool-fanout.md)

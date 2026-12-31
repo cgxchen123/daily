@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-02-22
+
+- [相同的模型请求别重复花钱：响应缓存](2027/02-February/ai-tools/2027-02-22-response-cache.md) — ai-tools
+
 ## 2027-02-21
 
 - [配置文件改了三次只保存一次：事件去抖 Debouncer](2027/02-February/automation/2027-02-21-debounce.md) — automation
