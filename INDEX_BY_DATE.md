@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-12-31
+
+- [看起来一样的字符为什么不相等：比较与存储前先做 Unicode 规范化](2026/12-December/python/2026-12-31-unicode-normalization.md) — python
+
 ## 2026-12-30
 
 - [.gitignore 别漏掉该忽略的：用简化匹配规则审计常见敏感与生成文件](2026/12-December/git-github/2026-12-30-gitignore-audit.md) — git-github
