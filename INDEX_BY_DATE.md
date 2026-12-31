@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-02-16
+
+- [Ctrl+C 别让任务停在半路：优雅停止标志与安全点退出](2027/02-February/automation/2027-02-16-graceful-shutdown.md) — automation
+
 ## 2027-02-15
 
 - [评测集太大跑不完：分层抽样与固定种子](2027/02-February/ai-tools/2027-02-15-stratified-sample.md) — ai-tools

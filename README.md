@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：413
-- 最后更新：2027-01-01（最新归档文章日期：2027-02-15）
+- 总文章数：414
+- 最后更新：2027-01-01（最新归档文章日期：2027-02-16）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 55、ai-tools 51、security 51、git-github 50、automation 50、open-source 50、engineering 54、trends 52
+- 分类统计：python 55、ai-tools 51、security 51、git-github 50、automation 51、open-source 50、engineering 54、trends 52
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-02-15，共 411 个已覆盖自然日；现有文章文件 413 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-02-16，共 412 个已覆盖自然日；现有文章文件 414 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-02-16 — Ctrl+C 别让任务停在半路：优雅停止标志与安全点退出](2027/02-February/automation/2027-02-16-graceful-shutdown.md)
 - [2027-02-15 — 评测集太大跑不完：分层抽样与固定种子](2027/02-February/ai-tools/2027-02-15-stratified-sample.md)
 - [2027-02-14 — 下载文件名别直接拼路径：safe_join 防目录穿越](2027/02-February/security/2027-02-14-safe-path.md)
 - [2027-02-13 — CHANGELOG 别写成一锅粥：Keep a Changelog 格式检查](2027/02-February/open-source/2027-02-13-changelog-lint.md)
@@ -152,6 +153,7 @@
 
 ## 按日期浏览
 
+- [2027-02-16](INDEX_BY_DATE.md#2027-02-16)
 - [2027-02-15](INDEX_BY_DATE.md#2027-02-15)
 - [2027-02-14](INDEX_BY_DATE.md#2027-02-14)
 - [2027-02-13](INDEX_BY_DATE.md#2027-02-13)
