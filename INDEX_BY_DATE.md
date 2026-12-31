@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-12-06
+
+- [流式响应别用 split 硬切：按规范解析 SSE 事件流](2026/12-December/ai-tools/2026-12-06-sse-event-stream-parser.md) — ai-tools
+
 ## 2026-12-05
 
 - [批处理别一次开一百个线程：用有界线程池收集每个任务的成败](2026/12-December/automation/2026-12-05-bounded-batch-runner.md) — automation

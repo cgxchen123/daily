@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：341
-- 最后更新：2027-01-01（最新归档文章日期：2026-12-05）
+- 总文章数：342
+- 最后更新：2027-01-01（最新归档文章日期：2026-12-06）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 47、ai-tools 41、security 42、git-github 39、automation 42、open-source 39、engineering 47、trends 44
+- 分类统计：python 47、ai-tools 42、security 42、git-github 39、automation 42、open-source 39、engineering 47、trends 44
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2026-12-05，共 339 个已覆盖自然日；现有文章文件 341 篇。当前仍缺 2026-12-06 至 2026-12-31 的 26 个自然日；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2026-12-06，共 340 个已覆盖自然日；现有文章文件 342 篇。当前仍缺 2026-12-07 至 2026-12-31 的 25 个自然日；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2026-12-06 — 流式响应别用 split 硬切：按规范解析 SSE 事件流](2026/12-December/ai-tools/2026-12-06-sse-event-stream-parser.md)
 - [2026-12-05 — 批处理别一次开一百个线程：用有界线程池收集每个任务的成败](2026/12-December/automation/2026-12-05-bounded-batch-runner.md)
 - [2026-12-04 — 日志里缺请求 ID？用 contextvars 在线程和协程间传递上下文](2026/12-December/python/2026-12-04-contextvars-request-id.md)
 - [2026-12-03 — 导出表格别让单元格变成公式：CSV 公式注入与防护前缀](2026/12-December/security/2026-12-03-csv-formula-injection-guard.md)
@@ -80,6 +81,7 @@
 
 ## 按日期浏览
 
+- [2026-12-06](INDEX_BY_DATE.md#2026-12-06)
 - [2026-12-05](INDEX_BY_DATE.md#2026-12-05)
 - [2026-12-04](INDEX_BY_DATE.md#2026-12-04)
 - [2026-12-03](INDEX_BY_DATE.md#2026-12-03)
