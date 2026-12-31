@@ -60,6 +60,7 @@
 
 ## AI Tools
 
+- 2027-02-15 — [评测集太大跑不完：分层抽样与固定种子](2027/02-February/ai-tools/2027-02-15-stratified-sample.md)
 - 2027-02-09 — [别等月底账单才发现：模型调用费用预算熔断](2027/02-February/ai-tools/2027-02-09-cost-budget.md)
 - 2027-02-01 — [模型一次要调多个工具：并发执行、保序与超时隔离](2027/02-February/ai-tools/2027-02-01-tool-fanout.md)
 - 2027-01-25 — [别为同一段文本反复算向量：用内容寻址缓存 embedding 调用](2027/01-January/ai-tools/2027-01-25-embedding-cache.md)

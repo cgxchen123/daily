@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-02-15
+
+- [评测集太大跑不完：分层抽样与固定种子](2027/02-February/ai-tools/2027-02-15-stratified-sample.md) — ai-tools
+
 ## 2027-02-14
 
 - [下载文件名别直接拼路径：safe_join 防目录穿越](2027/02-February/security/2027-02-14-safe-path.md) — security
