@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-02-11
+
+- [服务启动后别急着跑测试：等待端口与 HTTP 就绪](2027/02-February/automation/2027-02-11-wait-port.md) — automation
+
 ## 2027-02-10
 
 - [编辑器设置别各写各的：.editorconfig 校验](2027/02-February/open-source/2027-02-10-editorconfig-audit.md) — open-source
