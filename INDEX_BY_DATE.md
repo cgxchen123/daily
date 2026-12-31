@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-11-09
+
+- [金额别用浮点数：用 Decimal 解析、整数分存储与明确的拆分规则](2026/11-November/python/2026-11-09-decimal-money-cents.md) — python
+
 ## 2026-11-08
 
 - [合并前先预演冲突：用 git merge-tree 在 CI 里检查合并结果](2026/11-November/git-github/2026-11-08-merge-tree-conflict-preview.md) — git-github
