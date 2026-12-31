@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-02-06
+
+- [模型和 API 都有退役日期：弃用日历检查](2027/02-February/trends/2027-02-06-deprecation-radar.md) — trends
+
 ## 2027-02-05
 
 - [新贡献者的 PR 能不能合：CLA 签署检查](2027/02-February/open-source/2027-02-05-cla-check.md) — open-source
