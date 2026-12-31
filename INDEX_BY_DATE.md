@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-01-16
+
+- [排序结果别只看对没对：用 nDCG@k 衡量多级相关性](2027/01-January/trends/2027-01-16-ndcg-at-k.md) — trends
+
 ## 2027-01-15
 
 - [源文件别漏许可证头：用 SPDX 标识符扫描缺失与不一致](2027/01-January/open-source/2027-01-15-spdx-header-scan.md) — open-source
