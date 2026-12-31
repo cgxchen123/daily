@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-11-22
+
+- [清理旧文件先别直接删：用保留窗口、dry-run 与路径边界保护](2026/11-November/engineering/2026-11-22-prune-files-safely.md) — engineering
+
 ## 2026-11-21
 
 - [开源贡献要能追溯：用 DCO 签名检查每个提交的 Signed-off-by](2026/11-November/open-source/2026-11-21-dco-signoff-check.md) — open-source
