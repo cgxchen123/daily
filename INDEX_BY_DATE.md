@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-02-10
+
+- [编辑器设置别各写各的：.editorconfig 校验](2027/02-February/open-source/2027-02-10-editorconfig-audit.md) — open-source
+
 ## 2027-02-09
 
 - [别等月底账单才发现：模型调用费用预算熔断](2027/02-February/ai-tools/2027-02-09-cost-budget.md) — ai-tools
