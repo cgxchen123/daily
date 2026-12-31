@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-02-07
+
+- [别再手工加 8 小时：用 zoneinfo 处理时区与夏令时](2027/02-February/python/2027-02-07-timezone-convert.md) — python
+
 ## 2027-02-06
 
 - [模型和 API 都有退役日期：弃用日历检查](2027/02-February/trends/2027-02-06-deprecation-radar.md) — trends
