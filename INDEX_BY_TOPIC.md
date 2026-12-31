@@ -287,6 +287,7 @@
 
 ## Engineering
 
+- 2026-12-25 — [下游挂了别一直硬等：用断路器在失败过多时快速拒绝](2026/12-December/engineering/2026-12-25-circuit-breaker.md)
 - 2026-12-19 — [缓存别只存不管：用 TTL 与 LRU 控制过期和容量](2026/12-December/engineering/2026-12-19-ttl-lru-cache.md)
 - 2026-12-12 — [接口限流别用固定窗口：用令牌桶控制突发与平均速率](2026/12-December/engineering/2026-12-12-token-bucket-rate-limit.md)
 - 2026-11-22 — [清理旧文件先别直接删：用保留窗口、dry-run 与路径边界保护](2026/11-November/engineering/2026-11-22-prune-files-safely.md)

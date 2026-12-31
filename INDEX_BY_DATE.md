@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-12-25
+
+- [下游挂了别一直硬等：用断路器在失败过多时快速拒绝](2026/12-December/engineering/2026-12-25-circuit-breaker.md) — engineering
+
 ## 2026-12-24
 
 - [代码生成评测别只看一次通过率：用 pass@k 的无偏估计衡量多次采样](2026/12-December/trends/2026-12-24-pass-at-k-estimator.md) — trends
