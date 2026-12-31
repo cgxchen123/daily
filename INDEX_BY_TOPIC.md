@@ -118,6 +118,7 @@
 
 ## Security
 
+- 2027-03-04 — [HTTP 安全响应头巡检：CSP、HSTS 与版本泄露](2027/03-March/security/2027-03-04-security-headers-audit.md)
 - 2027-02-26 — [API Key 别用 random 生成：secrets 与熵校验](2027/02-February/security/2027-02-26-token-gen.md)
 - 2027-02-20 — [用户给的 URL 别直接请求：SSRF 防护检查](2027/02-February/security/2027-02-20-ssrf-guard.md)
 - 2027-02-14 — [下载文件名别直接拼路径：safe_join 防目录穿越](2027/02-February/security/2027-02-14-safe-path.md)
