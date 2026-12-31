@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-11-16
+
+- [翻页别用 offset：用稳定排序键实现游标分页](2026/11-November/engineering/2026-11-16-cursor-pagination.md) — engineering
+
 ## 2026-11-15
 
 - [文件到达后别立刻处理：等文件稳定再读取](2026/11-November/automation/2026-11-15-wait-until-file-stable.md) — automation
