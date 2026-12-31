@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-01-05
+
+- [合并冲突别把标记提交进去：写一个残留冲突标记扫描器](2027/01-January/git-github/2027-01-05-conflict-marker-scanner.md) — git-github
+
 ## 2027-01-04
 
 - [任务依赖别靠手排顺序：用拓扑排序检测环并生成执行计划](2027/01-January/automation/2027-01-04-task-dag-topological-sort.md) — automation

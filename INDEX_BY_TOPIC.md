@@ -154,6 +154,7 @@
 
 ## Git / GitHub
 
+- 2027-01-05 — [合并冲突别把标记提交进去：写一个残留冲突标记扫描器](2027/01-January/git-github/2027-01-05-conflict-marker-scanner.md)
 - 2026-12-30 — [.gitignore 别漏掉该忽略的：用简化匹配规则审计常见敏感与生成文件](2026/12-December/git-github/2026-12-30-gitignore-audit.md)
 - 2026-12-18 — [分支名别随手起：用脚本校验 type/slug 并自动从标题生成](2026/12-December/git-github/2026-12-18-branch-name-convention.md)
 - 2026-12-09 — [贡献者名单别手抄：解析 git log 并按邮箱合并作者](2026/12-December/git-github/2026-12-09-contributors-from-git-log.md)
