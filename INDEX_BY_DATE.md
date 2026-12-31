@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-01-21
+
+- [发布前先审一遍 pyproject.toml：用 tomllib 检查必填字段与常见遗漏](2027/01-January/open-source/2027-01-21-pyproject-audit.md) — open-source
+
 ## 2027-01-20
 
 - [相同请求别重复打下游：用 singleflight 合并并发调用](2027/01-January/engineering/2027-01-20-singleflight-request-coalescing.md) — engineering

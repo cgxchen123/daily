@@ -259,6 +259,7 @@
 
 ## Open Source
 
+- 2027-01-21 — [发布前先审一遍 pyproject.toml：用 tomllib 检查必填字段与常见遗漏](2027/01-January/open-source/2027-01-21-pyproject-audit.md)
 - 2027-01-15 — [源文件别漏许可证头：用 SPDX 标识符扫描缺失与不一致](2027/01-January/open-source/2027-01-15-spdx-header-scan.md)
 - 2027-01-07 — [依赖版本范围别凭感觉写：解析 ^ 与 ~ 并判断版本是否满足](2027/01-January/open-source/2027-01-07-semver-range-matcher.md)
 - 2027-01-01 — [引入依赖前先查许可证兼容性：用规则矩阵挡住 GPL/AGPL 混入宽松项目](2027/01-January/open-source/2027-01-01-license-compatibility-check.md)

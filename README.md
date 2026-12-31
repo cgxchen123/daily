@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：387
-- 最后更新：2027-01-01（最新归档文章日期：2027-01-20）
+- 总文章数：388
+- 最后更新：2027-01-01（最新归档文章日期：2027-01-21）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 53、ai-tools 47、security 48、git-github 45、automation 47、open-source 44、engineering 53、trends 50
+- 分类统计：python 53、ai-tools 47、security 48、git-github 45、automation 47、open-source 45、engineering 53、trends 50
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-01-20，共 385 个已覆盖自然日；现有文章文件 387 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-01-21，共 386 个已覆盖自然日；现有文章文件 388 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-01-21 — 发布前先审一遍 pyproject.toml：用 tomllib 检查必填字段与常见遗漏](2027/01-January/open-source/2027-01-21-pyproject-audit.md)
 - [2027-01-20 — 相同请求别重复打下游：用 singleflight 合并并发调用](2027/01-January/engineering/2027-01-20-singleflight-request-coalescing.md)
 - [2027-01-19 — 子模块配置别随手写：解析 .gitmodules 并审计路径与协议](2027/01-January/git-github/2027-01-19-gitmodules-audit.md)
 - [2027-01-18 — 批处理别先转成 list：用 itertools.batched 与 islice 惰性分块](2027/01-January/python/2027-01-18-itertools-batched-chunks.md)
@@ -126,6 +127,7 @@
 
 ## 按日期浏览
 
+- [2027-01-21](INDEX_BY_DATE.md#2027-01-21)
 - [2027-01-20](INDEX_BY_DATE.md#2027-01-20)
 - [2027-01-19](INDEX_BY_DATE.md#2027-01-19)
 - [2027-01-18](INDEX_BY_DATE.md#2027-01-18)
