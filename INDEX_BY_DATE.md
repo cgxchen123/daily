@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-02-04
+
+- [登录后的 next 参数别乱跳：开放重定向校验](2027/02-February/security/2027-02-04-redirect-guard.md) — security
+
 ## 2027-02-03
 
 - [git config 里别留这几个危险设置：配置审计](2027/02-February/git-github/2027-02-03-git-config-audit.md) — git-github
