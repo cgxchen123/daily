@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-12-29
+
+- [别只要求 8 位加数字：用长度、黑名单与熵估算检查密码强度](2026/12-December/security/2026-12-29-password-strength-check.md) — security
+
 ## 2026-12-28
 
 - [检索结果别只看最高分：用阈值与 top1-top2 间隔判断是否可信](2026/12-December/trends/2026-12-28-retrieval-confidence-gate.md) — trends

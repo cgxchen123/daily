@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：364
-- 最后更新：2027-01-01（最新归档文章日期：2026-12-28）
+- 总文章数：365
+- 最后更新：2027-01-01（最新归档文章日期：2026-12-29）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 50、ai-tools 44、security 45、git-github 41、automation 45、open-source 41、engineering 50、trends 48
+- 分类统计：python 50、ai-tools 44、security 46、git-github 41、automation 45、open-source 41、engineering 50、trends 48
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2026-12-28，共 362 个已覆盖自然日；现有文章文件 364 篇。当前仍缺 2026-12-29 至 2026-12-31 的 3 个自然日；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2026-12-29，共 363 个已覆盖自然日；现有文章文件 365 篇。当前仍缺 2026-12-30 至 2026-12-31 的 2 个自然日；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2026-12-29 — 别只要求 8 位加数字：用长度、黑名单与熵估算检查密码强度](2026/12-December/security/2026-12-29-password-strength-check.md)
 - [2026-12-28 — 检索结果别只看最高分：用阈值与 top1-top2 间隔判断是否可信](2026/12-December/trends/2026-12-28-retrieval-confidence-gate.md)
 - [2026-12-27 — 批处理跑完别只打一行 done：用结果报告汇总成败与耗时](2026/12-December/automation/2026-12-27-batch-run-report.md)
 - [2026-12-26 — JSON 序列化别堆 if：用 singledispatch 按类型扩展编码器](2026/12-December/python/2026-12-26-singledispatch-json-encoder.md)
@@ -103,6 +104,7 @@
 
 ## 按日期浏览
 
+- [2026-12-29](INDEX_BY_DATE.md#2026-12-29)
 - [2026-12-28](INDEX_BY_DATE.md#2026-12-28)
 - [2026-12-27](INDEX_BY_DATE.md#2026-12-27)
 - [2026-12-26](INDEX_BY_DATE.md#2026-12-26)
