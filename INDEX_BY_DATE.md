@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-01-22
+
+- [目录被改了什么？用哈希清单校验发布包与备份](2027/01-January/automation/2027-01-22-dir-manifest-verify.md) — automation
+
 ## 2027-01-21
 
 - [发布前先审一遍 pyproject.toml：用 tomllib 检查必填字段与常见遗漏](2027/01-January/open-source/2027-01-21-pyproject-audit.md) — open-source
