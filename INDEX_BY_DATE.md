@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-12-09
+
+- [贡献者名单别手抄：解析 git log 并按邮箱合并作者](2026/12-December/git-github/2026-12-09-contributors-from-git-log.md) — git-github
+
 ## 2026-12-08
 
 - [二进制协议别靠字符串拼：用 struct 解析帧、长度与 CRC 校验](2026/12-December/python/2026-12-08-struct-binary-frame-parser.md) — python
