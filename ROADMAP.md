@@ -2,14 +2,14 @@
 
 ## 当前状态
 
-- 312 篇文章，覆盖 2026-01-01 至 2026-11-06 共 310 个自然日（2026-10-07、2026-10-11 各有 2 篇，按 12 小时发布窗口规则保留）。
+- 367 篇文章，覆盖 2026-01-01 至 2026-12-31 共 365 个自然日（2026-10-07、2026-10-11 各有 2 篇，按 12 小时发布窗口规则保留）。
 - 8 个固定分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends。
-- 质量门禁：`scripts/check_repository.py` 校验索引链接、frontmatter、文章总数与分类统计、本地链接与锚点；CI（`Quality Gate`）在推送和拉取请求时运行。
-- 2026-11-07 起尚未归档文章，缺口待补。
+- 质量门禁：`scripts/check_repository.py` 校验索引链接、frontmatter、文章总数与分类统计、本地链接与锚点、README 统计与 ROADMAP 状态；CI（`Quality Gate`）在推送和拉取请求时运行。
+- 2026 年全年 365 个自然日已全部覆盖，无缺口；历史重复日期保留。
 
 ## 近期
 
-- 恢复更新或补档：按 `QUALITY_GATE.md` 与 `REGRESSION_CHECKLIST.md` 的要求补写 2026-11-07 之后的文章，每篇需要完整 frontmatter、可运行代码与索引同步，并在补档后更新 README 统计。
+- 2027 年起按既有节奏持续每日更新：按分类轮换与 `QUALITY_GATE.md` 写作，每篇需要完整 frontmatter、可运行代码与索引同步，并在发布后更新 README 统计与 ROADMAP 状态。
 - 保持历史保护原则：不覆盖、不重命名、不删除历史文章；重复日期按发布窗口规则保留。
 
 ## 中期

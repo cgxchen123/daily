@@ -210,3 +210,15 @@
 - 验证方式：确认目标文章路径存在于完整递归 Git Tree；确认日期索引和主题索引均含该路径；发布后回读 README 并逐项验证链接路径与新 Blob SHA。
 - 结果：本轮修复提交后回读验收为准。
 - 状态：候选，等待后续独立窗口验证无副作用。
+
+## 2027-01-01
+
+### IMP-020
+- 日期：2027-01-01
+- 问题：ROADMAP.md 的当前状态停留在 312 篇文章、覆盖 2026-01-01 至 2026-11-06、缺口待补，与仓库实际的 367 篇文章、全年 365 个自然日全覆盖不一致。
+- 证据等级：P0
+- 根因：补档期间每轮只同步 README、INDEX_BY_DATE.md 与 INDEX_BY_TOPIC.md，没有同步 ROADMAP.md；check_repository.py 也没有校验 ROADMAP.md 的统计数字。
+- 改进：更新 ROADMAP.md 的当前状态、近期与中期描述；在 scripts/check_repository.py 增加 check_roadmap()，校验 ROADMAP.md 的文章数、日期范围与自然日数同实际文章一致。
+- 验证方式：运行 python scripts/check_repository.py 应输出 OK；check_roadmap() 对错误文章数、错误日期范围与错误自然日数应分别返回错误。
+- 结果：本地 check_repository.py 通过；错误输入校验见本轮验证记录。
+- 状态：已采用

@@ -81,6 +81,23 @@ def resolve_link(source, target):
     return (source.parent / path_part).resolve()
 
 
+def check_roadmap(roadmap, article_count, article_dates):
+    errors = []
+    match = re.search(r"(\d+) 篇文章", roadmap)
+    if not match or int(match.group(1)) != article_count:
+        errors.append("ROADMAP.md: article count does not match actual article count")
+    if article_dates:
+        earliest = min(article_dates).isoformat()
+        latest = max(article_dates).isoformat()
+        match = re.search(r"覆盖 (\d{4}-\d{2}-\d{2}) 至 (\d{4}-\d{2}-\d{2})", roadmap)
+        if not match or match.groups() != (earliest, latest):
+            errors.append(f"ROADMAP.md: date range does not match {earliest} to {latest}")
+        match = re.search(r"共 (\d+) 个自然日", roadmap)
+        if not match or int(match.group(1)) != len(set(article_dates)):
+            errors.append("ROADMAP.md: natural day count does not match actual covered days")
+    return errors
+
+
 def main():
     errors = []
     articles = collect_articles()
@@ -202,6 +219,9 @@ def main():
         for rel in latest_paths:
             if rel not in readme:
                 errors.append(f"README.md: latest article {rel} not listed")
+
+    roadmap = (ROOT / "ROADMAP.md").read_text(encoding="utf-8")
+    errors.extend(check_roadmap(roadmap, len(articles), article_dates))
 
     if errors:
         print(f"FAIL: {len(errors)} issue(s)")
