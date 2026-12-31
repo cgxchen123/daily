@@ -89,6 +89,7 @@
 - [发布质量门禁](QUALITY_GATE.md)
 - [回归检查清单](REGRESSION_CHECKLIST.md)
 - [改进记录规范](IMPROVEMENT_RECORD_SPEC.md)
+- [路线图](ROADMAP.md)
 
 ## 写作原则
 
