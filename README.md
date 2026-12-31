@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：351
-- 最后更新：2027-01-01（最新归档文章日期：2026-12-15）
+- 总文章数：352
+- 最后更新：2027-01-01（最新归档文章日期：2026-12-16）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 48、ai-tools 43、security 43、git-github 40、automation 43、open-source 40、engineering 48、trends 46
+- 分类统计：python 48、ai-tools 43、security 44、git-github 40、automation 43、open-source 40、engineering 48、trends 46
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2026-12-15，共 349 个已覆盖自然日；现有文章文件 351 篇。当前仍缺 2026-12-16 至 2026-12-31 的 16 个自然日；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2026-12-16，共 350 个已覆盖自然日；现有文章文件 352 篇。当前仍缺 2026-12-17 至 2026-12-31 的 15 个自然日；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2026-12-16 — API Key 别自己拼随机数：用 secrets 生成、哈希存储与脱敏展示](2026/12-December/security/2026-12-16-secrets-api-key-lifecycle.md)
 - [2026-12-15 — 关键词和向量分数不能直接相加：用 RRF 融合两路检索结果](2026/12-December/trends/2026-12-15-rrf-hybrid-retrieval.md)
 - [2026-12-14 — 日志文件别无限变大：用大小阈值与保留份数做轮转](2026/12-December/automation/2026-12-14-log-rotation-by-size.md)
 - [2026-12-13 — 开源仓库别缺治理文件：用一个脚本检查 README、LICENSE、贡献与安全说明](2026/12-December/open-source/2026-12-13-repo-governance-files-check.md)
@@ -90,6 +91,7 @@
 
 ## 按日期浏览
 
+- [2026-12-16](INDEX_BY_DATE.md#2026-12-16)
 - [2026-12-15](INDEX_BY_DATE.md#2026-12-15)
 - [2026-12-14](INDEX_BY_DATE.md#2026-12-14)
 - [2026-12-13](INDEX_BY_DATE.md#2026-12-13)

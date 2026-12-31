@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-12-16
+
+- [API Key 别自己拼随机数：用 secrets 生成、哈希存储与脱敏展示](2026/12-December/security/2026-12-16-secrets-api-key-lifecycle.md) — security
+
 ## 2026-12-15
 
 - [关键词和向量分数不能直接相加：用 RRF 融合两路检索结果](2026/12-December/trends/2026-12-15-rrf-hybrid-retrieval.md) — trends
