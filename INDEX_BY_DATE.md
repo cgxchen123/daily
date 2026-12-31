@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-01-15
+
+- [源文件别漏许可证头：用 SPDX 标识符扫描缺失与不一致](2027/01-January/open-source/2027-01-15-spdx-header-scan.md) — open-source
+
 ## 2027-01-14
 
 - [用户输入写进日志前先清洗：防换行注入伪造日志行](2027/01-January/security/2027-01-14-log-injection-sanitize.md) — security
