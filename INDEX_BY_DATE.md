@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-01-10
+
+- [缓存别把对象锁死在内存里：用 WeakValueDictionary 做自动回收的缓存](2027/01-January/python/2027-01-10-weak-value-cache.md) — python
+
 ## 2027-01-09
 
 - [主模型限流了别整个请求失败：按优先级回退到备用模型并记录尝试](2027/01-January/ai-tools/2027-01-09-model-fallback-chain.md) — ai-tools
