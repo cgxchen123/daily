@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：332
-- 最后更新：2027-01-01（最新归档文章日期：2026-11-26）
+- 总文章数：333
+- 最后更新：2027-01-01（最新归档文章日期：2026-11-27）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 46、ai-tools 40、security 40、git-github 38、automation 40、open-source 39、engineering 47、trends 42
+- 分类统计：python 46、ai-tools 40、security 40、git-github 38、automation 41、open-source 39、engineering 47、trends 42
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2026-11-26，共 330 个已覆盖自然日；现有文章文件 332 篇。当前仍缺 2026-11-27 至 2026-12-31 的 35 个自然日；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2026-11-27，共 331 个已覆盖自然日；现有文章文件 333 篇。当前仍缺 2026-11-28 至 2026-12-31 的 34 个自然日；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2026-11-27 — 环境变量别等跑一半才报错：启动前一次性校验必填项、类型与格式](2026/11-November/automation/2026-11-27-env-config-validate-at-startup.md)
 - [2026-11-26 — 模型调用客户端别写死网络：注入传输层与时钟，让重试和超时可测试](2026/11-November/ai-tools/2026-11-26-llm-client-injectable-transport-clock.md)
 - [2026-11-25 — JWT 校验别只解码不验签：固定算法白名单并检查 exp、nbf 与 aud](2026/11-November/security/2026-11-25-jwt-verify-algorithm-claims.md)
 - [2026-11-24 — 文件编码别靠系统默认：显式 UTF-8、BOM 与换行处理](2026/11-November/python/2026-11-24-utf8-text-io-bom-newlines.md)
@@ -71,6 +72,7 @@
 
 ## 按日期浏览
 
+- [2026-11-27](INDEX_BY_DATE.md#2026-11-27)
 - [2026-11-26](INDEX_BY_DATE.md#2026-11-26)
 - [2026-11-25](INDEX_BY_DATE.md#2026-11-25)
 - [2026-11-24](INDEX_BY_DATE.md#2026-11-24)

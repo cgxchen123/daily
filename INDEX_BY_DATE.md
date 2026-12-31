@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-11-27
+
+- [环境变量别等跑一半才报错：启动前一次性校验必填项、类型与格式](2026/11-November/automation/2026-11-27-env-config-validate-at-startup.md) — automation
+
 ## 2026-11-26
 
 - [模型调用客户端别写死网络：注入传输层与时钟，让重试和超时可测试](2026/11-November/ai-tools/2026-11-26-llm-client-injectable-transport-clock.md) — ai-tools

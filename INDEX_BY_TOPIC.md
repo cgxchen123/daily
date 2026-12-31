@@ -179,6 +179,7 @@
 
 ## Automation
 
+- 2026-11-27 — [环境变量别等跑一半才报错：启动前一次性校验必填项、类型与格式](2026/11-November/automation/2026-11-27-env-config-validate-at-startup.md)
 - 2026-11-19 — [cron 表达式别写错：写一个校验器与下次执行时间预览](2026/11-November/automation/2026-11-19-cron-expression-preview.md)
 - 2026-11-15 — [文件到达后别立刻处理：等文件稳定再读取](2026/11-November/automation/2026-11-15-wait-until-file-stable.md)
 - 2026-11-07 — [生成文件别手动改：用脚本和 CI 检查生成结果是否漂移](2026/11-November/automation/2026-11-07-generated-file-drift-check.md)
