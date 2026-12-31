@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-12-03
+
+- [导出表格别让单元格变成公式：CSV 公式注入与防护前缀](2026/12-December/security/2026-12-03-csv-formula-injection-guard.md) — security
+
 ## 2026-12-02
 
 - [RAG 检索别把相似片段都塞进去：用 MMR 做多样性重排](2026/12-December/trends/2026-12-02-mmr-diversity-rerank.md) — trends
