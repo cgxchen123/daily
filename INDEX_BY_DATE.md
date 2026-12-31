@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-02-03
+
+- [git config 里别留这几个危险设置：配置审计](2027/02-February/git-github/2027-02-03-git-config-audit.md) — git-github
+
 ## 2027-02-02
 
 - [Windows 上拉不下来？检查文件名的跨平台可移植性](2027/02-February/open-source/2027-02-02-portable-paths.md) — open-source
