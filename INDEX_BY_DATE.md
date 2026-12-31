@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-03-03
+
+- [模型输出夹带解释文字：稳健提取 JSON 结果](2027/03-March/ai-tools/2027-03-03-json-output-extract.md) — ai-tools
+
 ## 2027-03-02
 
 - [发布归档前检查 export-ignore：别把测试和 CI 配置打进源码包](2027/03-March/git-github/2027-03-02-export-ignore-check.md) — git-github
