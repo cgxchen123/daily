@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-12-14
+
+- [日志文件别无限变大：用大小阈值与保留份数做轮转](2026/12-December/automation/2026-12-14-log-rotation-by-size.md) — automation
+
 ## 2026-12-13
 
 - [开源仓库别缺治理文件：用一个脚本检查 README、LICENSE、贡献与安全说明](2026/12-December/open-source/2026-12-13-repo-governance-files-check.md) — open-source

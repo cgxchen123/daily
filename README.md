@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：349
-- 最后更新：2027-01-01（最新归档文章日期：2026-12-13）
+- 总文章数：350
+- 最后更新：2027-01-01（最新归档文章日期：2026-12-14）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 48、ai-tools 43、security 43、git-github 40、automation 42、open-source 40、engineering 48、trends 45
+- 分类统计：python 48、ai-tools 43、security 43、git-github 40、automation 43、open-source 40、engineering 48、trends 45
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2026-12-13，共 347 个已覆盖自然日；现有文章文件 349 篇。当前仍缺 2026-12-14 至 2026-12-31 的 18 个自然日；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2026-12-14，共 348 个已覆盖自然日；现有文章文件 350 篇。当前仍缺 2026-12-15 至 2026-12-31 的 17 个自然日；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2026-12-14 — 日志文件别无限变大：用大小阈值与保留份数做轮转](2026/12-December/automation/2026-12-14-log-rotation-by-size.md)
 - [2026-12-13 — 开源仓库别缺治理文件：用一个脚本检查 README、LICENSE、贡献与安全说明](2026/12-December/open-source/2026-12-13-repo-governance-files-check.md)
 - [2026-12-12 — 接口限流别用固定窗口：用令牌桶控制突发与平均速率](2026/12-December/engineering/2026-12-12-token-bucket-rate-limit.md)
 - [2026-12-11 — Agent 别在同一个工具调用上打转：用步数上限与重复调用检测兜底](2026/12-December/ai-tools/2026-12-11-agent-call-guard.md)
@@ -88,6 +89,7 @@
 
 ## 按日期浏览
 
+- [2026-12-14](INDEX_BY_DATE.md#2026-12-14)
 - [2026-12-13](INDEX_BY_DATE.md#2026-12-13)
 - [2026-12-12](INDEX_BY_DATE.md#2026-12-12)
 - [2026-12-11](INDEX_BY_DATE.md#2026-12-11)
