@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-02-23
+
+- [stash 越攒越多：清理遗留的临时保存](2027/02-February/git-github/2027-02-23-stash-audit.md) — git-github
+
 ## 2027-02-22
 
 - [相同的模型请求别重复花钱：响应缓存](2027/02-February/ai-tools/2027-02-22-response-cache.md) — ai-tools
