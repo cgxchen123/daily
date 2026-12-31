@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-01-07
+
+- [依赖版本范围别凭感觉写：解析 ^ 与 ~ 并判断版本是否满足](2027/01-January/open-source/2027-01-07-semver-range-matcher.md) — open-source
+
 ## 2027-01-06
 
 - [CORS 别配成反射任意来源：写一个响应头审计器](2027/01-January/security/2027-01-06-cors-header-audit.md) — security

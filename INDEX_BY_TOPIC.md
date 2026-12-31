@@ -251,6 +251,7 @@
 
 ## Open Source
 
+- 2027-01-07 — [依赖版本范围别凭感觉写：解析 ^ 与 ~ 并判断版本是否满足](2027/01-January/open-source/2027-01-07-semver-range-matcher.md)
 - 2027-01-01 — [引入依赖前先查许可证兼容性：用规则矩阵挡住 GPL/AGPL 混入宽松项目](2027/01-January/open-source/2027-01-01-license-compatibility-check.md)
 - 2026-12-20 — [发布说明别手写：从规范提交生成分组 CHANGELOG](2026/12-December/open-source/2026-12-20-changelog-from-commits.md)
 - 2026-12-13 — [开源仓库别缺治理文件：用一个脚本检查 README、LICENSE、贡献与安全说明](2026/12-December/open-source/2026-12-13-repo-governance-files-check.md)
