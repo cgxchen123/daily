@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-11-10
+
+- [同一错误刷屏会淹没日志：用去重计数与时间窗口保留信号](2026/11-November/engineering/2026-11-10-log-dedup-window.md) — engineering
+
 ## 2026-11-09
 
 - [金额别用浮点数：用 Decimal 解析、整数分存储与明确的拆分规则](2026/11-November/python/2026-11-09-decimal-money-cents.md) — python
