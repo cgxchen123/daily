@@ -231,6 +231,7 @@
 
 ## Automation
 
+- 2027-03-05 — [cron 表达式解析：算出下一次运行时间](2027/03-March/automation/2027-03-05-cron-next-run.md)
 - 2027-02-28 — [日志别一条一条发：按大小与时间批量聚合](2027/02-February/automation/2027-02-28-batcher.md)
 - 2027-02-21 — [配置文件改了三次只保存一次：事件去抖 Debouncer](2027/02-February/automation/2027-02-21-debounce.md)
 - 2027-02-16 — [Ctrl+C 别让任务停在半路：优雅停止标志与安全点退出](2027/02-February/automation/2027-02-16-graceful-shutdown.md)

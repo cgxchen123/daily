@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：430
-- 最后更新：2027-01-01（最新归档文章日期：2027-03-04）
+- 总文章数：431
+- 最后更新：2027-01-01（最新归档文章日期：2027-03-05）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 55、ai-tools 54、security 54、git-github 53、automation 53、open-source 53、engineering 55、trends 53
+- 分类统计：python 55、ai-tools 54、security 54、git-github 53、automation 54、open-source 53、engineering 55、trends 53
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-03-04，共 428 个已覆盖自然日；现有文章文件 430 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-03-05，共 429 个已覆盖自然日；现有文章文件 431 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-03-05 — cron 表达式解析：算出下一次运行时间](2027/03-March/automation/2027-03-05-cron-next-run.md)
 - [2027-03-04 — HTTP 安全响应头巡检：CSP、HSTS 与版本泄露](2027/03-March/security/2027-03-04-security-headers-audit.md)
 - [2027-03-03 — 模型输出夹带解释文字：稳健提取 JSON 结果](2027/03-March/ai-tools/2027-03-03-json-output-extract.md)
 - [2027-03-02 — 发布归档前检查 export-ignore：别把测试和 CI 配置打进源码包](2027/03-March/git-github/2027-03-02-export-ignore-check.md)
@@ -169,6 +170,7 @@
 
 ## 按日期浏览
 
+- [2027-03-05](INDEX_BY_DATE.md#2027-03-05)
 - [2027-03-04](INDEX_BY_DATE.md#2027-03-04)
 - [2027-03-03](INDEX_BY_DATE.md#2027-03-03)
 - [2027-03-02](INDEX_BY_DATE.md#2027-03-02)

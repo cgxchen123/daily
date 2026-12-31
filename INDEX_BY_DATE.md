@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-03-05
+
+- [cron 表达式解析：算出下一次运行时间](2027/03-March/automation/2027-03-05-cron-next-run.md) — automation
+
 ## 2027-03-04
 
 - [HTTP 安全响应头巡检：CSP、HSTS 与版本泄露](2027/03-March/security/2027-03-04-security-headers-audit.md) — security
