@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-01-20
+
+- [相同请求别重复打下游：用 singleflight 合并并发调用](2027/01-January/engineering/2027-01-20-singleflight-request-coalescing.md) — engineering
+
 ## 2027-01-19
 
 - [子模块配置别随手写：解析 .gitmodules 并审计路径与协议](2027/01-January/git-github/2027-01-19-gitmodules-audit.md) — git-github
