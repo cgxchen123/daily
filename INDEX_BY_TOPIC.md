@@ -313,6 +313,7 @@
 
 ## Engineering
 
+- 2027-01-28 — [别每次都新建连接：用资源池限制数量、超时等待与归还复用](2027/01-January/engineering/2027-01-28-resource-pool.md)
 - 2027-01-20 — [相同请求别重复打下游：用 singleflight 合并并发调用](2027/01-January/engineering/2027-01-20-singleflight-request-coalescing.md)
 - 2027-01-11 — [缓存节点增减别全量迁移：用一致性哈希环与虚拟节点分散键](2027/01-January/engineering/2027-01-11-consistent-hash-ring.md)
 - 2027-01-03 — [接口重试怕重复扣款：用幂等键缓存结果并检测请求冲突](2027/01-January/engineering/2027-01-03-idempotency-key-store.md)

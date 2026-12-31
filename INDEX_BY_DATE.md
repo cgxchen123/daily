@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-01-28
+
+- [别每次都新建连接：用资源池限制数量、超时等待与归还复用](2027/01-January/engineering/2027-01-28-resource-pool.md) — engineering
+
 ## 2027-01-27
 
 - [Git 对象到底存了什么：手算 blob 哈希理解内容寻址](2027/01-January/git-github/2027-01-27-git-objects-blob-hash.md) — git-github
