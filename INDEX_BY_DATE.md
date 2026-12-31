@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-02-09
+
+- [别等月底账单才发现：模型调用费用预算熔断](2027/02-February/ai-tools/2027-02-09-cost-budget.md) — ai-tools
+
 ## 2027-02-08
 
 - [审查意见别单独堆提交：fixup! 与 autosquash 计划](2027/02-February/git-github/2027-02-08-fixup-plan.md) — git-github
