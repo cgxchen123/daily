@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-01-04
+
+- [任务依赖别靠手排顺序：用拓扑排序检测环并生成执行计划](2027/01-January/automation/2027-01-04-task-dag-topological-sort.md) — automation
+
 ## 2027-01-03
 
 - [接口重试怕重复扣款：用幂等键缓存结果并检测请求冲突](2027/01-January/engineering/2027-01-03-idempotency-key-store.md) — engineering
