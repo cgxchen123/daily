@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-11-30
+
+- [扩展名会骗人：用魔数识别文件真实类型再决定是否接收](2026/11-November/security/2026-11-30-upload-magic-bytes-guard.md) — security
+
 ## 2026-11-29
 
 - [评测分数差 2% 别急着换模型：用置信区间与配对检验判断差异是否可信](2026/11-November/trends/2026-11-29-eval-confidence-and-paired-test.md) — trends

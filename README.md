@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：335
-- 最后更新：2027-01-01（最新归档文章日期：2026-11-29）
+- 总文章数：336
+- 最后更新：2027-01-01（最新归档文章日期：2026-11-30）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 46、ai-tools 40、security 40、git-github 39、automation 41、open-source 39、engineering 47、trends 43
+- 分类统计：python 46、ai-tools 40、security 41、git-github 39、automation 41、open-source 39、engineering 47、trends 43
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2026-11-29，共 333 个已覆盖自然日；现有文章文件 335 篇。当前仍缺 2026-11-30 至 2026-12-31 的 32 个自然日；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2026-11-30，共 334 个已覆盖自然日；现有文章文件 336 篇。当前仍缺 2026-12-01 至 2026-12-31 的 31 个自然日；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2026-11-30 — 扩展名会骗人：用魔数识别文件真实类型再决定是否接收](2026/11-November/security/2026-11-30-upload-magic-bytes-guard.md)
 - [2026-11-29 — 评测分数差 2% 别急着换模型：用置信区间与配对检验判断差异是否可信](2026/11-November/trends/2026-11-29-eval-confidence-and-paired-test.md)
 - [2026-11-28 — 提交信息别随手写：用 Conventional Commits 校验器守住提交历史](2026/11-November/git-github/2026-11-28-commit-message-lint.md)
 - [2026-11-27 — 环境变量别等跑一半才报错：启动前一次性校验必填项、类型与格式](2026/11-November/automation/2026-11-27-env-config-validate-at-startup.md)
@@ -74,6 +75,7 @@
 
 ## 按日期浏览
 
+- [2026-11-30](INDEX_BY_DATE.md#2026-11-30)
 - [2026-11-29](INDEX_BY_DATE.md#2026-11-29)
 - [2026-11-28](INDEX_BY_DATE.md#2026-11-28)
 - [2026-11-27](INDEX_BY_DATE.md#2026-11-27)
