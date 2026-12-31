@@ -2,6 +2,7 @@
 
 ## Python
 
+- 2026-11-24 — [文件编码别靠系统默认：显式 UTF-8、BOM 与换行处理](2026/11-November/python/2026-11-24-utf8-text-io-bom-newlines.md)
 - 2026-11-18 — [SQLite 写入别只靠自动提交：用显式事务与批量插入保证原子性](2026/11-November/python/2026-11-18-sqlite-explicit-transactions.md)
 - 2026-11-09 — [金额别用浮点数：用 Decimal 解析、整数分存储与明确的拆分规则](2026/11-November/python/2026-11-09-decimal-money-cents.md)
 - 2026-11-02 — [处理跨时区时间前，先拒绝无时区时间并统一 UTC](2026/11-November/python/2026-11-02-utc-timestamp-normalization.md)

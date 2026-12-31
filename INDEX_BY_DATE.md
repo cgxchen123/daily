@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-11-24
+
+- [文件编码别靠系统默认：显式 UTF-8、BOM 与换行处理](2026/11-November/python/2026-11-24-utf8-text-io-bom-newlines.md) — python
+
 ## 2026-11-23
 
 - [提示词缓存别假设命中：从 usage 字段统计缓存命中率与节省](2026/11-November/trends/2026-11-23-prompt-cache-usage-report.md) — trends
