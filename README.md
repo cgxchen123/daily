@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：312
-- 最后更新：2026-12-31（最新归档文章日期：2026-11-06）
+- 总文章数：313
+- 最后更新：2027-01-01（最新归档文章日期：2026-11-07）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 43、ai-tools 38、security 37、git-github 36、automation 37、open-source 37、engineering 44、trends 40
+- 分类统计：python 43、ai-tools 38、security 37、git-github 36、automation 38、open-source 37、engineering 44、trends 40
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2026-11-06，共 310 个已覆盖自然日；现有文章文件 312 篇。当前仍缺 2026-11-07 至 2026-12-31 的 55 个自然日；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2026-11-07，共 311 个已覆盖自然日；现有文章文件 313 篇。当前仍缺 2026-11-08 至 2026-12-31 的 54 个自然日；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2026-11-07 — 生成文件别手动改：用脚本和 CI 检查生成结果是否漂移](2026/11-November/automation/2026-11-07-generated-file-drift-check.md)
 - [2026-11-06 — 提交代码前先检查 Markdown 本地链接：给开源仓库加一个轻量守门器](2026/11-November/open-source/2026-11-06-markdown-local-link-checker.md)
 - [2026-11-05 — 增量同步别只记最后运行时间：用 watermark 与重叠窗口接住迟到数据](2026/11-November/automation/2026-11-05-watermark-overlap-late-arrivals.md)
 - [2026-11-04 — 对象 ID 不是权限：用 owner_id 把每次数据库读取绑定到当前用户](2026/11-November/security/2026-11-04-object-level-authorization-owner-scope.md)
@@ -51,6 +52,8 @@
 
 ## 按日期浏览
 
+- [2026-11-07](INDEX_BY_DATE.md#2026-11-07)
+- [2026-11-06](INDEX_BY_DATE.md#2026-11-06)
 - [2026-11-05](INDEX_BY_DATE.md#2026-11-05)
 - [2026-11-04](INDEX_BY_DATE.md#2026-11-04)
 - [2026-11-03](INDEX_BY_DATE.md#2026-11-03)

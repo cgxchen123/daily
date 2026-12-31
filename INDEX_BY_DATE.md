@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-11-07
+
+- [生成文件别手动改：用脚本和 CI 检查生成结果是否漂移](2026/11-November/automation/2026-11-07-generated-file-drift-check.md) — automation
+
 ## 2026-11-06
 
 - [提交代码前先检查 Markdown 本地链接：给开源仓库加一个轻量守门器](2026/11-November/open-source/2026-11-06-markdown-local-link-checker.md) — open-source
