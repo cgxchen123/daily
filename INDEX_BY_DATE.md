@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-12-24
+
+- [代码生成评测别只看一次通过率：用 pass@k 的无偏估计衡量多次采样](2026/12-December/trends/2026-12-24-pass-at-k-estimator.md) — trends
+
 ## 2026-12-23
 
 - [日志和导出别存成 JSON 数组：用 JSON Lines 逐行解析并报告行号](2026/12-December/python/2026-12-23-ndjson-stream-parse.md) — python
