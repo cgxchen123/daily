@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-12-22
+
+- [下载链接别永久有效：用 HMAC 签名与过期时间保护资源 URL](2026/12-December/security/2026-12-22-signed-url-expiring-hmac.md) — security
+
 ## 2026-12-21
 
 - [上下文快满了？用可解释的字符规则估算 token 并裁剪消息](2026/12-December/ai-tools/2026-12-21-token-estimate-and-trim.md) — ai-tools
