@@ -264,6 +264,7 @@
 
 ## Open Source
 
+- 2027-01-29 — [论文和软件怎么被正确引用：CITATION.cff 校验](2027/01-January/open-source/2027-01-29-citation-cff.md)
 - 2027-01-21 — [发布前先审一遍 pyproject.toml：用 tomllib 检查必填字段与常见遗漏](2027/01-January/open-source/2027-01-21-pyproject-audit.md)
 - 2027-01-15 — [源文件别漏许可证头：用 SPDX 标识符扫描缺失与不一致](2027/01-January/open-source/2027-01-15-spdx-header-scan.md)
 - 2027-01-07 — [依赖版本范围别凭感觉写：解析 ^ 与 ~ 并判断版本是否满足](2027/01-January/open-source/2027-01-07-semver-range-matcher.md)

@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-01-29
+
+- [论文和软件怎么被正确引用：CITATION.cff 校验](2027/01-January/open-source/2027-01-29-citation-cff.md) — open-source
+
 ## 2027-01-28
 
 - [别每次都新建连接：用资源池限制数量、超时等待与归还复用](2027/01-January/engineering/2027-01-28-resource-pool.md) — engineering
