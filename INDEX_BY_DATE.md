@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-01-31
+
+- [默认配置加环境覆盖：配置分层合并与拼写校验](2027/01-January/automation/2027-01-31-config-merge.md) — automation
+
 ## 2027-01-30
 
 - [同一个作者三个邮箱：用 .mailmap 归并贡献者身份](2027/01-January/git-github/2027-01-30-mailmap-audit.md) — git-github
