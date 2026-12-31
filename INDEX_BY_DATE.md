@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-02-27
+
+- [评测跑三次分数不一样：找出不稳定的样本](2027/02-February/ai-tools/2027-02-27-eval-repeat.md) — ai-tools
+
 ## 2027-02-26
 
 - [API Key 别用 random 生成：secrets 与熵校验](2027/02-February/security/2027-02-26-token-gen.md) — security
