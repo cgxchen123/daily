@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-11-08
+
+- [合并前先预演冲突：用 git merge-tree 在 CI 里检查合并结果](2026/11-November/git-github/2026-11-08-merge-tree-conflict-preview.md) — git-github
+
 ## 2026-11-07
 
 - [生成文件别手动改：用脚本和 CI 检查生成结果是否漂移](2026/11-November/automation/2026-11-07-generated-file-drift-check.md) — automation
