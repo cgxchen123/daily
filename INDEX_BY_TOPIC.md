@@ -109,6 +109,7 @@
 
 ## Security
 
+- 2027-01-23 — [别把 TLS 证书校验关掉：用默认上下文与配置审计守住连接](2027/01-January/security/2027-01-23-tls-context-audit.md)
 - 2027-01-14 — [用户输入写进日志前先清洗：防换行注入伪造日志行](2027/01-January/security/2027-01-14-log-injection-sanitize.md)
 - 2027-01-06 — [CORS 别配成反射任意来源：写一个响应头审计器](2027/01-January/security/2027-01-06-cors-header-audit.md)
 - 2026-12-29 — [别只要求 8 位加数字：用长度、黑名单与熵估算检查密码强度](2026/12-December/security/2026-12-29-password-strength-check.md)

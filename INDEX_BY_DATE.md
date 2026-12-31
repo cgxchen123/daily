@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-01-23
+
+- [别把 TLS 证书校验关掉：用默认上下文与配置审计守住连接](2027/01-January/security/2027-01-23-tls-context-audit.md) — security
+
 ## 2027-01-22
 
 - [目录被改了什么？用哈希清单校验发布包与备份](2027/01-January/automation/2027-01-22-dir-manifest-verify.md) — automation
