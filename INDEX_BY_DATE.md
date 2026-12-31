@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-02-28
+
+- [日志别一条一条发：按大小与时间批量聚合](2027/02-February/automation/2027-02-28-batcher.md) — automation
+
 ## 2027-02-27
 
 - [评测跑三次分数不一样：找出不稳定的样本](2027/02-February/ai-tools/2027-02-27-eval-repeat.md) — ai-tools
