@@ -235,6 +235,7 @@
 
 ## Open Source
 
+- 2026-12-13 — [开源仓库别缺治理文件：用一个脚本检查 README、LICENSE、贡献与安全说明](2026/12-December/open-source/2026-12-13-repo-governance-files-check.md)
 - 2026-11-21 — [开源贡献要能追溯：用 DCO 签名检查每个提交的 Signed-off-by](2026/11-November/open-source/2026-11-21-dco-signoff-check.md)
 - 2026-11-14 — [发布版本号要对得上：用脚本校验 tag、清单文件与 CHANGELOG 一致](2026/11-November/open-source/2026-11-14-release-version-consistency.md)
 - 2026-11-06 — [提交代码前先检查 Markdown 本地链接：给开源仓库加一个轻量守门器](2026/11-November/open-source/2026-11-06-markdown-local-link-checker.md)

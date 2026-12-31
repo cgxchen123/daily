@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-12-13
+
+- [开源仓库别缺治理文件：用一个脚本检查 README、LICENSE、贡献与安全说明](2026/12-December/open-source/2026-12-13-repo-governance-files-check.md) — open-source
+
 ## 2026-12-12
 
 - [接口限流别用固定窗口：用令牌桶控制突发与平均速率](2026/12-December/engineering/2026-12-12-token-bucket-rate-limit.md) — engineering
