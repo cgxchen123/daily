@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-12-21
+
+- [上下文快满了？用可解释的字符规则估算 token 并裁剪消息](2026/12-December/ai-tools/2026-12-21-token-estimate-and-trim.md) — ai-tools
+
 ## 2026-12-20
 
 - [发布说明别手写：从规范提交生成分组 CHANGELOG](2026/12-December/open-source/2026-12-20-changelog-from-commits.md) — open-source
