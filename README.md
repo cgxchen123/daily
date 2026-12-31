@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：316
-- 最后更新：2027-01-01（最新归档文章日期：2026-11-10）
+- 总文章数：317
+- 最后更新：2027-01-01（最新归档文章日期：2026-11-11）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 44、ai-tools 38、security 37、git-github 37、automation 38、open-source 37、engineering 45、trends 40
+- 分类统计：python 44、ai-tools 38、security 38、git-github 37、automation 38、open-source 37、engineering 45、trends 40
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2026-11-10，共 314 个已覆盖自然日；现有文章文件 316 篇。当前仍缺 2026-11-11 至 2026-12-31 的 51 个自然日；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2026-11-11，共 315 个已覆盖自然日；现有文章文件 317 篇。当前仍缺 2026-11-12 至 2026-12-31 的 50 个自然日；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2026-11-11 — 别把密码明文存库：用 PBKDF2、随机盐与恒定时间比较实现可升级的密码哈希](2026/11-November/security/2026-11-11-password-pbkdf2-storage.md)
 - [2026-11-10 — 同一错误刷屏会淹没日志：用去重计数与时间窗口保留信号](2026/11-November/engineering/2026-11-10-log-dedup-window.md)
 - [2026-11-09 — 金额别用浮点数：用 Decimal 解析、整数分存储与明确的拆分规则](2026/11-November/python/2026-11-09-decimal-money-cents.md)
 - [2026-11-08 — 合并前先预演冲突：用 git merge-tree 在 CI 里检查合并结果](2026/11-November/git-github/2026-11-08-merge-tree-conflict-preview.md)
@@ -55,6 +56,7 @@
 
 ## 按日期浏览
 
+- [2026-11-11](INDEX_BY_DATE.md#2026-11-11)
 - [2026-11-10](INDEX_BY_DATE.md#2026-11-10)
 - [2026-11-09](INDEX_BY_DATE.md#2026-11-09)
 - [2026-11-08](INDEX_BY_DATE.md#2026-11-08)

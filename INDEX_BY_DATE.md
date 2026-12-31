@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-11-11
+
+- [别把密码明文存库：用 PBKDF2、随机盐与恒定时间比较实现可升级的密码哈希](2026/11-November/security/2026-11-11-password-pbkdf2-storage.md) — security
+
 ## 2026-11-10
 
 - [同一错误刷屏会淹没日志：用去重计数与时间窗口保留信号](2026/11-November/engineering/2026-11-10-log-dedup-window.md) — engineering
