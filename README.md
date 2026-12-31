@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：399
-- 最后更新：2027-01-01（最新归档文章日期：2027-02-01）
+- 总文章数：400
+- 最后更新：2027-01-01（最新归档文章日期：2027-02-02）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 54、ai-tools 49、security 49、git-github 47、automation 49、open-source 46、engineering 54、trends 51
+- 分类统计：python 54、ai-tools 49、security 49、git-github 47、automation 49、open-source 47、engineering 54、trends 51
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-02-01，共 397 个已覆盖自然日；现有文章文件 399 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-02-02，共 398 个已覆盖自然日；现有文章文件 400 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-02-02 — Windows 上拉不下来？检查文件名的跨平台可移植性](2027/02-February/open-source/2027-02-02-portable-paths.md)
 - [2027-02-01 — 模型一次要调多个工具：并发执行、保序与超时隔离](2027/02-February/ai-tools/2027-02-01-tool-fanout.md)
 - [2027-01-31 — 默认配置加环境覆盖：配置分层合并与拼写校验](2027/01-January/automation/2027-01-31-config-merge.md)
 - [2027-01-30 — 同一个作者三个邮箱：用 .mailmap 归并贡献者身份](2027/01-January/git-github/2027-01-30-mailmap-audit.md)
@@ -138,6 +139,7 @@
 
 ## 按日期浏览
 
+- [2027-02-02](INDEX_BY_DATE.md#2027-02-02)
 - [2027-02-01](INDEX_BY_DATE.md#2027-02-01)
 - [2027-01-31](INDEX_BY_DATE.md#2027-01-31)
 - [2027-01-30](INDEX_BY_DATE.md#2027-01-30)

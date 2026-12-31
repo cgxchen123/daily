@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-02-02
+
+- [Windows 上拉不下来？检查文件名的跨平台可移植性](2027/02-February/open-source/2027-02-02-portable-paths.md) — open-source
+
 ## 2027-02-01
 
 - [模型一次要调多个工具：并发执行、保序与超时隔离](2027/02-February/ai-tools/2027-02-01-tool-fanout.md) — ai-tools
