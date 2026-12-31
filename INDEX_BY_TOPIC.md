@@ -2,6 +2,7 @@
 
 ## Python
 
+- 2026-12-26 — [JSON 序列化别堆 if：用 singledispatch 按类型扩展编码器](2026/12-December/python/2026-12-26-singledispatch-json-encoder.md)
 - 2026-12-23 — [日志和导出别存成 JSON 数组：用 JSON Lines 逐行解析并报告行号](2026/12-December/python/2026-12-23-ndjson-stream-parse.md)
 - 2026-12-08 — [二进制协议别靠字符串拼：用 struct 解析帧、长度与 CRC 校验](2026/12-December/python/2026-12-08-struct-binary-frame-parser.md)
 - 2026-12-04 — [日志里缺请求 ID？用 contextvars 在线程和协程间传递上下文](2026/12-December/python/2026-12-04-contextvars-request-id.md)

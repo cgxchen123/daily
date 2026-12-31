@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-12-26
+
+- [JSON 序列化别堆 if：用 singledispatch 按类型扩展编码器](2026/12-December/python/2026-12-26-singledispatch-json-encoder.md) — python
+
 ## 2026-12-25
 
 - [下游挂了别一直硬等：用断路器在失败过多时快速拒绝](2026/12-December/engineering/2026-12-25-circuit-breaker.md) — engineering
