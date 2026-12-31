@@ -274,6 +274,7 @@
 
 ## Open Source
 
+- 2027-02-13 — [CHANGELOG 别写成一锅粥：Keep a Changelog 格式检查](2027/02-February/open-source/2027-02-13-changelog-lint.md)
 - 2027-02-10 — [编辑器设置别各写各的：.editorconfig 校验](2027/02-February/open-source/2027-02-10-editorconfig-audit.md)
 - 2027-02-05 — [新贡献者的 PR 能不能合：CLA 签署检查](2027/02-February/open-source/2027-02-05-cla-check.md)
 - 2027-02-02 — [Windows 上拉不下来？检查文件名的跨平台可移植性](2027/02-February/open-source/2027-02-02-portable-paths.md)

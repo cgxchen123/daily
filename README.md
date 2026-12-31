@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：410
-- 最后更新：2027-01-01（最新归档文章日期：2027-02-12）
+- 总文章数：411
+- 最后更新：2027-01-01（最新归档文章日期：2027-02-13）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 55、ai-tools 50、security 50、git-github 50、automation 50、open-source 49、engineering 54、trends 52
+- 分类统计：python 55、ai-tools 50、security 50、git-github 50、automation 50、open-source 50、engineering 54、trends 52
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-02-12，共 408 个已覆盖自然日；现有文章文件 410 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-02-13，共 409 个已覆盖自然日；现有文章文件 411 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-02-13 — CHANGELOG 别写成一锅粥：Keep a Changelog 格式检查](2027/02-February/open-source/2027-02-13-changelog-lint.md)
 - [2027-02-12 — 审查记录别只留在 PR 评论里：git notes 状态汇总](2027/02-February/git-github/2027-02-12-review-notes.md)
 - [2027-02-11 — 服务启动后别急着跑测试：等待端口与 HTTP 就绪](2027/02-February/automation/2027-02-11-wait-port.md)
 - [2027-02-10 — 编辑器设置别各写各的：.editorconfig 校验](2027/02-February/open-source/2027-02-10-editorconfig-audit.md)
@@ -149,6 +150,7 @@
 
 ## 按日期浏览
 
+- [2027-02-13](INDEX_BY_DATE.md#2027-02-13)
 - [2027-02-12](INDEX_BY_DATE.md#2027-02-12)
 - [2027-02-11](INDEX_BY_DATE.md#2027-02-11)
 - [2027-02-10](INDEX_BY_DATE.md#2027-02-10)

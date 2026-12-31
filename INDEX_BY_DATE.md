@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-02-13
+
+- [CHANGELOG 别写成一锅粥：Keep a Changelog 格式检查](2027/02-February/open-source/2027-02-13-changelog-lint.md) — open-source
+
 ## 2027-02-12
 
 - [审查记录别只留在 PR 评论里：git notes 状态汇总](2027/02-February/git-github/2027-02-12-review-notes.md) — git-github
