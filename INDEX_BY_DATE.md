@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-11-12
+
+- [流式响应别无限等：给首 token 与总时长设置独立超时预算](2026/11-November/ai-tools/2026-11-12-stream-first-token-total-timeout.md) — ai-tools
+
 ## 2026-11-11
 
 - [别把密码明文存库：用 PBKDF2、随机盐与恒定时间比较实现可升级的密码哈希](2026/11-November/security/2026-11-11-password-pbkdf2-storage.md) — security
