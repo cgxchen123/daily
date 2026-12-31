@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-12-01
+
+- [提示词模板别到线上才缺变量：渲染前校验占位符与多余参数](2026/12-December/ai-tools/2026-12-01-prompt-template-variables.md) — ai-tools
+
 ## 2026-11-30
 
 - [扩展名会骗人：用魔数识别文件真实类型再决定是否接收](2026/11-November/security/2026-11-30-upload-magic-bytes-guard.md) — security
