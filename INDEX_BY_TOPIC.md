@@ -116,6 +116,7 @@
 
 ## Security
 
+- 2027-02-26 — [API Key 别用 random 生成：secrets 与熵校验](2027/02-February/security/2027-02-26-token-gen.md)
 - 2027-02-20 — [用户给的 URL 别直接请求：SSRF 防护检查](2027/02-February/security/2027-02-20-ssrf-guard.md)
 - 2027-02-14 — [下载文件名别直接拼路径：safe_join 防目录穿越](2027/02-February/security/2027-02-14-safe-path.md)
 - 2027-02-04 — [登录后的 next 参数别乱跳：开放重定向校验](2027/02-February/security/2027-02-04-redirect-guard.md)

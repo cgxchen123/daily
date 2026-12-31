@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-02-26
+
+- [API Key 别用 random 生成：secrets 与熵校验](2027/02-February/security/2027-02-26-token-gen.md) — security
+
 ## 2027-02-25
 
 - [100 条样本涨了 2 分算不算提升：bootstrap 置信区间](2027/02-February/trends/2027-02-25-bootstrap-ci.md) — trends
