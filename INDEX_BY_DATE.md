@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2026-11-15
+
+- [文件到达后别立刻处理：等文件稳定再读取](2026/11-November/automation/2026-11-15-wait-until-file-stable.md) — automation
+
 ## 2026-11-14
 
 - [发布版本号要对得上：用脚本校验 tag、清单文件与 CHANGELOG 一致](2026/11-November/open-source/2026-11-14-release-version-consistency.md) — open-source

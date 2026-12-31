@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：320
-- 最后更新：2027-01-01（最新归档文章日期：2026-11-14）
+- 总文章数：321
+- 最后更新：2027-01-01（最新归档文章日期：2026-11-15）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 44、ai-tools 39、security 38、git-github 37、automation 38、open-source 38、engineering 45、trends 41
+- 分类统计：python 44、ai-tools 39、security 38、git-github 37、automation 39、open-source 38、engineering 45、trends 41
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2026-11-14，共 318 个已覆盖自然日；现有文章文件 320 篇。当前仍缺 2026-11-15 至 2026-12-31 的 47 个自然日；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2026-11-15，共 319 个已覆盖自然日；现有文章文件 321 篇。当前仍缺 2026-11-16 至 2026-12-31 的 46 个自然日；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2026-11-15 — 文件到达后别立刻处理：等文件稳定再读取](2026/11-November/automation/2026-11-15-wait-until-file-stable.md)
 - [2026-11-14 — 发布版本号要对得上：用脚本校验 tag、清单文件与 CHANGELOG 一致](2026/11-November/open-source/2026-11-14-release-version-consistency.md)
 - [2026-11-13 — RAG 切分要可复现：固定窗口、重叠与句子边界规则](2026/11-November/trends/2026-11-13-rag-chunking-reproducible.md)
 - [2026-11-12 — 流式响应别无限等：给首 token 与总时长设置独立超时预算](2026/11-November/ai-tools/2026-11-12-stream-first-token-total-timeout.md)
@@ -59,6 +60,7 @@
 
 ## 按日期浏览
 
+- [2026-11-15](INDEX_BY_DATE.md#2026-11-15)
 - [2026-11-14](INDEX_BY_DATE.md#2026-11-14)
 - [2026-11-13](INDEX_BY_DATE.md#2026-11-13)
 - [2026-11-12](INDEX_BY_DATE.md#2026-11-12)
