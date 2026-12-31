@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-01-09
+
+- [主模型限流了别整个请求失败：按优先级回退到备用模型并记录尝试](2027/01-January/ai-tools/2027-01-09-model-fallback-chain.md) — ai-tools
+
 ## 2027-01-08
 
 - [一致率 90% 不代表标注靠谱：用 Cohen's kappa 扣除随机一致](2027/01-January/trends/2027-01-08-cohen-kappa-agreement.md) — trends
