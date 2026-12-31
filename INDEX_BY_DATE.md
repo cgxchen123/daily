@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-01-26
+
+- [配置改了什么一眼看清：用 difflib 生成统一差异与相似度](2027/01-January/python/2027-01-26-difflib-text-diff.md) — python
+
 ## 2027-01-25
 
 - [别为同一段文本反复算向量：用内容寻址缓存 embedding 调用](2027/01-January/ai-tools/2027-01-25-embedding-cache.md) — ai-tools
