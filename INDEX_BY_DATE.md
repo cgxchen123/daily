@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-03-08
+
+- [git tag 版本序列校验：排序、重复与预发布](2027/03-March/git-github/2027-03-08-tag-sequence.md) — git-github
+
 ## 2027-03-07
 
 - [拿到一个 LICENSE 文件：识别协议与版权年份](2027/03-March/open-source/2027-03-07-license-identify.md) — open-source
