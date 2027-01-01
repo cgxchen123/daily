@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-03-24
+
+- [requirements.txt 固定版本检查：==、范围与未固定依赖](2027/03-March/open-source/2027-03-24-requirements-pin-check.md) — open-source
+
 ## 2027-03-23
 
 - [任务断点续跑：JSON 检查点与原子写入](2027/03-March/automation/2027-03-23-checkpoint.md) — automation
