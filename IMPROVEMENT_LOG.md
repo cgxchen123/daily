@@ -432,3 +432,13 @@
 - 验证方式：python scripts/check_repository.py 输出 OK（369 篇文章日期索引分类后缀一致）；python -m unittest discover -s scripts -p "test_*.py" 74 项通过；repo-doctor 扫描 daily 0 findings。
 - 结果：check_repository.py OK；74 项测试通过；repo-doctor 0 findings。
 - 状态：已采用
+
+### IMP-042
+- 日期：2027-01-02
+- 问题：scripts/check_repository.py 校验主题索引的分组归属、日期降序与标题文字，但不校验条目行首日期与链接文章文件名日期是否一致；主题索引日期写错时门禁不报。
+- 证据等级：P0
+- 根因：主题索引检查只覆盖分类归属、排序与标题。
+- 改动：scripts/check_repository.py 新增 check_topic_dates(index_topic, article_dates)：解析主题索引条目 `- YYYY-MM-DD — [title](路径)`，校验行首日期等于文件名日期，格式不符报「malformed entry」，不一致报「date X for 路径 does not match filename date Y」；main() 传入由文章列表构建的「路径 → 文件名日期」映射。scripts/test_check_repository.py 新增 TopicDateTests 4 项（74 → 78）；README 用法、ROADMAP、QUALITY_GATE.md E 节与 REGRESSION_CHECKLIST.md 第 27 条同步。
+- 验证方式：python scripts/check_repository.py 输出 OK（369 篇文章主题索引日期与文件名一致）；python -m unittest discover -s scripts -p "test_*.py" 78 项通过；repo-doctor 扫描 daily 0 findings。
+- 结果：check_repository.py OK；78 项测试通过；repo-doctor 0 findings。
+- 状态：已采用

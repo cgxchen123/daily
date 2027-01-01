@@ -248,6 +248,30 @@ class TopicOrderTests(unittest.TestCase):
         self.assertEqual(cr.check_topic_order(topic), [])
 
 
+class TopicDateTests(unittest.TestCase):
+    REL = "2027/01-January/python/2027-01-01-a.md"
+    TOPIC = f"## Python\n\n- 2027-01-01 — [A]({REL})\n"
+
+    def test_matching_date_passes(self):
+        self.assertEqual(cr.check_topic_dates(self.TOPIC, {self.REL: "2027-01-01"}), [])
+
+    def test_date_mismatch_reported(self):
+        topic = f"## Python\n\n- 2027-01-02 — [A]({self.REL})\n"
+        errors = cr.check_topic_dates(topic, {self.REL: "2027-01-01"})
+        self.assertEqual(
+            errors,
+            [f"INDEX_BY_TOPIC.md: date 2027-01-02 for {self.REL} does not match filename date 2027-01-01"],
+        )
+
+    def test_malformed_entry_reported(self):
+        topic = f"## Python\n\n- 2027-01-01 [A]({self.REL})\n"
+        errors = cr.check_topic_dates(topic, {self.REL: "2027-01-01"})
+        self.assertEqual(errors, [f"INDEX_BY_TOPIC.md: malformed entry: - 2027-01-01 [A]({self.REL})"])
+
+    def test_unknown_article_skipped(self):
+        self.assertEqual(cr.check_topic_dates(self.TOPIC, {}), [])
+
+
 class IndexHeadingTests(unittest.TestCase):
     DATE_INDEX = "## 2027-01-01\n\n- [a](2027/01-January/python/2027-01-01-a.md)\n"
     TOPIC_INDEX = "## Python\n\n- 2027-01-01 — [a](2027/01-January/python/2027-01-01-a.md)\n"

@@ -307,6 +307,28 @@ def check_topic_order(index_topic):
     return errors
 
 
+TOPIC_ENTRY_RE = re.compile(r"^- (\d{4}-\d{2}-\d{2}) — \[([^\]]*)\]\(([^)]+)\)\s*$")
+
+
+def check_topic_dates(index_topic, article_dates):
+    errors = []
+    for line in index_topic.splitlines():
+        line = line.strip()
+        if not re.match(r"^- \d{4}-\d{2}-\d{2}", line):
+            continue
+        match = TOPIC_ENTRY_RE.match(line)
+        if not match:
+            errors.append(f"INDEX_BY_TOPIC.md: malformed entry: {line}")
+            continue
+        listed_date, _, rel = match.groups()
+        expected = article_dates.get(rel.split("#")[0])
+        if expected is not None and listed_date != expected:
+            errors.append(
+                f"INDEX_BY_TOPIC.md: date {listed_date} for {rel} does not match filename date {expected}"
+            )
+    return errors
+
+
 def _index_headings(index_text):
     entries = []
     current = None
@@ -524,6 +546,7 @@ def main(argv=None):
     article_dates = []
     dated_articles = []
     article_titles = {}
+    article_date_by_rel = {}
     article_categories = {}
 
     for rel in articles:
@@ -563,6 +586,7 @@ def main(argv=None):
             if not frontmatter.get(key):
                 errors.append(f"{rel}: frontmatter missing {key}")
         article_titles[rel] = (frontmatter.get("title") or "").strip().strip("\"").strip("'")
+        article_date_by_rel[rel] = file_date.isoformat()
         article_categories[rel] = category
         if frontmatter.get("date") and frontmatter["date"] != file_date.isoformat():
             errors.append(f"{rel}: frontmatter date does not match filename")
@@ -608,6 +632,7 @@ def main(argv=None):
 
     errors.extend(check_index_grouping(index_date, index_topic))
     errors.extend(check_topic_order(index_topic))
+    errors.extend(check_topic_dates(index_topic, article_date_by_rel))
     errors.extend(check_index_headings(index_date, index_topic))
     errors.extend(check_index_titles(index_date, index_topic, article_titles))
     errors.extend(check_index_date_categories(index_date, article_categories))
