@@ -198,6 +198,7 @@
 
 ## Automation
 
+- 2027-01-02 — [启动脚本别用 sleep 猜时间：轮询等待依赖端口就绪并设置总时限](2027/01-January/automation/2027-01-02-wait-for-port-ready.md)
 - 2026-12-27 — [批处理跑完别只打一行 done：用结果报告汇总成败与耗时](2026/12-December/automation/2026-12-27-batch-run-report.md)
 - 2026-12-17 — [重试别所有客户端一起冲：用 full/equal/decorrelated jitter 打散退避](2026/12-December/automation/2026-12-17-retry-backoff-jitter.md)
 - 2026-12-14 — [日志文件别无限变大：用大小阈值与保留份数做轮转](2026/12-December/automation/2026-12-14-log-rotation-by-size.md)

@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-01-02
+
+- [启动脚本别用 sleep 猜时间：轮询等待依赖端口就绪并设置总时限](2027/01-January/automation/2027-01-02-wait-for-port-ready.md) — automation
+
 ## 2027-01-01
 
 - [引入依赖前先查许可证兼容性：用规则矩阵挡住 GPL/AGPL 混入宽松项目](2027/01-January/open-source/2027-01-01-license-compatibility-check.md) — open-source
