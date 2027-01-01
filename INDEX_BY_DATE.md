@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-03-30
+
+- [多轮对话历史裁剪：token 预算与 system 消息保留](2027/03-March/ai-tools/2027-03-30-history-window.md) — ai-tools
+
 ## 2027-03-29
 
 - [两模型评分差异显著吗：置换检验与 p 值](2027/03-March/trends/2027-03-29-permutation-test.md) — trends

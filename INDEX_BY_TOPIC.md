@@ -63,6 +63,7 @@
 
 ## AI Tools
 
+- 2027-03-30 — [多轮对话历史裁剪：token 预算与 system 消息保留](2027/03-March/ai-tools/2027-03-30-history-window.md)
 - 2027-03-21 — [工具调用参数校验：必填、类型、枚举与未知字段](2027/03-March/ai-tools/2027-03-21-tool-args-check.md)
 - 2027-03-11 — [提示词模板变量校验：缺失、多余与转义大括号](2027/03-March/ai-tools/2027-03-11-prompt-template-check.md)
 - 2027-03-03 — [模型输出夹带解释文字：稳健提取 JSON 结果](2027/03-March/ai-tools/2027-03-03-json-output-extract.md)
