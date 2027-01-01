@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-03-14
+
+- [定时任务防重入：原子锁文件、过期接管与令牌释放](2027/03-March/automation/2027-03-14-single-instance-lock.md) — automation
+
 ## 2027-03-13
 
 - [提交信息末尾的 trailer：解析 Signed-off-by 并校验 DCO](2027/03-March/git-github/2027-03-13-trailer-parse.md) — git-github

@@ -236,6 +236,7 @@
 
 ## Automation
 
+- 2027-03-14 — [定时任务防重入：原子锁文件、过期接管与令牌释放](2027/03-March/automation/2027-03-14-single-instance-lock.md)
 - 2027-03-05 — [cron 表达式解析：算出下一次运行时间](2027/03-March/automation/2027-03-05-cron-next-run.md)
 - 2027-02-28 — [日志别一条一条发：按大小与时间批量聚合](2027/02-February/automation/2027-02-28-batcher.md)
 - 2027-02-21 — [配置文件改了三次只保存一次：事件去抖 Debouncer](2027/02-February/automation/2027-02-21-debounce.md)
