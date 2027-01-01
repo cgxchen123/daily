@@ -54,6 +54,35 @@ class RoadmapTests(unittest.TestCase):
         self.assertTrue(any("natural day count" in error for error in errors))
 
 
+class FrontmatterFieldTests(unittest.TestCase):
+    def make_frontmatter(self, **overrides):
+        data = {
+            "difficulty": "intermediate",
+            "reading_time": "8",
+            "python_version": '"3.11+"',
+        }
+        data.update(overrides)
+        return data
+
+    def test_valid_fields_pass(self):
+        self.assertEqual(cr.check_frontmatter_fields("a.md", self.make_frontmatter()), [])
+
+    def test_unknown_difficulty_reported(self):
+        errors = cr.check_frontmatter_fields("a.md", self.make_frontmatter(difficulty="expert"))
+        self.assertEqual(len(errors), 1)
+        self.assertIn("difficulty must be one of", errors[0])
+
+    def test_reading_time_without_number_reported(self):
+        errors = cr.check_frontmatter_fields("a.md", self.make_frontmatter(reading_time="short"))
+        self.assertEqual(len(errors), 1)
+        self.assertIn("reading_time must start with a number", errors[0])
+
+    def test_invalid_python_version_reported(self):
+        errors = cr.check_frontmatter_fields("a.md", self.make_frontmatter(python_version='"3"'))
+        self.assertEqual(len(errors), 1)
+        self.assertIn("python_version must look like 3.11+", errors[0])
+
+
 class IndexGroupingTests(unittest.TestCase):
     def test_matching_groups_pass(self):
         date_index = (

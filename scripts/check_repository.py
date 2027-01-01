@@ -32,6 +32,9 @@ REQUIRED_FRONTMATTER = (
     "title", "date", "category", "tags", "difficulty",
     "reading_time", "python_version", "dependencies", "series",
 )
+DIFFICULTY_VALUES = ("beginner", "intermediate", "advanced")
+READING_TIME_RE = re.compile(r"^\d+")
+PYTHON_VERSION_RE = re.compile(r"^\d+\.\d+\+?$")
 LINK_RE = re.compile(r"\[[^\]]*\]\(([^)]+)\)")
 FENCE_RE = re.compile(r"^(`{3,}|~{3,}).*?^\1\s*$", re.S | re.M)
 INLINE_CODE_RE = re.compile(r"`[^`\n]*`")
@@ -117,6 +120,20 @@ def check_roadmap(roadmap, article_count, article_dates):
         match = re.search(r"共 (\d+) 个自然日", roadmap)
         if not match or int(match.group(1)) != len(set(article_dates)):
             errors.append("ROADMAP.md: natural day count does not match actual covered days")
+    return errors
+
+
+def check_frontmatter_fields(rel, frontmatter):
+    errors = []
+    difficulty = frontmatter.get("difficulty", "")
+    if difficulty not in DIFFICULTY_VALUES:
+        errors.append(f"{rel}: frontmatter difficulty must be one of {', '.join(DIFFICULTY_VALUES)}")
+    reading_time = frontmatter.get("reading_time", "")
+    if not READING_TIME_RE.match(reading_time):
+        errors.append(f"{rel}: frontmatter reading_time must start with a number")
+    python_version = frontmatter.get("python_version", "").strip("\"").strip("'")
+    if not PYTHON_VERSION_RE.match(python_version):
+        errors.append(f"{rel}: frontmatter python_version must look like 3.11+")
     return errors
 
 
@@ -230,6 +247,7 @@ def main(argv=None):
             errors.append(f"{rel}: frontmatter date does not match filename")
         if frontmatter.get("category") and frontmatter["category"] != category:
             errors.append(f"{rel}: frontmatter category does not match directory")
+        errors.extend(check_frontmatter_fields(rel, frontmatter))
 
         cleaned = strip_code(text)
         for target in local_links(cleaned):

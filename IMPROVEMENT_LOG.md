@@ -292,3 +292,13 @@
 - 验证方式：python scripts/check_repository.py 输出 OK；python -m unittest discover -s scripts -p "test_*.py" 18 项通过；repo-doctor 扫描 daily 0 findings。
 - 结果：check_repository.py OK（368 篇文章，索引分组 0 错误）；18 项测试通过；repo-doctor 0 findings。
 - 状态：已采用
+
+### IMP-028
+- 日期：2027-01-01
+- 问题：scripts/check_repository.py 只检查 frontmatter 必填字段非空以及 date/category 与路径一致，不校验 difficulty、reading_time、python_version 的取值或格式；新文章把 difficulty 写成任意字符串、reading_time 写成非数字、python_version 写成不完整版本号仍能通过门禁。
+- 证据等级：P0
+- 根因：frontmatter 校验停留在「存在且非空」，没有字段格式规则。
+- 改动：scripts/check_repository.py 新增 check_frontmatter_fields(rel, frontmatter)：difficulty 必须是 beginner / intermediate / advanced 之一，reading_time 必须以数字开头（如 `8` 或 `5 min`），python_version 去掉引号后必须形如 `3.11+`；main() 调用该函数。scripts/test_check_repository.py 新增 4 项测试；README 用法、QUALITY_GATE.md A 节、REGRESSION_CHECKLIST.md 第 14 条与 ROADMAP 检查说明同步。
+- 验证方式：python scripts/check_repository.py 输出 OK（现有 368 篇全部通过）；python -m unittest discover -s scripts -p "test_*.py" 22 项通过；repo-doctor 扫描 daily 0 findings。
+- 结果：check_repository.py OK（368 篇文章，frontmatter 字段格式 0 错误）；22 项测试通过；repo-doctor 0 findings。
+- 状态：已采用
