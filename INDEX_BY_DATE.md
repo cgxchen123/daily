@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-05-14
+
+- [README 徽章别指向不存在的 workflow：徽章链接检查](2027/05-May/open-source/2027-05-14-readme-badge-check.md) — open-source
+
 ## 2027-05-13
 
 - [同一个 key 的任务别乱序：按 key 串行执行器](2027/05-May/automation/2027-05-13-keyed-executor.md) — automation
