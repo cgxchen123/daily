@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：448
-- 最后更新：2027-01-01（最新归档文章日期：2027-03-22）
+- 总文章数：449
+- 最后更新：2027-01-01（最新归档文章日期：2027-03-23）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 57、ai-tools 56、security 56、git-github 56、automation 55、open-source 55、engineering 57、trends 56
+- 分类统计：python 57、ai-tools 56、security 56、git-github 56、automation 56、open-source 55、engineering 57、trends 56
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-03-22，共 446 个已覆盖自然日；现有文章文件 448 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-03-23，共 447 个已覆盖自然日；现有文章文件 449 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-03-23 — 任务断点续跑：JSON 检查点与原子写入](2027/03-March/automation/2027-03-23-checkpoint.md)
 - [2027-03-22 — 二项比例的置信区间：Wilson 公式与小样本](2027/03-March/trends/2027-03-22-wilson-interval.md)
 - [2027-03-21 — 工具调用参数校验：必填、类型、枚举与未知字段](2027/03-March/ai-tools/2027-03-21-tool-args-check.md)
 - [2027-03-20 — diff 里的空白错误：行尾空格、tab 前空格与 CRLF 混入](2027/03-March/git-github/2027-03-20-whitespace-diff-check.md)
@@ -187,6 +188,7 @@
 
 ## 按日期浏览
 
+- [2027-03-23](INDEX_BY_DATE.md#2027-03-23)
 - [2027-03-22](INDEX_BY_DATE.md#2027-03-22)
 - [2027-03-21](INDEX_BY_DATE.md#2027-03-21)
 - [2027-03-20](INDEX_BY_DATE.md#2027-03-20)

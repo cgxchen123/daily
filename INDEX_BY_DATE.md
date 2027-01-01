@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-03-23
+
+- [任务断点续跑：JSON 检查点与原子写入](2027/03-March/automation/2027-03-23-checkpoint.md) — automation
+
 ## 2027-03-22
 
 - [二项比例的置信区间：Wilson 公式与小样本](2027/03-March/trends/2027-03-22-wilson-interval.md) — trends
