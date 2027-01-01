@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-03-20
+
+- [diff 里的空白错误：行尾空格、tab 前空格与 CRLF 混入](2027/03-March/git-github/2027-03-20-whitespace-diff-check.md) — git-github
+
 ## 2027-03-19
 
 - [密码存储格式：PBKDF2 哈希、校验与参数审计](2027/03-March/security/2027-03-19-password-hash-check.md) — security
