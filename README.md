@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：493
-- 最后更新：2027-01-01（最新归档文章日期：2027-05-06）
+- 总文章数：494
+- 最后更新：2027-01-01（最新归档文章日期：2027-05-07）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 62、ai-tools 61、security 61、git-github 62、automation 62、open-source 62、engineering 62、trends 61
+- 分类统计：python 62、ai-tools 61、security 62、git-github 62、automation 62、open-source 62、engineering 62、trends 61
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-05-06，共 491 个已覆盖自然日；现有文章文件 493 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-05-07，共 492 个已覆盖自然日；现有文章文件 494 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-05-07 — 压缩包别直接解压：ZIP 炸弹与危险成员预检](2027/05-May/security/2027-05-07-zip-bomb-check.md)
 - [2027-05-06 — 赞助按钮别配错：校验 .github/FUNDING.yml](2027/05-May/open-source/2027-05-06-funding-yml-check.md)
 - [2027-05-05 — 半夜别给用户发通知：安静时段与维护窗口判断](2027/05-May/automation/2027-05-05-quiet-hours.md)
 - [2027-05-04 — 仓库有没有损坏对象：解析 git fsck 输出做体检](2027/05-May/git-github/2027-05-04-git-fsck-audit.md)
@@ -232,6 +233,7 @@
 
 ## 按日期浏览
 
+- [2027-05-07](INDEX_BY_DATE.md#2027-05-07)
 - [2027-05-06](INDEX_BY_DATE.md#2027-05-06)
 - [2027-05-05](INDEX_BY_DATE.md#2027-05-05)
 - [2027-05-04](INDEX_BY_DATE.md#2027-05-04)

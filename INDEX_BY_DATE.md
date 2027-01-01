@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-05-07
+
+- [压缩包别直接解压：ZIP 炸弹与危险成员预检](2027/05-May/security/2027-05-07-zip-bomb-check.md) — security
+
 ## 2027-05-06
 
 - [赞助按钮别配错：校验 .github/FUNDING.yml](2027/05-May/open-source/2027-05-06-funding-yml-check.md) — open-source
