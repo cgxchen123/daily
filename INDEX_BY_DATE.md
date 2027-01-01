@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-05-24
+
+- [指标悄悄漂移别等告警爆表：CUSUM 累积和控制图](2027/05-May/trends/2027-05-24-cusum-control-chart.md) — trends
+
 ## 2027-05-23
 
 - [CDN 脚本别裸奔：校验 Subresource Integrity 哈希与缺失检查](2027/05-May/security/2027-05-23-sri-check.md) — security

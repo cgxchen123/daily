@@ -473,6 +473,7 @@
 
 ## Trends
 
+- 2027-05-24 — [指标悄悄漂移别等告警爆表：CUSUM 累积和控制图](2027/05-May/trends/2027-05-24-cusum-control-chart.md)
 - 2027-05-16 — [使用量是不是太集中：Gini 系数与洛伦兹曲线](2027/05-May/trends/2027-05-16-gini-coefficient.md)
 - 2027-05-08 — [指标曲线别抖成锯齿：EWMA 指数加权移动平均与半衰期](2027/05-May/trends/2027-05-08-ewma-halflife.md)
 - 2027-04-30 — [P95 延迟到底怎么算：最近秩法与线性插值](2027/04-April/trends/2027-04-30-percentile-calc.md)
