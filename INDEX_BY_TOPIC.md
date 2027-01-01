@@ -2,6 +2,7 @@
 
 ## Python
 
+- 2027-05-19 — [Base64 别用错变体：标准、URL-safe、无填充与严格校验](2027/05-May/python/2027-05-19-base64-codec.md)
 - 2027-05-11 — [JSON 重复键别静默覆盖：严格解析与重复键检测](2027/05-May/python/2027-05-11-json-duplicate-keys.md)
 - 2027-05-03 — [多个资源要清理别写层层嵌套 with：ExitStack 动态管理](2027/05-May/python/2027-05-03-exit-stack.md)
 - 2027-04-25 — [IP 网段别用字符串前缀判断：ipaddress 做 CIDR 校验与归属判断](2027/04-April/python/2027-04-25-cidr-check.md)
