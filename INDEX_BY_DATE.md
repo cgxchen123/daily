@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-03-18
+
+- [AIMD 自适应并发限制：成功加性增，失败乘性减](2027/03-March/engineering/2027-03-18-aimd-limiter.md) — engineering
+
 ## 2027-03-17
 
 - [SQLite 批量写入：UPSERT、分块提交与失败回滚](2027/03-March/python/2027-03-17-sqlite-batch.md) — python

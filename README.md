@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：443
-- 最后更新：2027-01-01（最新归档文章日期：2027-03-17）
+- 总文章数：444
+- 最后更新：2027-01-01（最新归档文章日期：2027-03-18）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 57、ai-tools 55、security 55、git-github 55、automation 55、open-source 55、engineering 56、trends 55
+- 分类统计：python 57、ai-tools 55、security 55、git-github 55、automation 55、open-source 55、engineering 57、trends 55
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-03-17，共 441 个已覆盖自然日；现有文章文件 443 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-03-18，共 442 个已覆盖自然日；现有文章文件 444 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-03-18 — AIMD 自适应并发限制：成功加性增，失败乘性减](2027/03-March/engineering/2027-03-18-aimd-limiter.md)
 - [2027-03-17 — SQLite 批量写入：UPSERT、分块提交与失败回滚](2027/03-March/python/2027-03-17-sqlite-batch.md)
 - [2027-03-16 — Issue 模板校验：frontmatter 字段与表单结构](2027/03-March/open-source/2027-03-16-issue-template-check.md)
 - [2027-03-15 — 两个排名有多一致：Kendall's tau-b 与并列处理](2027/03-March/trends/2027-03-15-kendall-tau.md)
@@ -182,6 +183,7 @@
 
 ## 按日期浏览
 
+- [2027-03-18](INDEX_BY_DATE.md#2027-03-18)
 - [2027-03-17](INDEX_BY_DATE.md#2027-03-17)
 - [2027-03-16](INDEX_BY_DATE.md#2027-03-16)
 - [2027-03-15](INDEX_BY_DATE.md#2027-03-15)
