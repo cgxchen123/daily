@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-05-01
+
+- [发给模型前的消息整理：合并连续角色与校验工具调用配对](2027/05-May/ai-tools/2027-05-01-message-normalize.md) — ai-tools
+
 ## 2027-04-30
 
 - [P95 延迟到底怎么算：最近秩法与线性插值](2027/04-April/trends/2027-04-30-percentile-calc.md) — trends

@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：487
-- 最后更新：2027-01-01（最新归档文章日期：2027-04-30）
+- 总文章数：488
+- 最后更新：2027-01-01（最新归档文章日期：2027-05-01）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 61、ai-tools 60、security 61、git-github 61、automation 61、open-source 61、engineering 61、trends 61
+- 分类统计：python 61、ai-tools 61、security 61、git-github 61、automation 61、open-source 61、engineering 61、trends 61
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-04-30，共 485 个已覆盖自然日；现有文章文件 487 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-05-01，共 486 个已覆盖自然日；现有文章文件 488 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-05-01 — 发给模型前的消息整理：合并连续角色与校验工具调用配对](2027/05-May/ai-tools/2027-05-01-message-normalize.md)
 - [2027-04-30 — P95 延迟到底怎么算：最近秩法与线性插值](2027/04-April/trends/2027-04-30-percentile-calc.md)
 - [2027-04-29 — XML 解析前先拒绝 DOCTYPE 与实体声明：防 XXE 与实体炸弹](2027/04-April/security/2027-04-29-xml-xxe-guard.md)
 - [2027-04-28 — 镜像别用 latest 跑 root：Dockerfile 静态审计](2027/04-April/open-source/2027-04-28-dockerfile-audit.md)
@@ -226,6 +227,7 @@
 
 ## 按日期浏览
 
+- [2027-05-01](INDEX_BY_DATE.md#2027-05-01)
 - [2027-04-30](INDEX_BY_DATE.md#2027-04-30)
 - [2027-04-29](INDEX_BY_DATE.md#2027-04-29)
 - [2027-04-28](INDEX_BY_DATE.md#2027-04-28)
