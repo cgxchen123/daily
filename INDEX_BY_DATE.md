@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-05-20
+
+- [远端分支都删了本地还留着：解析 git for-each-ref 清理过期分支](2027/05-May/git-github/2027-05-20-stale-branch-audit.md) — git-github
+
 ## 2027-05-19
 
 - [Base64 别用错变体：标准、URL-safe、无填充与严格校验](2027/05-May/python/2027-05-19-base64-codec.md) — python

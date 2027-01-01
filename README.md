@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：506
-- 最后更新：2027-01-01（最新归档文章日期：2027-05-19）
+- 总文章数：507
+- 最后更新：2027-01-01（最新归档文章日期：2027-05-20）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 64、ai-tools 63、security 63、git-github 63、automation 63、open-source 63、engineering 64、trends 63
+- 分类统计：python 64、ai-tools 63、security 63、git-github 64、automation 63、open-source 63、engineering 64、trends 63
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-05-19，共 504 个已覆盖自然日；现有文章文件 506 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-05-20，共 505 个已覆盖自然日；现有文章文件 507 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-05-20 — 远端分支都删了本地还留着：解析 git for-each-ref 清理过期分支](2027/05-May/git-github/2027-05-20-stale-branch-audit.md)
 - [2027-05-19 — Base64 别用错变体：标准、URL-safe、无填充与严格校验](2027/05-May/python/2027-05-19-base64-codec.md)
 - [2027-05-18 — 模块之间别互相 import：同步事件总线与异常隔离](2027/05-May/engineering/2027-05-18-event-bus.md)
 - [2027-05-17 — 流式响应别只拼 content：增量 delta 与 tool_calls 分片合并](2027/05-May/ai-tools/2027-05-17-stream-assemble.md)
@@ -245,6 +246,7 @@
 
 ## 按日期浏览
 
+- [2027-05-20](INDEX_BY_DATE.md#2027-05-20)
 - [2027-05-19](INDEX_BY_DATE.md#2027-05-19)
 - [2027-05-18](INDEX_BY_DATE.md#2027-05-18)
 - [2027-05-17](INDEX_BY_DATE.md#2027-05-17)
