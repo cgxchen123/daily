@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-04-22
+
+- [供应商别只靠一家：HHI 集中度指数怎么算](2027/04-April/trends/2027-04-22-hhi-concentration.md) — trends
+
 ## 2027-04-21
 
 - [源码里的隐形字符：检测零宽、双向控制符与标签字符](2027/04-April/security/2027-04-21-hidden-chars-check.md) — security
