@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-06-07
+
+- [Makefile 别写成一次性脚本：审计 .PHONY、重复目标与常见命令](2027/06-June/open-source/2027-06-07-makefile-audit.md) — open-source
+
 ## 2027-06-06
 
 - [整点任务别一起冲：按哈希错峰分配调度偏移](2027/06-June/automation/2027-06-06-stagger-schedule.md) — automation
