@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-03-21
+
+- [工具调用参数校验：必填、类型、枚举与未知字段](2027/03-March/ai-tools/2027-03-21-tool-args-check.md) — ai-tools
+
 ## 2027-03-20
 
 - [diff 里的空白错误：行尾空格、tab 前空格与 CRLF 混入](2027/03-March/git-github/2027-03-20-whitespace-diff-check.md) — git-github

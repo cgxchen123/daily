@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：446
-- 最后更新：2027-01-01（最新归档文章日期：2027-03-20）
+- 总文章数：447
+- 最后更新：2027-01-01（最新归档文章日期：2027-03-21）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 57、ai-tools 55、security 56、git-github 56、automation 55、open-source 55、engineering 57、trends 55
+- 分类统计：python 57、ai-tools 56、security 56、git-github 56、automation 55、open-source 55、engineering 57、trends 55
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-03-20，共 444 个已覆盖自然日；现有文章文件 446 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-03-21，共 445 个已覆盖自然日；现有文章文件 447 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-03-21 — 工具调用参数校验：必填、类型、枚举与未知字段](2027/03-March/ai-tools/2027-03-21-tool-args-check.md)
 - [2027-03-20 — diff 里的空白错误：行尾空格、tab 前空格与 CRLF 混入](2027/03-March/git-github/2027-03-20-whitespace-diff-check.md)
 - [2027-03-19 — 密码存储格式：PBKDF2 哈希、校验与参数审计](2027/03-March/security/2027-03-19-password-hash-check.md)
 - [2027-03-18 — AIMD 自适应并发限制：成功加性增，失败乘性减](2027/03-March/engineering/2027-03-18-aimd-limiter.md)
@@ -185,6 +186,7 @@
 
 ## 按日期浏览
 
+- [2027-03-21](INDEX_BY_DATE.md#2027-03-21)
 - [2027-03-20](INDEX_BY_DATE.md#2027-03-20)
 - [2027-03-19](INDEX_BY_DATE.md#2027-03-19)
 - [2027-03-18](INDEX_BY_DATE.md#2027-03-18)
