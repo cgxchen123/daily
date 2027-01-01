@@ -16,6 +16,8 @@
 - 结果：
 - 状态：候选 / 已采用 / 已回滚
 
+scripts/check_repository.py 会校验 IMPROVEMENT_LOG.md：IMP 编号唯一且从 IMP-001 连续递增，每条记录包含「- 状态：」行。
+
 ## 版本规则
 
 持续改进规则从 v1.0 开始。

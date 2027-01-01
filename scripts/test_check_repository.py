@@ -291,6 +291,23 @@ class LatestArticleTests(unittest.TestCase):
     def test_missing_section_reported(self):
         self.assertEqual(cr.check_readme_latest("# README\n", {}), ["README.md: missing 最新文章 section"])
 
+class ImprovementLogTests(unittest.TestCase):
+    def test_sequential_entries_pass(self):
+        log = "### IMP-001\n- 状态：已采用\n\n### IMP-002\n- 状态：候选\n"
+        self.assertEqual(cr.check_improvement_log(log), [])
+
+    def test_duplicate_number_reported(self):
+        log = "### IMP-001\n- 状态：已采用\n\n### IMP-001\n- 状态：候选\n"
+        self.assertEqual(cr.check_improvement_log(log), ["IMPROVEMENT_LOG.md: duplicate IMP-001"])
+
+    def test_missing_number_reported(self):
+        log = "### IMP-001\n- 状态：已采用\n\n### IMP-003\n- 状态：候选\n"
+        self.assertEqual(cr.check_improvement_log(log), ["IMPROVEMENT_LOG.md: missing IMP-002"])
+
+    def test_missing_status_reported(self):
+        log = "### IMP-001\n- 问题：示例\n"
+        self.assertEqual(cr.check_improvement_log(log), ["IMPROVEMENT_LOG.md: IMP-001 missing 状态"])
+
 
 if __name__ == "__main__":
     unittest.main()

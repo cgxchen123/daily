@@ -292,6 +292,26 @@ def check_readme_latest(readme, article_titles):
     return errors
 
 
+def check_improvement_log(log_text):
+    errors = []
+    numbers = [int(n) for n in re.findall(r"^### IMP-(\d+)", log_text, re.M)]
+    if not numbers:
+        return ["IMPROVEMENT_LOG.md: no IMP entries found"]
+    seen = set()
+    for number in numbers:
+        if number in seen:
+            errors.append(f"IMPROVEMENT_LOG.md: duplicate IMP-{number:03d}")
+        seen.add(number)
+    for number in range(1, max(numbers) + 1):
+        if number not in seen:
+            errors.append(f"IMPROVEMENT_LOG.md: missing IMP-{number:03d}")
+    for block in re.split(r"^(?=### IMP-)", log_text, flags=re.M):
+        match = re.match(r"### IMP-(\d+)", block)
+        if match and "- 状态：" not in block:
+            errors.append(f"IMPROVEMENT_LOG.md: IMP-{int(match.group(1)):03d} missing 状态")
+    return errors
+
+
 def check_future_dates(dated_articles, today):
     errors = []
     for rel, file_date in dated_articles:
@@ -438,6 +458,8 @@ def main(argv=None):
 
     roadmap = (ROOT / "ROADMAP.md").read_text(encoding="utf-8")
     errors.extend(check_roadmap(roadmap, len(articles), article_dates))
+    improvement_log = (ROOT / "IMPROVEMENT_LOG.md").read_text(encoding="utf-8")
+    errors.extend(check_improvement_log(improvement_log))
 
     if errors:
         print(f"FAIL: {len(errors)} issue(s)")

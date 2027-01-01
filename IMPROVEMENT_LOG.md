@@ -362,3 +362,13 @@
 - 验证方式：python scripts/check_repository.py 输出 OK（现有 80 条最新文章全部通过）；python -m unittest discover -s scripts -p "test_*.py" 42 项通过；repo-doctor 扫描 daily 0 findings。
 - 结果：check_repository.py OK；42 项测试通过；repo-doctor 0 findings。
 - 状态：已采用
+
+### IMP-035
+- 日期：2027-01-01
+- 问题：scripts/check_repository.py 不校验 IMPROVEMENT_LOG.md 的 IMP 编号与记录结构；手工追加改进记录时可能出现跳号、重复编号或漏写状态行。
+- 证据等级：P0
+- 根因：改进日志没有纳入质量门禁。
+- 改动：scripts/check_repository.py 新增 check_improvement_log(log_text)：校验 IMP 编号唯一、从 IMP-001 连续无缺号、每条记录包含「- 状态：」行；main() 读取 IMPROVEMENT_LOG.md 并调用。scripts/test_check_repository.py 新增 ImprovementLogTests 4 项（42 → 46）；IMPROVEMENT_RECORD_SPEC.md、QUALITY_GATE.md G 节、REGRESSION_CHECKLIST.md 第 20 条与 ROADMAP 同步。
+- 验证方式：python scripts/check_repository.py 输出 OK（现有 IMP-001 至 IMP-034 连续且均有状态行）；python -m unittest discover -s scripts -p "test_*.py" 46 项通过；repo-doctor 扫描 daily 0 findings。
+- 结果：check_repository.py OK；46 项测试通过；repo-doctor 0 findings。
+- 状态：已采用
