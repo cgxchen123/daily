@@ -253,6 +253,7 @@
 
 ## Automation
 
+- 2027-04-19 — [停机后错过一堆定时触发：补跑计划与上限](2027/04-April/automation/2027-04-19-catch-up-plan.md)
 - 2027-04-13 — [执行子进程别忘超时：subprocess.run 封装与输出截断](2027/04-April/automation/2027-04-13-run-command.md)
 - 2027-04-06 — [任务进度与 ETA：滑动窗口估算剩余时间](2027/04-April/automation/2027-04-06-eta-tracker.md)
 - 2027-03-31 — [解析 Retry-After：秒数、HTTP 日期与等待上限](2027/03-March/automation/2027-03-31-retry-after.md)

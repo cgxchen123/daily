@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：475
-- 最后更新：2027-01-01（最新归档文章日期：2027-04-18）
+- 总文章数：476
+- 最后更新：2027-01-01（最新归档文章日期：2027-04-19）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 60、ai-tools 59、security 59、git-github 60、automation 59、open-source 59、engineering 60、trends 59
+- 分类统计：python 60、ai-tools 59、security 59、git-github 60、automation 60、open-source 59、engineering 60、trends 59
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-04-18，共 473 个已覆盖自然日；现有文章文件 475 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-04-19，共 474 个已覆盖自然日；现有文章文件 476 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-04-19 — 停机后错过一堆定时触发：补跑计划与上限](2027/04-April/automation/2027-04-19-catch-up-plan.md)
 - [2027-04-18 — 文件权限位别悄悄丢：解析 git diff --raw 检测可执行位与类型变化](2027/04-April/git-github/2027-04-18-raw-diff-mode-check.md)
 - [2027-04-17 — 识别模型响应截断：finish_reason 归一化与处理建议](2027/04-April/ai-tools/2027-04-17-response-truncation-check.md)
 - [2027-04-16 — 分布漂移怎么量化：PSI 群体稳定性指标](2027/04-April/trends/2027-04-16-population-stability-index.md)
@@ -214,6 +215,7 @@
 
 ## 按日期浏览
 
+- [2027-04-19](INDEX_BY_DATE.md#2027-04-19)
 - [2027-04-18](INDEX_BY_DATE.md#2027-04-18)
 - [2027-04-17](INDEX_BY_DATE.md#2027-04-17)
 - [2027-04-16](INDEX_BY_DATE.md#2027-04-16)

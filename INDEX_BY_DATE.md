@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-04-19
+
+- [停机后错过一堆定时触发：补跑计划与上限](2027/04-April/automation/2027-04-19-catch-up-plan.md) — automation
+
 ## 2027-04-18
 
 - [文件权限位别悄悄丢：解析 git diff --raw 检测可执行位与类型变化](2027/04-April/git-github/2027-04-18-raw-diff-mode-check.md) — git-github
