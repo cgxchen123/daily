@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：460
-- 最后更新：2027-01-01（最新归档文章日期：2027-04-03）
+- 总文章数：461
+- 最后更新：2027-01-01（最新归档文章日期：2027-04-04）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 59、ai-tools 57、security 57、git-github 57、automation 57、open-source 57、engineering 59、trends 57
+- 分类统计：python 59、ai-tools 57、security 58、git-github 57、automation 57、open-source 57、engineering 59、trends 57
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-04-03，共 458 个已覆盖自然日；现有文章文件 460 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-04-04，共 459 个已覆盖自然日；现有文章文件 461 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-04-04 — 上传文件别只看扩展名：魔数识别与一致性检查](2027/04-April/security/2027-04-04-file-signature-check.md)
 - [2027-04-03 — stale-while-revalidate 缓存：过期了也能先返回旧值](2027/04-April/engineering/2027-04-03-stale-cache.md)
 - [2027-04-02 — CSV 结构检查：BOM、重复表头与列数不一致](2027/04-April/python/2027-04-02-csv-schema-check.md)
 - [2027-04-01 — SECURITY.md 检查：支持版本、报告渠道与响应时限](2027/04-April/open-source/2027-04-01-security-policy-check.md)
@@ -199,6 +200,7 @@
 
 ## 按日期浏览
 
+- [2027-04-04](INDEX_BY_DATE.md#2027-04-04)
 - [2027-04-03](INDEX_BY_DATE.md#2027-04-03)
 - [2027-04-02](INDEX_BY_DATE.md#2027-04-02)
 - [2027-04-01](INDEX_BY_DATE.md#2027-04-01)

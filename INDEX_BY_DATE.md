@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-04-04
+
+- [上传文件别只看扩展名：魔数识别与一致性检查](2027/04-April/security/2027-04-04-file-signature-check.md) — security
+
 ## 2027-04-03
 
 - [stale-while-revalidate 缓存：过期了也能先返回旧值](2027/04-April/engineering/2027-04-03-stale-cache.md) — engineering
