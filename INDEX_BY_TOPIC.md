@@ -130,6 +130,7 @@
 
 ## Security
 
+- 2027-04-29 — [XML 解析前先拒绝 DOCTYPE 与实体声明：防 XXE 与实体炸弹](2027/04-April/security/2027-04-29-xml-xxe-guard.md)
 - 2027-04-21 — [源码里的隐形字符：检测零宽、双向控制符与标签字符](2027/04-April/security/2027-04-21-hidden-chars-check.md)
 - 2027-04-14 — [gzip 解压也要设上限：防压缩炸弹的流式读取](2027/04-April/security/2027-04-14-gzip-limit.md)
 - 2027-04-04 — [上传文件别只看扩展名：魔数识别与一致性检查](2027/04-April/security/2027-04-04-file-signature-check.md)

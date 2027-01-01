@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-04-29
+
+- [XML 解析前先拒绝 DOCTYPE 与实体声明：防 XXE 与实体炸弹](2027/04-April/security/2027-04-29-xml-xxe-guard.md) — security
+
 ## 2027-04-28
 
 - [镜像别用 latest 跑 root：Dockerfile 静态审计](2027/04-April/open-source/2027-04-28-dockerfile-audit.md) — open-source
