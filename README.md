@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：464
-- 最后更新：2027-01-01（最新归档文章日期：2027-04-07）
+- 总文章数：465
+- 最后更新：2027-01-01（最新归档文章日期：2027-04-08）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 59、ai-tools 57、security 58、git-github 58、automation 58、open-source 58、engineering 59、trends 57
+- 分类统计：python 59、ai-tools 57、security 58、git-github 58、automation 58、open-source 58、engineering 59、trends 58
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-04-07，共 462 个已覆盖自然日；现有文章文件 464 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-04-08，共 463 个已覆盖自然日；现有文章文件 465 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-04-08 — Cronbach's alpha：多题项评测的一致性信度](2027/04-April/trends/2027-04-08-cronbach-alpha.md)
 - [2027-04-07 — PR 模板检查：检查清单、测试说明与关联 issue](2027/04-April/open-source/2027-04-07-pr-template-check.md)
 - [2027-04-06 — 任务进度与 ETA：滑动窗口估算剩余时间](2027/04-April/automation/2027-04-06-eta-tracker.md)
 - [2027-04-05 — 解析 git status --porcelain：暂存、未暂存与冲突分类](2027/04-April/git-github/2027-04-05-status-parse.md)
@@ -203,6 +204,7 @@
 
 ## 按日期浏览
 
+- [2027-04-08](INDEX_BY_DATE.md#2027-04-08)
 - [2027-04-07](INDEX_BY_DATE.md#2027-04-07)
 - [2027-04-06](INDEX_BY_DATE.md#2027-04-06)
 - [2027-04-05](INDEX_BY_DATE.md#2027-04-05)

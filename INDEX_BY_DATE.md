@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-04-08
+
+- [Cronbach's alpha：多题项评测的一致性信度](2027/04-April/trends/2027-04-08-cronbach-alpha.md) — trends
+
 ## 2027-04-07
 
 - [PR 模板检查：检查清单、测试说明与关联 issue](2027/04-April/open-source/2027-04-07-pr-template-check.md) — open-source
