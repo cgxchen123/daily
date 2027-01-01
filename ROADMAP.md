@@ -4,7 +4,7 @@
 
 - 368 篇文章，覆盖 2026-01-01 至 2027-01-01 共 366 个自然日（2026-10-07、2026-10-11 各有 2 篇，按 12 小时发布窗口规则保留）。
 - 8 个固定分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends。
-- 质量门禁：`scripts/check_repository.py` 校验索引链接与分组归属、frontmatter（含字段格式）与一级标题一致、文章总数与分类统计、本地链接与锚点、README 统计与 ROADMAP 状态；CI（`Quality Gate`）在推送和拉取请求时运行。
+- 质量门禁：`scripts/check_repository.py` 校验索引链接与分组归属、frontmatter（含字段格式）与一级标题一致、python 代码块语法、文章总数与分类统计、本地链接与锚点、README 统计与 ROADMAP 状态；CI（`Quality Gate`）在推送和拉取请求时运行。
 - 2026 年全年 365 个自然日已全部覆盖，2027-01-01 起继续每日更新；历史重复日期保留。
 
 ## 近期
@@ -14,7 +14,7 @@
 
 ## 中期
 
-- 在现有检查基础上评估示例代码执行校验（抽取文章代码块运行），作为候选改进记录到 `IMPROVEMENT_LOG.md`，验证有效后再纳入门禁。
+- 示例代码校验已先做语法层（`check_python_snippets`，覆盖 255 个 python 代码块）；执行校验因副作用与依赖风险仍为候选，评估结果记录到 `IMPROVEMENT_LOG.md`。
 - `frontmatter` 已有 `series` 字段，可评估生成按系列聚合的索引页。
 
 ## 边界

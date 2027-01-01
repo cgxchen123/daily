@@ -22,6 +22,7 @@
 - pip 依赖与 Frontmatter 一致。
 - 不包含密钥、令牌、真实个人信息或真实外部副作用。
 - 关键路径至少执行一次；重要分支应有针对性测试。
+- 文章中的 python 代码块必须能通过 Python 语法编译；shell 命令或输出不要标成 python；scripts/check_repository.py 会校验。
 - 执行失败：禁止发布。
 
 ## C. Git / 仓库

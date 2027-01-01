@@ -32,6 +32,7 @@
 13. 日期索引标题与文章日期一致，主题索引标题与文章分类一致，同一分类不跨标题重复。
 14. 新文章 frontmatter 的 difficulty、reading_time 与 python_version 格式符合规范。
 15. 新文章一级标题（如有）与 frontmatter title 一致。
+16. 文章中的 python 代码块能通过语法编译（shell 命令不标成 python）。
 
 ## 失败处理
 

@@ -312,3 +312,13 @@
 - 验证方式：python scripts/check_repository.py 输出 OK（现有 368 篇全部通过：363 篇一级标题一致、5 篇无一级标题豁免）；python -m unittest discover -s scripts -p "test_*.py" 25 项通过；repo-doctor 扫描 daily 0 findings。
 - 结果：check_repository.py OK；25 项测试通过；repo-doctor 0 findings。
 - 状态：已采用
+
+### IMP-030
+- 日期：2027-01-01
+- 问题：scripts/check_repository.py 不检查文章里的 python 代码块能否编译；2026-08-19 的《在发布说明中链接相关提交》把 shell 命令 `git log --oneline -10` 标成了 python，长期未被发现。
+- 证据等级：P0
+- 根因：门禁只校验 frontmatter、标题、索引与链接，没有解析代码块语言标记与语法。
+- 改动：scripts/check_repository.py 新增 check_python_snippets(rel, text)：抽取 ```python 代码块用 compile() 校验语法，报错含块序号与行号；main() 调用。修正 2026-08-19 文章代码块语言标记 python → bash（仅改标记，不改内容）。scripts/test_check_repository.py 新增 4 项测试；QUALITY_GATE.md B 节、README 用法、REGRESSION_CHECKLIST.md 第 16 条与 ROADMAP 检查说明同步。
+- 验证方式：python scripts/check_repository.py 输出 OK（368 篇全部通过，255 个 python 代码块可编译）；python -m unittest discover -s scripts -p "test_*.py" 29 项通过；repo-doctor 扫描 daily 0 findings。
+- 结果：check_repository.py OK；29 项测试通过；repo-doctor 0 findings。
+- 状态：已采用

@@ -98,6 +98,28 @@ class TitleHeadingTests(unittest.TestCase):
         self.assertEqual(cr.check_title_heading("a.md", "示例标题", text), [])
 
 
+class PythonSnippetTests(unittest.TestCase):
+    def test_valid_python_block_passes(self):
+        text = "```python\nprint('ok')\n```\n"
+        self.assertEqual(cr.check_python_snippets("a.md", text), [])
+
+    def test_invalid_python_block_reported(self):
+        text = "```python\ngit log --oneline -10\n```\n"
+        errors = cr.check_python_snippets("a.md", text)
+        self.assertEqual(len(errors), 1)
+        self.assertIn("python code block #1 has a syntax error", errors[0])
+
+    def test_non_python_block_ignored(self):
+        text = "```bash\ngit log --oneline -10\n```\n"
+        self.assertEqual(cr.check_python_snippets("a.md", text), [])
+
+    def test_second_block_index_reported(self):
+        text = "```python\nprint('ok')\n```\n\ntext\n\n```python\ndef broken(:\n```\n"
+        errors = cr.check_python_snippets("a.md", text)
+        self.assertEqual(len(errors), 1)
+        self.assertIn("python code block #2 has a syntax error", errors[0])
+
+
 class IndexGroupingTests(unittest.TestCase):
     def test_matching_groups_pass(self):
         date_index = (

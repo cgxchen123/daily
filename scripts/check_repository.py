@@ -38,6 +38,7 @@ PYTHON_VERSION_RE = re.compile(r"^\d+\.\d+\+?$")
 LINK_RE = re.compile(r"\[[^\]]*\]\(([^)]+)\)")
 FENCE_RE = re.compile(r"^(`{3,}|~{3,}).*?^\1\s*$", re.S | re.M)
 INLINE_CODE_RE = re.compile(r"`[^`\n]*`")
+PYTHON_FENCE_RE = re.compile(r"^(`{3,})python[ \t]*\n(.*?)^\1\s*$", re.S | re.M)
 
 
 def current_day():
@@ -148,6 +149,18 @@ def check_title_heading(rel, title, text):
     if clean_title and heading != clean_title:
         return [f"{rel}: H1 heading does not match frontmatter title"]
     return []
+
+
+def check_python_snippets(rel, text):
+    errors = []
+    for index, match in enumerate(PYTHON_FENCE_RE.finditer(text), start=1):
+        try:
+            compile(match.group(2), rel, "exec")
+        except SyntaxError as exc:
+            errors.append(
+                f"{rel}: python code block #{index} has a syntax error: {exc.msg} (line {exc.lineno})"
+            )
+    return errors
 
 
 def check_index_grouping(index_date, index_topic):
@@ -262,6 +275,7 @@ def main(argv=None):
             errors.append(f"{rel}: frontmatter category does not match directory")
         errors.extend(check_frontmatter_fields(rel, frontmatter))
         errors.extend(check_title_heading(rel, frontmatter.get("title", ""), text))
+        errors.extend(check_python_snippets(rel, text))
 
         cleaned = strip_code(text)
         for target in local_links(cleaned):
