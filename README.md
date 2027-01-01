@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：496
-- 最后更新：2027-01-01（最新归档文章日期：2027-05-09）
+- 总文章数：497
+- 最后更新：2027-01-01（最新归档文章日期：2027-05-10）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 62、ai-tools 62、security 62、git-github 62、automation 62、open-source 62、engineering 62、trends 62
+- 分类统计：python 62、ai-tools 62、security 62、git-github 62、automation 62、open-source 62、engineering 63、trends 62
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-05-09，共 494 个已覆盖自然日；现有文章文件 496 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-05-10，共 495 个已覆盖自然日；现有文章文件 497 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-05-10 — 并发更新别互相覆盖：版本号与 CAS 乐观锁](2027/05-May/engineering/2027-05-10-optimistic-lock.md)
 - [2027-05-09 — 模型输出的 Markdown 表格怎么解析：对齐、转义与列数校验](2027/05-May/ai-tools/2027-05-09-markdown-table-parse.md)
 - [2027-05-08 — 指标曲线别抖成锯齿：EWMA 指数加权移动平均与半衰期](2027/05-May/trends/2027-05-08-ewma-halflife.md)
 - [2027-05-07 — 压缩包别直接解压：ZIP 炸弹与危险成员预检](2027/05-May/security/2027-05-07-zip-bomb-check.md)
@@ -235,6 +236,7 @@
 
 ## 按日期浏览
 
+- [2027-05-10](INDEX_BY_DATE.md#2027-05-10)
 - [2027-05-09](INDEX_BY_DATE.md#2027-05-09)
 - [2027-05-08](INDEX_BY_DATE.md#2027-05-08)
 - [2027-05-07](INDEX_BY_DATE.md#2027-05-07)

@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-05-10
+
+- [并发更新别互相覆盖：版本号与 CAS 乐观锁](2027/05-May/engineering/2027-05-10-optimistic-lock.md) — engineering
+
 ## 2027-05-09
 
 - [模型输出的 Markdown 表格怎么解析：对齐、转义与列数校验](2027/05-May/ai-tools/2027-05-09-markdown-table-parse.md) — ai-tools
