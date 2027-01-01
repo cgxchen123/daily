@@ -42,7 +42,7 @@ def current_day():
 
 
 def parse_today(argv):
-    parser = argparse.ArgumentParser(description="Repository quality gate for Daily-Tech-Share.")
+    parser = argparse.ArgumentParser(prog="check_repository.py", description="Repository quality gate for Daily-Tech-Share.")
     parser.add_argument(
         "--today",
         metavar="YYYY-MM-DD",
@@ -120,6 +120,14 @@ def check_roadmap(roadmap, article_count, article_dates):
     return errors
 
 
+def check_future_dates(dated_articles, today):
+    errors = []
+    for rel, file_date in dated_articles:
+        if file_date > today:
+            errors.append(f"{rel}: date {file_date.isoformat()} is in the future (today is {today.isoformat()})")
+    return errors
+
+
 def main(argv=None):
     errors = []
     today = parse_today(sys.argv[1:] if argv is None else argv)
@@ -131,6 +139,7 @@ def main(argv=None):
     article_set = set(articles)
     category_counts = Counter()
     article_dates = []
+    dated_articles = []
 
     for rel in articles:
         path = ROOT / rel
@@ -153,8 +162,7 @@ def main(argv=None):
             errors.append(f"{rel}: invalid date in filename")
             continue
         article_dates.append(file_date)
-        if file_date > today:
-            errors.append(f"{rel}: date {file_date.isoformat()} is in the future (today is {today.isoformat()})")
+        dated_articles.append((rel, file_date))
         expected_folder = f"{file_month}-{MONTHS[int(file_month) - 1]}"
         if year != file_year or month_folder != expected_folder:
             errors.append(f"{rel}: path does not match date {file_date.isoformat()}")
@@ -179,6 +187,8 @@ def main(argv=None):
             resolved = resolve_link(path, target)
             if resolved is not None and not resolved.exists():
                 errors.append(f"{rel}: broken local link {target}")
+
+    errors.extend(check_future_dates(dated_articles, today))
 
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     index_date = (ROOT / "INDEX_BY_DATE.md").read_text(encoding="utf-8")

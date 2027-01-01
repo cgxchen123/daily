@@ -1,0 +1,88 @@
+import sys
+import unittest
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+import check_repository as cr
+
+
+class FrontmatterTests(unittest.TestCase):
+    def test_parse_frontmatter_reads_keys(self):
+        text = "---\ntitle: Demo\ndate: 2027-01-01\ncategory: python\n---\nbody\n"
+        data = cr.parse_frontmatter(text)
+        self.assertEqual(data["title"], "Demo")
+        self.assertEqual(data["date"], "2027-01-01")
+        self.assertEqual(data["category"], "python")
+
+    def test_parse_frontmatter_missing_block_returns_none(self):
+        self.assertIsNone(cr.parse_frontmatter("# no frontmatter\n"))
+
+
+class TextHelperTests(unittest.TestCase):
+    def test_strip_code_removes_fences_and_inline_code(self):
+        text = "```python\nprint('x')\n```\nuse `code` here\n"
+        cleaned = cr.strip_code(text)
+        self.assertNotIn("print", cleaned)
+        self.assertNotIn("code", cleaned)
+
+    def test_local_links_skips_external_and_anchors(self):
+        text = "[a](https://example.com) [b](mailto:x@example.com) [c](#part) [d](docs/a.md)\n"
+        self.assertEqual(cr.local_links(text), ["docs/a.md"])
+
+
+class RoadmapTests(unittest.TestCase):
+    def test_check_roadmap_matches(self):
+        roadmap = "- 2 篇文章，覆盖 2026-01-01 至 2026-01-02 共 2 个自然日"
+        errors = cr.check_roadmap(roadmap, 2, [date(2026, 1, 1), date(2026, 1, 2)])
+        self.assertEqual(errors, [])
+
+    def test_check_roadmap_wrong_count(self):
+        roadmap = "- 3 篇文章，覆盖 2026-01-01 至 2026-01-02 共 2 个自然日"
+        errors = cr.check_roadmap(roadmap, 2, [date(2026, 1, 1), date(2026, 1, 2)])
+        self.assertTrue(any("article count" in error for error in errors))
+
+    def test_check_roadmap_wrong_range(self):
+        roadmap = "- 2 篇文章，覆盖 2026-01-01 至 2026-01-03 共 2 个自然日"
+        errors = cr.check_roadmap(roadmap, 2, [date(2026, 1, 1), date(2026, 1, 2)])
+        self.assertTrue(any("date range" in error for error in errors))
+
+    def test_check_roadmap_wrong_natural_days(self):
+        roadmap = "- 2 篇文章，覆盖 2026-01-01 至 2026-01-02 共 3 个自然日"
+        errors = cr.check_roadmap(roadmap, 2, [date(2026, 1, 1), date(2026, 1, 2)])
+        self.assertTrue(any("natural day count" in error for error in errors))
+
+
+class TodayTests(unittest.TestCase):
+    def test_current_day_is_utc8_today(self):
+        expected = datetime.now(timezone(timedelta(hours=8))).date()
+        self.assertEqual(cr.current_day(), expected)
+
+    def test_parse_today_override(self):
+        self.assertEqual(cr.parse_today(["--today", "2027-01-01"]), date(2027, 1, 1))
+
+    def test_parse_today_invalid_exits(self):
+        with self.assertRaises(SystemExit) as ctx:
+            cr.parse_today(["--today", "bad"])
+        self.assertEqual(ctx.exception.code, 2)
+
+
+class FutureDateTests(unittest.TestCase):
+    def test_no_errors_when_all_dates_not_in_future(self):
+        entries = [("2026/01-January/python/2026-01-01-a.md", date(2026, 1, 1))]
+        self.assertEqual(cr.check_future_dates(entries, date(2027, 1, 1)), [])
+
+    def test_future_date_reported(self):
+        entries = [("2027/01-January/open-source/2027-01-02-b.md", date(2027, 1, 2))]
+        errors = cr.check_future_dates(entries, date(2027, 1, 1))
+        self.assertEqual(len(errors), 1)
+        self.assertIn("is in the future (today is 2027-01-01)", errors[0])
+
+    def test_same_day_not_reported(self):
+        entries = [("2027/01-January/open-source/2027-01-01-c.md", date(2027, 1, 1))]
+        self.assertEqual(cr.check_future_dates(entries, date(2027, 1, 1)), [])
+
+
+if __name__ == "__main__":
+    unittest.main()

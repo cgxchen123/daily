@@ -272,3 +272,13 @@
 - 验证方式：python scripts/check_repository.py 输出 OK；repo-doctor 扫描 daily 输出 0 findings（stale-counts 计数 368 一致）；临时把标记数字改成 999 时 repo-doctor 报 count mismatch，改回 368 后恢复 0 findings。
 - 结果：check_repository.py OK；repo-doctor 扫描 daily 0 findings；临时 999 报 count mismatch 后改回 368 恢复 0 findings。
 - 状态：已采用
+
+### IMP-026
+- 日期：2027-01-01
+- 问题：daily 的 scripts/check_repository.py 是唯一的质量门禁脚本，但没有单元测试，check_roadmap、frontmatter 解析、未来日期检查等逻辑只能靠整仓运行间接覆盖。
+- 证据等级：P0
+- 根因：仓库此前没有测试文件与测试步骤，CI 只执行整仓检查。
+- 改动：新增 scripts/test_check_repository.py（unittest，14 项），覆盖 parse_frontmatter、strip_code、local_links、check_roadmap 三种错误、current_day、parse_today 与 check_future_dates；把 main() 中的未来日期检查抽为 check_future_dates(dated_articles, today)；quality-gate.yml 新增「Run script unit tests」步骤；README 用法补充测试命令。
+- 验证方式：python -m unittest discover -s scripts -p "test_*.py" 全部通过；python scripts/check_repository.py 输出 OK；repo-doctor 扫描 daily 输出 0 findings。
+- 结果：14 项脚本单元测试通过；check_repository.py OK；repo-doctor 0 findings。
+- 状态：已采用
