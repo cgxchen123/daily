@@ -332,3 +332,13 @@
 - 验证方式：python scripts/check_repository.py 输出 OK（368 篇全部通过）；python -m unittest discover -s scripts -p "test_*.py" 32 项通过；repo-doctor 扫描 daily 0 findings。
 - 结果：check_repository.py OK；32 项测试通过；repo-doctor 0 findings。
 - 状态：已采用
+
+### IMP-032
+- 日期：2027-01-01
+- 问题：scripts/check_repository.py 只校验日期索引的 `## YYYY-MM-DD` 标题降序，不校验主题索引每个分类内条目是否按日期降序；手工插入旧文章时可能破坏排序而门禁无感。
+- 证据等级：P0
+- 根因：索引排序检查只覆盖日期索引标题。
+- 改动：scripts/check_repository.py 新增 check_topic_order(index_topic)：主题索引每个分类标题下的条目日期必须非递增（同日多篇允许），main() 调用。scripts/test_check_repository.py 新增 4 项测试；QUALITY_GATE.md、README 用法、REGRESSION_CHECKLIST.md 第 18 条与 ROADMAP 检查说明同步。
+- 验证方式：python scripts/check_repository.py 输出 OK（现有 8 个分类条目均为日期降序）；python -m unittest discover -s scripts -p "test_*.py" 36 项通过；repo-doctor 扫描 daily 0 findings。
+- 结果：check_repository.py OK；36 项测试通过；repo-doctor 0 findings。
+- 状态：已采用

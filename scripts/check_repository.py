@@ -221,6 +221,27 @@ def check_index_grouping(index_date, index_topic):
     return errors
 
 
+def check_topic_order(index_topic):
+    errors = []
+    heading = None
+    previous = None
+    for line in index_topic.splitlines():
+        if line.startswith("## "):
+            heading = line[3:].strip() or None
+            previous = None
+            continue
+        match = re.match(r"^- (\d{4}-\d{2}-\d{2}) — ", line)
+        if not match or heading is None:
+            continue
+        current = match.group(1)
+        if previous is not None and current > previous:
+            errors.append(
+                f"INDEX_BY_TOPIC.md: {heading} entries are not in descending date order ({current} after {previous})"
+            )
+        previous = current
+    return errors
+
+
 def check_future_dates(dated_articles, today):
     errors = []
     for rel, file_date in dated_articles:
@@ -317,6 +338,7 @@ def main(argv=None):
             errors.append(f"{name}: links to unknown article {rel}")
 
     errors.extend(check_index_grouping(index_date, index_topic))
+    errors.extend(check_topic_order(index_topic))
 
     headings = re.findall(r"^## (\d{4}-\d{2}-\d{2})$", index_date, re.M)
     if headings != sorted(headings, reverse=True):

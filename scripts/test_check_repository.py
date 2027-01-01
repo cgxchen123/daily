@@ -178,6 +178,26 @@ class IndexGroupingTests(unittest.TestCase):
         self.assertTrue(any("category python listed under both" in error for error in errors))
 
 
+class TopicOrderTests(unittest.TestCase):
+    def test_descending_dates_pass(self):
+        topic = "## Python\n\n- 2027-01-01 — [a](x.md)\n- 2026-12-31 — [b](y.md)\n"
+        self.assertEqual(cr.check_topic_order(topic), [])
+
+    def test_same_day_entries_allowed(self):
+        topic = "## Python\n\n- 2026-10-07 — [a](x.md)\n- 2026-10-07 — [b](y.md)\n"
+        self.assertEqual(cr.check_topic_order(topic), [])
+
+    def test_ascending_date_reported(self):
+        topic = "## Python\n\n- 2026-12-31 — [a](x.md)\n- 2027-01-01 — [b](y.md)\n"
+        errors = cr.check_topic_order(topic)
+        self.assertEqual(len(errors), 1)
+        self.assertIn("Python entries are not in descending date order", errors[0])
+
+    def test_reset_per_heading(self):
+        topic = "## Python\n\n- 2026-01-01 — [a](x.md)\n\n## Security\n\n- 2027-01-01 — [b](y.md)\n"
+        self.assertEqual(cr.check_topic_order(topic), [])
+
+
 class TodayTests(unittest.TestCase):
     def test_current_day_is_utc8_today(self):
         expected = datetime.now(timezone(timedelta(hours=8))).date()
