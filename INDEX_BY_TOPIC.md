@@ -412,6 +412,7 @@
 
 ## Trends
 
+- 2027-03-15 — [两个排名有多一致：Kendall's tau-b 与并列处理](2027/03-March/trends/2027-03-15-kendall-tau.md)
 - 2027-03-06 — [成对比较怎么排名：Bradley-Terry 强度估计](2027/03-March/trends/2027-03-06-bradley-terry.md)
 - 2027-02-25 — [100 条样本涨了 2 分算不算提升：bootstrap 置信区间](2027/02-February/trends/2027-02-25-bootstrap-ci.md)
 - 2027-02-06 — [模型和 API 都有退役日期：弃用日历检查](2027/02-February/trends/2027-02-06-deprecation-radar.md)

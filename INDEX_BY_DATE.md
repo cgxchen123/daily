@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-03-15
+
+- [两个排名有多一致：Kendall's tau-b 与并列处理](2027/03-March/trends/2027-03-15-kendall-tau.md) — trends
+
 ## 2027-03-14
 
 - [定时任务防重入：原子锁文件、过期接管与令牌释放](2027/03-March/automation/2027-03-14-single-instance-lock.md) — automation

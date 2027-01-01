@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：440
-- 最后更新：2027-01-01（最新归档文章日期：2027-03-14）
+- 总文章数：441
+- 最后更新：2027-01-01（最新归档文章日期：2027-03-15）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 56、ai-tools 55、security 55、git-github 55、automation 55、open-source 54、engineering 56、trends 54
+- 分类统计：python 56、ai-tools 55、security 55、git-github 55、automation 55、open-source 54、engineering 56、trends 55
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-03-14，共 438 个已覆盖自然日；现有文章文件 440 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-03-15，共 439 个已覆盖自然日；现有文章文件 441 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-03-15 — 两个排名有多一致：Kendall's tau-b 与并列处理](2027/03-March/trends/2027-03-15-kendall-tau.md)
 - [2027-03-14 — 定时任务防重入：原子锁文件、过期接管与令牌释放](2027/03-March/automation/2027-03-14-single-instance-lock.md)
 - [2027-03-13 — 提交信息末尾的 trailer：解析 Signed-off-by 并校验 DCO](2027/03-March/git-github/2027-03-13-trailer-parse.md)
 - [2027-03-12 — HS256 JWT 校验：签名、算法白名单与声明检查](2027/03-March/security/2027-03-12-jwt-claims-check.md)
@@ -179,6 +180,7 @@
 
 ## 按日期浏览
 
+- [2027-03-15](INDEX_BY_DATE.md#2027-03-15)
 - [2027-03-14](INDEX_BY_DATE.md#2027-03-14)
 - [2027-03-13](INDEX_BY_DATE.md#2027-03-13)
 - [2027-03-12](INDEX_BY_DATE.md#2027-03-12)
