@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-03-27
+
+- [日志脱敏：邮箱、手机号与银行卡号的掩码规则](2027/03-March/security/2027-03-27-pii-mask.md) — security
+
 ## 2027-03-26
 
 - [特性开关求值：白名单、百分比分桶与默认值](2027/03-March/engineering/2027-03-26-feature-flag.md) — engineering

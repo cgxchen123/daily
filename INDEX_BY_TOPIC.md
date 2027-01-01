@@ -123,6 +123,7 @@
 
 ## Security
 
+- 2027-03-27 — [日志脱敏：邮箱、手机号与银行卡号的掩码规则](2027/03-March/security/2027-03-27-pii-mask.md)
 - 2027-03-19 — [密码存储格式：PBKDF2 哈希、校验与参数审计](2027/03-March/security/2027-03-19-password-hash-check.md)
 - 2027-03-12 — [HS256 JWT 校验：签名、算法白名单与声明检查](2027/03-March/security/2027-03-12-jwt-claims-check.md)
 - 2027-03-04 — [HTTP 安全响应头巡检：CSP、HSTS 与版本泄露](2027/03-March/security/2027-03-04-security-headers-audit.md)
