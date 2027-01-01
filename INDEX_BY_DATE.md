@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-05-22
+
+- [Action 别用浮动 tag：检查 workflow 的 uses 是否固定到 SHA](2027/05-May/open-source/2027-05-22-action-pin-check.md) — open-source
+
 ## 2027-05-21
 
 - [定时任务跑得好不好：用 JSONL 运行日志算成功率与耗时分位](2027/05-May/automation/2027-05-21-run-log-stats.md) — automation

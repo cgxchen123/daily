@@ -337,6 +337,7 @@
 
 ## Open Source
 
+- 2027-05-22 — [Action 别用浮动 tag：检查 workflow 的 uses 是否固定到 SHA](2027/05-May/open-source/2027-05-22-action-pin-check.md)
 - 2027-05-14 — [README 徽章别指向不存在的 workflow：徽章链接检查](2027/05-May/open-source/2027-05-14-readme-badge-check.md)
 - 2027-05-06 — [赞助按钮别配错：校验 .github/FUNDING.yml](2027/05-May/open-source/2027-05-06-funding-yml-check.md)
 - 2027-04-28 — [镜像别用 latest 跑 root：Dockerfile 静态审计](2027/04-April/open-source/2027-04-28-dockerfile-audit.md)
