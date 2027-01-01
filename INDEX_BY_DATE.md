@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-03-13
+
+- [提交信息末尾的 trailer：解析 Signed-off-by 并校验 DCO](2027/03-March/git-github/2027-03-13-trailer-parse.md) — git-github
+
 ## 2027-03-12
 
 - [HS256 JWT 校验：签名、算法白名单与声明检查](2027/03-March/security/2027-03-12-jwt-claims-check.md) — security
