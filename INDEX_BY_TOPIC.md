@@ -314,6 +314,7 @@
 
 ## Open Source
 
+- 2027-04-15 — [CONTRIBUTING.md 检查：环境搭建、测试与 PR 流程](2027/04-April/open-source/2027-04-15-contributing-check.md)
 - 2027-04-07 — [PR 模板检查：检查清单、测试说明与关联 issue](2027/04-April/open-source/2027-04-07-pr-template-check.md)
 - 2027-04-01 — [SECURITY.md 检查：支持版本、报告渠道与响应时限](2027/04-April/open-source/2027-04-01-security-policy-check.md)
 - 2027-03-24 — [requirements.txt 固定版本检查：==、范围与未固定依赖](2027/03-March/open-source/2027-03-24-requirements-pin-check.md)

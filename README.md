@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：471
-- 最后更新：2027-01-01（最新归档文章日期：2027-04-14）
+- 总文章数：472
+- 最后更新：2027-01-01（最新归档文章日期：2027-04-15）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 60、ai-tools 58、security 59、git-github 59、automation 59、open-source 58、engineering 60、trends 58
+- 分类统计：python 60、ai-tools 58、security 59、git-github 59、automation 59、open-source 59、engineering 60、trends 58
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-04-14，共 469 个已覆盖自然日；现有文章文件 471 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-04-15，共 470 个已覆盖自然日；现有文章文件 472 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-04-15 — CONTRIBUTING.md 检查：环境搭建、测试与 PR 流程](2027/04-April/open-source/2027-04-15-contributing-check.md)
 - [2027-04-14 — gzip 解压也要设上限：防压缩炸弹的流式读取](2027/04-April/security/2027-04-14-gzip-limit.md)
 - [2027-04-13 — 执行子进程别忘超时：subprocess.run 封装与输出截断](2027/04-April/automation/2027-04-13-run-command.md)
 - [2027-04-12 — 分支领先还是落后：解析 git rev-list --left-right --count](2027/04-April/git-github/2027-04-12-branch-divergence.md)
@@ -210,6 +211,7 @@
 
 ## 按日期浏览
 
+- [2027-04-15](INDEX_BY_DATE.md#2027-04-15)
 - [2027-04-14](INDEX_BY_DATE.md#2027-04-14)
 - [2027-04-13](INDEX_BY_DATE.md#2027-04-13)
 - [2027-04-12](INDEX_BY_DATE.md#2027-04-12)
