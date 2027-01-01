@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-05-31
+
+- [请求头别直接拼用户输入：CRLF 注入与非法头名校验](2027/05-May/security/2027-05-31-header-injection-guard.md) — security
+
 ## 2027-05-30
 
 - [npm 包名和版本别写错：审计 package.json 的必填字段](2027/05-May/open-source/2027-05-30-package-json-audit.md) — open-source
