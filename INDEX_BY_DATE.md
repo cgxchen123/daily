@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-04-21
+
+- [源码里的隐形字符：检测零宽、双向控制符与标签字符](2027/04-April/security/2027-04-21-hidden-chars-check.md) — security
+
 ## 2027-04-20
 
 - [行为准则别留占位符：CODE_OF_CONDUCT.md 检查](2027/04-April/open-source/2027-04-20-code-of-conduct-check.md) — open-source
