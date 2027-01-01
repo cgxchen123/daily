@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-04-25
+
+- [IP 网段别用字符串前缀判断：ipaddress 做 CIDR 校验与归属判断](2027/04-April/python/2027-04-25-cidr-check.md) — python
+
 ## 2027-04-24
 
 - [读多写少别全用互斥锁：写优先的读写锁实现](2027/04-April/engineering/2027-04-24-rwlock.md) — engineering
