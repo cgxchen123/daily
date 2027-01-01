@@ -2,6 +2,7 @@
 
 ## Python
 
+- 2027-03-25 — [解析 PNG 文件头：签名、IHDR 字段与 CRC 校验](2027/03-March/python/2027-03-25-png-header.md)
 - 2027-03-17 — [SQLite 批量写入：UPSERT、分块提交与失败回滚](2027/03-March/python/2027-03-17-sqlite-batch.md)
 - 2027-03-09 — [金额分摊别用浮点数：Decimal 均分与按权重分配](2027/03-March/python/2027-03-09-money-split.md)
 - 2027-02-07 — [别再手工加 8 小时：用 zoneinfo 处理时区与夏令时](2027/02-February/python/2027-02-07-timezone-convert.md)

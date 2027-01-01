@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：450
-- 最后更新：2027-01-01（最新归档文章日期：2027-03-24）
+- 总文章数：451
+- 最后更新：2027-01-01（最新归档文章日期：2027-03-25）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 57、ai-tools 56、security 56、git-github 56、automation 56、open-source 56、engineering 57、trends 56
+- 分类统计：python 58、ai-tools 56、security 56、git-github 56、automation 56、open-source 56、engineering 57、trends 56
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-03-24，共 448 个已覆盖自然日；现有文章文件 450 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-03-25，共 449 个已覆盖自然日；现有文章文件 451 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-03-25 — 解析 PNG 文件头：签名、IHDR 字段与 CRC 校验](2027/03-March/python/2027-03-25-png-header.md)
 - [2027-03-24 — requirements.txt 固定版本检查：==、范围与未固定依赖](2027/03-March/open-source/2027-03-24-requirements-pin-check.md)
 - [2027-03-23 — 任务断点续跑：JSON 检查点与原子写入](2027/03-March/automation/2027-03-23-checkpoint.md)
 - [2027-03-22 — 二项比例的置信区间：Wilson 公式与小样本](2027/03-March/trends/2027-03-22-wilson-interval.md)
@@ -189,6 +190,7 @@
 
 ## 按日期浏览
 
+- [2027-03-25](INDEX_BY_DATE.md#2027-03-25)
 - [2027-03-24](INDEX_BY_DATE.md#2027-03-24)
 - [2027-03-23](INDEX_BY_DATE.md#2027-03-23)
 - [2027-03-22](INDEX_BY_DATE.md#2027-03-22)

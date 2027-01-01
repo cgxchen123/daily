@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-03-25
+
+- [解析 PNG 文件头：签名、IHDR 字段与 CRC 校验](2027/03-March/python/2027-03-25-png-header.md) — python
+
 ## 2027-03-24
 
 - [requirements.txt 固定版本检查：==、范围与未固定依赖](2027/03-March/open-source/2027-03-24-requirements-pin-check.md) — open-source
