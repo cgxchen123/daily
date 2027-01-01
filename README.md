@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：534
-- 最后更新：2027-01-01（最新归档文章日期：2027-06-16）
+- 总文章数：535
+- 最后更新：2027-01-01（最新归档文章日期：2027-06-17）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 67、ai-tools 66、security 67、git-github 67、automation 67、open-source 67、engineering 67、trends 66
+- 分类统计：python 67、ai-tools 66、security 67、git-github 67、automation 67、open-source 67、engineering 67、trends 67
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-06-16，共 532 个已覆盖自然日；现有文章文件 534 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-06-17，共 533 个已覆盖自然日；现有文章文件 535 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-06-17 — 指标是在涨还是在抖：Mann-Kendall 趋势检验](2027/06-June/trends/2027-06-17-mann-kendall-trend.md)
 - [2027-06-16 — 私钥文件权限别是 644：敏感文件权限审计](2027/06-June/security/2027-06-16-secret-file-permissions.md)
 - [2027-06-15 — README 目录别和标题对不上：Markdown 锚点检查](2027/06-June/open-source/2027-06-15-markdown-toc-check.md)
 - [2027-06-14 — Webhook 投递失败别马上重试：按退避时间排队的重试队列](2027/06-June/automation/2027-06-14-webhook-retry-queue.md)
@@ -273,6 +274,7 @@
 
 ## 按日期浏览
 
+- [2027-06-17](INDEX_BY_DATE.md#2027-06-17)
 - [2027-06-16](INDEX_BY_DATE.md#2027-06-16)
 - [2027-06-15](INDEX_BY_DATE.md#2027-06-15)
 - [2027-06-14](INDEX_BY_DATE.md#2027-06-14)

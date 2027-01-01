@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-06-17
+
+- [指标是在涨还是在抖：Mann-Kendall 趋势检验](2027/06-June/trends/2027-06-17-mann-kendall-trend.md) — trends
+
 ## 2027-06-16
 
 - [私钥文件权限别是 644：敏感文件权限审计](2027/06-June/security/2027-06-16-secret-file-permissions.md) — security

@@ -494,6 +494,7 @@
 
 ## Trends
 
+- 2027-06-17 — [指标是在涨还是在抖：Mann-Kendall 趋势检验](2027/06-June/trends/2027-06-17-mann-kendall-trend.md)
 - 2027-06-09 — [两个排名有多一致：Spearman 秩相关与并列处理](2027/06-June/trends/2027-06-09-spearman-rank-correlation.md)
 - 2027-06-01 — [均值被一个异常值带偏：用中位数与 MAD 做稳健异常检测](2027/06-June/trends/2027-06-01-robust-zscore.md)
 - 2027-05-24 — [指标悄悄漂移别等告警爆表：CUSUM 累积和控制图](2027/05-May/trends/2027-05-24-cusum-control-chart.md)
