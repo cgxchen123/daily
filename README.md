@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：462
-- 最后更新：2027-01-01（最新归档文章日期：2027-04-05）
+- 总文章数：463
+- 最后更新：2027-01-01（最新归档文章日期：2027-04-06）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 59、ai-tools 57、security 58、git-github 58、automation 57、open-source 57、engineering 59、trends 57
+- 分类统计：python 59、ai-tools 57、security 58、git-github 58、automation 58、open-source 57、engineering 59、trends 57
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-04-05，共 460 个已覆盖自然日；现有文章文件 462 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-04-06，共 461 个已覆盖自然日；现有文章文件 463 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-04-06 — 任务进度与 ETA：滑动窗口估算剩余时间](2027/04-April/automation/2027-04-06-eta-tracker.md)
 - [2027-04-05 — 解析 git status --porcelain：暂存、未暂存与冲突分类](2027/04-April/git-github/2027-04-05-status-parse.md)
 - [2027-04-04 — 上传文件别只看扩展名：魔数识别与一致性检查](2027/04-April/security/2027-04-04-file-signature-check.md)
 - [2027-04-03 — stale-while-revalidate 缓存：过期了也能先返回旧值](2027/04-April/engineering/2027-04-03-stale-cache.md)
@@ -201,6 +202,7 @@
 
 ## 按日期浏览
 
+- [2027-04-06](INDEX_BY_DATE.md#2027-04-06)
 - [2027-04-05](INDEX_BY_DATE.md#2027-04-05)
 - [2027-04-04](INDEX_BY_DATE.md#2027-04-04)
 - [2027-04-03](INDEX_BY_DATE.md#2027-04-03)

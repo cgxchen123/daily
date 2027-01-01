@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-04-06
+
+- [任务进度与 ETA：滑动窗口估算剩余时间](2027/04-April/automation/2027-04-06-eta-tracker.md) — automation
+
 ## 2027-04-05
 
 - [解析 git status --porcelain：暂存、未暂存与冲突分类](2027/04-April/git-github/2027-04-05-status-parse.md) — git-github

@@ -247,6 +247,7 @@
 
 ## Automation
 
+- 2027-04-06 — [任务进度与 ETA：滑动窗口估算剩余时间](2027/04-April/automation/2027-04-06-eta-tracker.md)
 - 2027-03-31 — [解析 Retry-After：秒数、HTTP 日期与等待上限](2027/03-March/automation/2027-03-31-retry-after.md)
 - 2027-03-23 — [任务断点续跑：JSON 检查点与原子写入](2027/03-March/automation/2027-03-23-checkpoint.md)
 - 2027-03-14 — [定时任务防重入：原子锁文件、过期接管与令牌释放](2027/03-March/automation/2027-03-14-single-instance-lock.md)
