@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-05-04
+
+- [仓库有没有损坏对象：解析 git fsck 输出做体检](2027/05-May/git-github/2027-05-04-git-fsck-audit.md) — git-github
+
 ## 2027-05-03
 
 - [多个资源要清理别写层层嵌套 with：ExitStack 动态管理](2027/05-May/python/2027-05-03-exit-stack.md) — python
