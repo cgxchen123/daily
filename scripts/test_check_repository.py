@@ -113,9 +113,14 @@ class TitleHeadingTests(unittest.TestCase):
         errors = cr.check_title_heading("a.md", "示例标题", text)
         self.assertEqual(errors, ["a.md: H1 heading does not match frontmatter title"])
 
-    def test_missing_heading_is_not_reported(self):
+    def test_missing_heading_reported(self):
         text = "---\ntitle: 示例标题\n---\n\n正文没有一级标题\n"
-        self.assertEqual(cr.check_title_heading("a.md", "示例标题", text), [])
+        errors = cr.check_title_heading("a.md", "示例标题", text)
+        self.assertEqual(errors, ["a.md: missing H1 heading"])
+
+    def test_quoted_title_matches_plain_heading(self):
+        text = '---\ntitle: "示例标题"\n---\n\n# 示例标题\n\n正文\n'
+        self.assertEqual(cr.check_title_heading("a.md", '"示例标题"', text), [])
 
 
 class PythonSnippetTests(unittest.TestCase):

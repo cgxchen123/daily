@@ -152,7 +152,7 @@ def check_title_heading(rel, title, text):
     body = text[end + 4:] if end != -1 else text
     match = re.search(r"^# (.+?)\s*$", body, re.M)
     if not match:
-        return []
+        return [f"{rel}: missing H1 heading"]
     heading = match.group(1).strip().strip("\"").strip("'")
     clean_title = (title or "").strip().strip("\"").strip("'")
     if clean_title and heading != clean_title:

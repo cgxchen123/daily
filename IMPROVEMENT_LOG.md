@@ -342,3 +342,13 @@
 - 验证方式：python scripts/check_repository.py 输出 OK（现有 8 个分类条目均为日期降序）；python -m unittest discover -s scripts -p "test_*.py" 36 项通过；repo-doctor 扫描 daily 0 findings。
 - 结果：check_repository.py OK；36 项测试通过；repo-doctor 0 findings。
 - 状态：已采用
+
+### IMP-033
+- 日期：2027-01-01
+- 问题：scripts/check_repository.py 的 check_title_heading 在文章缺少一级标题时直接跳过，5 篇历史文章（2026-10-25、2026-10-26、2026-10-27、2026-10-28、2026-11-01）没有 `# ` 标题却通过门禁，与其余文章结构不一致。
+- 证据等级：P0
+- 根因：标题检查只在存在 H1 时比较是否与 frontmatter title 一致，未把缺失 H1 当作错误。
+- 改动：scripts/check_repository.py 的 check_title_heading 在缺失 H1 时返回 missing H1 heading 错误；为 5 篇历史文章按 frontmatter title 补一级标题（有补档说明的放在引用之后，仅补标题行，不改正文）。scripts/test_check_repository.py 更新缺失标题测试并新增引号 title 匹配测试（36 → 37 项）；README、QUALITY_GATE.md、REGRESSION_CHECKLIST.md 第 15 条与 ROADMAP 同步。
+- 验证方式：python scripts/check_repository.py 输出 OK（368 篇全部通过）；python -m unittest discover -s scripts -p "test_*.py" 37 项通过；repo-doctor 扫描 daily 0 findings。
+- 结果：check_repository.py OK；37 项测试通过；repo-doctor 0 findings。
+- 状态：已采用
