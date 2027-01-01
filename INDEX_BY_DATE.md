@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-04-18
+
+- [文件权限位别悄悄丢：解析 git diff --raw 检测可执行位与类型变化](2027/04-April/git-github/2027-04-18-raw-diff-mode-check.md) — git-github
+
 ## 2027-04-17
 
 - [识别模型响应截断：finish_reason 归一化与处理建议](2027/04-April/ai-tools/2027-04-17-response-truncation-check.md) — ai-tools

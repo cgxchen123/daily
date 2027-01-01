@@ -190,6 +190,7 @@
 
 ## Git / GitHub
 
+- 2027-04-18 — [文件权限位别悄悄丢：解析 git diff --raw 检测可执行位与类型变化](2027/04-April/git-github/2027-04-18-raw-diff-mode-check.md)
 - 2027-04-12 — [分支领先还是落后：解析 git rev-list --left-right --count](2027/04-April/git-github/2027-04-12-branch-divergence.md)
 - 2027-04-05 — [解析 git status --porcelain：暂存、未暂存与冲突分类](2027/04-April/git-github/2027-04-05-status-parse.md)
 - 2027-03-28 — [提交太大难评审：解析 numstat 审计提交规模](2027/03-March/git-github/2027-03-28-commit-size-audit.md)
