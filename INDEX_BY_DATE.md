@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-03-26
+
+- [特性开关求值：白名单、百分比分桶与默认值](2027/03-March/engineering/2027-03-26-feature-flag.md) — engineering
+
 ## 2027-03-25
 
 - [解析 PNG 文件头：签名、IHDR 字段与 CRC 校验](2027/03-March/python/2027-03-25-png-header.md) — python
