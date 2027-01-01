@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-06-08
+
+- [yaml.load 不是 SafeLoader 就别用：YAML 反序列化安全审计](2027/06-June/security/2027-06-08-yaml-load-audit.md) — security
+
 ## 2027-06-07
 
 - [Makefile 别写成一次性脚本：审计 .PHONY、重复目标与常见命令](2027/06-June/open-source/2027-06-07-makefile-audit.md) — open-source

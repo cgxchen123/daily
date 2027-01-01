@@ -140,6 +140,7 @@
 
 ## Security
 
+- 2027-06-08 — [yaml.load 不是 SafeLoader 就别用：YAML 反序列化安全审计](2027/06-June/security/2027-06-08-yaml-load-audit.md)
 - 2027-05-31 — [请求头别直接拼用户输入：CRLF 注入与非法头名校验](2027/05-May/security/2027-05-31-header-injection-guard.md)
 - 2027-05-23 — [CDN 脚本别裸奔：校验 Subresource Integrity 哈希与缺失检查](2027/05-May/security/2027-05-23-sri-check.md)
 - 2027-05-15 — [别被 URL 里的 @ 骗了：主机名解析与展示检查](2027/05-May/security/2027-05-15-url-host-check.md)
