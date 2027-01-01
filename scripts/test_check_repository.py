@@ -54,6 +54,44 @@ class RoadmapTests(unittest.TestCase):
         self.assertTrue(any("natural day count" in error for error in errors))
 
 
+class IndexGroupingTests(unittest.TestCase):
+    def test_matching_groups_pass(self):
+        date_index = (
+            "# 按日期索引\n\n## 2027-01-01\n\n"
+            "- [a](2027/01-January/open-source/2027-01-01-a.md) — open-source\n"
+        )
+        topic_index = (
+            "# 按主题索引\n\n## Open Source\n\n"
+            "- 2027-01-01 — [a](2027/01-January/open-source/2027-01-01-a.md)\n"
+        )
+        self.assertEqual(cr.check_index_grouping(date_index, topic_index), [])
+
+    def test_date_heading_mismatch_reported(self):
+        date_index = "## 2027-01-02\n\n- [a](2027/01-January/open-source/2027-01-01-a.md)\n"
+        errors = cr.check_index_grouping(date_index, "")
+        self.assertEqual(len(errors), 1)
+        self.assertIn("listed under 2027-01-02", errors[0])
+
+    def test_topic_mixed_category_reported(self):
+        topic_index = (
+            "## Python\n\n"
+            "- 2027-01-01 — [a](2027/01-January/python/2027-01-01-a.md)\n"
+            "- 2027-01-01 — [b](2027/01-January/security/2027-01-01-b.md)\n"
+        )
+        errors = cr.check_index_grouping("", topic_index)
+        self.assertTrue(any("listed under Python" in error for error in errors))
+
+    def test_category_under_two_headings_reported(self):
+        topic_index = (
+            "## Python\n\n"
+            "- 2027-01-01 — [a](2027/01-January/python/2027-01-01-a.md)\n\n"
+            "## Engineering\n\n"
+            "- 2027-01-01 — [b](2027/01-January/python/2027-01-01-b.md)\n"
+        )
+        errors = cr.check_index_grouping("", topic_index)
+        self.assertTrue(any("category python listed under both" in error for error in errors))
+
+
 class TodayTests(unittest.TestCase):
     def test_current_day_is_utc8_today(self):
         expected = datetime.now(timezone(timedelta(hours=8))).date()

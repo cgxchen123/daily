@@ -282,3 +282,13 @@
 - 验证方式：python -m unittest discover -s scripts -p "test_*.py" 全部通过；python scripts/check_repository.py 输出 OK；repo-doctor 扫描 daily 输出 0 findings。
 - 结果：14 项脚本单元测试通过；check_repository.py OK；repo-doctor 0 findings。
 - 状态：已采用
+
+### IMP-027
+- 日期：2027-01-01
+- 问题：scripts/check_repository.py 只检查索引链接集合是否与文章集合一致、有无重复与未知文章，不检查文章在日期索引/主题索引中的分组归属；文章被放进错误日期标题或错误分类标题下仍能通过门禁。
+- 证据等级：P0
+- 根因：索引一致性检查停留在「集合相等」层面，没有解析 `## ` 分组标题与链接的对应关系。
+- 改动：scripts/check_repository.py 新增 check_index_grouping(index_date, index_topic)：日期索引中链接文件名日期前缀必须等于所在 `## YYYY-MM-DD` 标题；主题索引中同一标题下文章分类必须一致，同一分类不得出现在多个标题下；main() 调用该函数。scripts/test_check_repository.py 新增 4 项测试；QUALITY_GATE.md E 节、REGRESSION_CHECKLIST.md 第 13 条与 ROADMAP 检查说明同步。
+- 验证方式：python scripts/check_repository.py 输出 OK；python -m unittest discover -s scripts -p "test_*.py" 18 项通过；repo-doctor 扫描 daily 0 findings。
+- 结果：check_repository.py OK（368 篇文章，索引分组 0 错误）；18 项测试通过；repo-doctor 0 findings。
+- 状态：已采用

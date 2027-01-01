@@ -120,6 +120,55 @@ def check_roadmap(roadmap, article_count, article_dates):
     return errors
 
 
+def check_index_grouping(index_date, index_topic):
+    errors = []
+    heading = None
+    for line in index_date.splitlines():
+        if line.startswith("## "):
+            match = re.match(r"^## (\d{4}-\d{2}-\d{2})\s*$", line)
+            heading = match.group(1) if match else None
+            continue
+        if heading is None:
+            continue
+        for target in local_links(line):
+            rel = target.split("#")[0]
+            parts = rel.split("/")
+            if len(parts) != 4:
+                continue
+            name_date = parts[-1][:10]
+            if name_date != heading:
+                errors.append(
+                    f"INDEX_BY_DATE.md: {rel} listed under {heading} but filename date is {name_date}"
+                )
+    heading = None
+    categories = {}
+    owners = {}
+    for line in index_topic.splitlines():
+        if line.startswith("## "):
+            heading = line[3:].strip() or None
+            continue
+        if heading is None:
+            continue
+        for target in local_links(line):
+            rel = target.split("#")[0]
+            parts = rel.split("/")
+            if len(parts) != 4:
+                continue
+            category = parts[2]
+            seen = categories.setdefault(heading, set())
+            if seen and category not in seen:
+                errors.append(
+                    f"INDEX_BY_TOPIC.md: {rel} ({category}) listed under {heading} with {sorted(seen)[0]}"
+                )
+            seen.add(category)
+            owner = owners.setdefault(category, heading)
+            if owner != heading:
+                errors.append(
+                    f"INDEX_BY_TOPIC.md: category {category} listed under both {owner} and {heading}"
+                )
+    return errors
+
+
 def check_future_dates(dated_articles, today):
     errors = []
     for rel, file_date in dated_articles:
@@ -211,6 +260,8 @@ def main(argv=None):
             errors.append(f"{name}: missing article {rel}")
         for rel in sorted(linked - article_set):
             errors.append(f"{name}: links to unknown article {rel}")
+
+    errors.extend(check_index_grouping(index_date, index_topic))
 
     headings = re.findall(r"^## (\d{4}-\d{2}-\d{2})$", index_date, re.M)
     if headings != sorted(headings, reverse=True):
