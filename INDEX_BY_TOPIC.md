@@ -281,6 +281,7 @@
 
 ## Automation
 
+- 2027-06-14 — [Webhook 投递失败别马上重试：按退避时间排队的重试队列](2027/06-June/automation/2027-06-14-webhook-retry-queue.md)
 - 2027-06-06 — [整点任务别一起冲：按哈希错峰分配调度偏移](2027/06-June/automation/2027-06-06-stagger-schedule.md)
 - 2027-05-29 — [定时抓取别每次全量下载：If-None-Match 与 304 条件请求缓存](2027/05-May/automation/2027-05-29-conditional-fetch-cache.md)
 - 2027-05-21 — [定时任务跑得好不好：用 JSONL 运行日志算成功率与耗时分位](2027/05-May/automation/2027-05-21-run-log-stats.md)
