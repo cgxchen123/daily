@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：511
-- 最后更新：2027-01-01（最新归档文章日期：2027-05-24）
+- 总文章数：512
+- 最后更新：2027-01-01（最新归档文章日期：2027-05-25）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 64、ai-tools 63、security 64、git-github 64、automation 64、open-source 64、engineering 64、trends 64
+- 分类统计：python 64、ai-tools 64、security 64、git-github 64、automation 64、open-source 64、engineering 64、trends 64
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-05-24，共 509 个已覆盖自然日；现有文章文件 511 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-05-25，共 510 个已覆盖自然日；现有文章文件 512 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-05-25 — 模型说“根据资料 3”但资料只有 2 条：RAG 答案引用校验](2027/05-May/ai-tools/2027-05-25-citation-check.md)
 - [2027-05-24 — 指标悄悄漂移别等告警爆表：CUSUM 累积和控制图](2027/05-May/trends/2027-05-24-cusum-control-chart.md)
 - [2027-05-23 — CDN 脚本别裸奔：校验 Subresource Integrity 哈希与缺失检查](2027/05-May/security/2027-05-23-sri-check.md)
 - [2027-05-22 — Action 别用浮动 tag：检查 workflow 的 uses 是否固定到 SHA](2027/05-May/open-source/2027-05-22-action-pin-check.md)
@@ -250,6 +251,7 @@
 
 ## 按日期浏览
 
+- [2027-05-25](INDEX_BY_DATE.md#2027-05-25)
 - [2027-05-24](INDEX_BY_DATE.md#2027-05-24)
 - [2027-05-23](INDEX_BY_DATE.md#2027-05-23)
 - [2027-05-22](INDEX_BY_DATE.md#2027-05-22)

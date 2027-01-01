@@ -69,6 +69,7 @@
 
 ## AI Tools
 
+- 2027-05-25 — [模型说“根据资料 3”但资料只有 2 条：RAG 答案引用校验](2027/05-May/ai-tools/2027-05-25-citation-check.md)
 - 2027-05-17 — [流式响应别只拼 content：增量 delta 与 tool_calls 分片合并](2027/05-May/ai-tools/2027-05-17-stream-assemble.md)
 - 2027-05-09 — [模型输出的 Markdown 表格怎么解析：对齐、转义与列数校验](2027/05-May/ai-tools/2027-05-09-markdown-table-parse.md)
 - 2027-05-01 — [发给模型前的消息整理：合并连续角色与校验工具调用配对](2027/05-May/ai-tools/2027-05-01-message-normalize.md)

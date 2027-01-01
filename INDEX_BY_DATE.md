@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-05-25
+
+- [模型说“根据资料 3”但资料只有 2 条：RAG 答案引用校验](2027/05-May/ai-tools/2027-05-25-citation-check.md) — ai-tools
+
 ## 2027-05-24
 
 - [指标悄悄漂移别等告警爆表：CUSUM 累积和控制图](2027/05-May/trends/2027-05-24-cusum-control-chart.md) — trends
