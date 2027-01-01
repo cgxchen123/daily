@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-04-12
+
+- [分支领先还是落后：解析 git rev-list --left-right --count](2027/04-April/git-github/2027-04-12-branch-divergence.md) — git-github
+
 ## 2027-04-11
 
 - [协作式取消令牌：检查点、回调与取消原因](2027/04-April/engineering/2027-04-11-cancel-token.md) — engineering

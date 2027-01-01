@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：468
-- 最后更新：2027-01-01（最新归档文章日期：2027-04-11）
+- 总文章数：469
+- 最后更新：2027-01-01（最新归档文章日期：2027-04-12）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 60、ai-tools 58、security 58、git-github 58、automation 58、open-source 58、engineering 60、trends 58
+- 分类统计：python 60、ai-tools 58、security 58、git-github 59、automation 58、open-source 58、engineering 60、trends 58
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-04-11，共 466 个已覆盖自然日；现有文章文件 468 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-04-12，共 467 个已覆盖自然日；现有文章文件 469 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-04-12 — 分支领先还是落后：解析 git rev-list --left-right --count](2027/04-April/git-github/2027-04-12-branch-divergence.md)
 - [2027-04-11 — 协作式取消令牌：检查点、回调与取消原因](2027/04-April/engineering/2027-04-11-cancel-token.md)
 - [2027-04-10 — 大文件哈希校验：hashlib.file_digest 与常量时间比较](2027/04-April/python/2027-04-10-file-digest-check.md)
 - [2027-04-09 — 提取模型输出里的代码块：语言标签、嵌套围栏与未闭合处理](2027/04-April/ai-tools/2027-04-09-code-block-extract.md)
@@ -207,6 +208,7 @@
 
 ## 按日期浏览
 
+- [2027-04-12](INDEX_BY_DATE.md#2027-04-12)
 - [2027-04-11](INDEX_BY_DATE.md#2027-04-11)
 - [2027-04-10](INDEX_BY_DATE.md#2027-04-10)
 - [2027-04-09](INDEX_BY_DATE.md#2027-04-09)
