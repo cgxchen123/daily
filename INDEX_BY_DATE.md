@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-05-05
+
+- [半夜别给用户发通知：安静时段与维护窗口判断](2027/05-May/automation/2027-05-05-quiet-hours.md) — automation
+
 ## 2027-05-04
 
 - [仓库有没有损坏对象：解析 git fsck 输出做体检](2027/05-May/git-github/2027-05-04-git-fsck-audit.md) — git-github

@@ -261,6 +261,7 @@
 
 ## Automation
 
+- 2027-05-05 — [半夜别给用户发通知：安静时段与维护窗口判断](2027/05-May/automation/2027-05-05-quiet-hours.md)
 - 2027-04-27 — [崩溃后别丢任务记录：JSONL 追加日志与尾部截断恢复](2027/04-April/automation/2027-04-27-jsonl-wal-recovery.md)
 - 2027-04-19 — [停机后错过一堆定时触发：补跑计划与上限](2027/04-April/automation/2027-04-19-catch-up-plan.md)
 - 2027-04-13 — [执行子进程别忘超时：subprocess.run 封装与输出截断](2027/04-April/automation/2027-04-13-run-command.md)
