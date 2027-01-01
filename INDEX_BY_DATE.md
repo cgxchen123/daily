@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-04-26
+
+- [别在冲突中途乱提交：检测仓库是否处于 merge/rebase 进行中](2027/04-April/git-github/2027-04-26-git-state-check.md) — git-github
+
 ## 2027-04-25
 
 - [IP 网段别用字符串前缀判断：ipaddress 做 CIDR 校验与归属判断](2027/04-April/python/2027-04-25-cidr-check.md) — python
