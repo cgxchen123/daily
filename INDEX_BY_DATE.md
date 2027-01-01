@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-05-26
+
+- [分布式 ID 别用自增：雪花算法生成与解析](2027/05-May/engineering/2027-05-26-snowflake-id.md) — engineering
+
 ## 2027-05-25
 
 - [模型说“根据资料 3”但资料只有 2 条：RAG 答案引用校验](2027/05-May/ai-tools/2027-05-25-citation-check.md) — ai-tools

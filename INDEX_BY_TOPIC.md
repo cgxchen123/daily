@@ -407,6 +407,7 @@
 
 ## Engineering
 
+- 2027-05-26 — [分布式 ID 别用自增：雪花算法生成与解析](2027/05-May/engineering/2027-05-26-snowflake-id.md)
 - 2027-05-18 — [模块之间别互相 import：同步事件总线与异常隔离](2027/05-May/engineering/2027-05-18-event-bus.md)
 - 2027-05-10 — [并发更新别互相覆盖：版本号与 CAS 乐观锁](2027/05-May/engineering/2027-05-10-optimistic-lock.md)
 - 2027-05-02 — [海量定时任务别一个任务一个线程：时间轮定时器](2027/05-May/engineering/2027-05-02-timing-wheel.md)
