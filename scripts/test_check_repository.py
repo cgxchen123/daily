@@ -144,6 +144,30 @@ class HeadingLevelTests(unittest.TestCase):
         self.assertEqual(cr.check_heading_levels("a.md", text), [])
 
 
+class MarkdownStructureTests(unittest.TestCase):
+    def test_closed_fences_and_matching_tables_pass(self):
+        text = "```python\nprint('ok')\n```\n\n| a | b |\n| --- | --- |\n| 1 | 2 |\n"
+        self.assertEqual(cr.check_markdown_structure("a.md", text), [])
+
+    def test_unclosed_fence_reported(self):
+        text = "text\n\n```python\nprint('x')\n"
+        self.assertEqual(
+            cr.check_markdown_structure("a.md", text),
+            ["a.md: unclosed code fence opened at line 3"],
+        )
+
+    def test_table_column_mismatch_reported(self):
+        text = "| a | b |\n| --- | --- | --- |\n| 1 | 2 |\n"
+        self.assertEqual(
+            cr.check_markdown_structure("a.md", text),
+            ["a.md: table header has 2 columns but separator has 3 (line 1)"],
+        )
+
+    def test_table_inside_code_fence_ignored(self):
+        text = "```text\n| a | b |\n| --- | --- | --- |\n```\n"
+        self.assertEqual(cr.check_markdown_structure("a.md", text), [])
+
+
 class PythonSnippetTests(unittest.TestCase):
     def test_valid_python_block_passes(self):
         text = "```python\nprint('ok')\n```\n"

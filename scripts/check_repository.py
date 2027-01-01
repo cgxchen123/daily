@@ -39,6 +39,8 @@ LINK_RE = re.compile(r"\[[^\]]*\]\(([^)]+)\)")
 FENCE_RE = re.compile(r"^(`{3,}|~{3,}).*?^\1\s*$", re.S | re.M)
 INLINE_CODE_RE = re.compile(r"`[^`\n]*`")
 PYTHON_FENCE_RE = re.compile(r"^(`{3,})python[ \t]*\n(.*?)^\1\s*$", re.S | re.M)
+FENCE_LINE_RE = re.compile(r"^\s*(`{3,}|~{3,})")
+TABLE_SEPARATOR_RE = re.compile(r"^\s*\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)+\|?\s*$")
 
 
 def current_day():
@@ -170,6 +172,56 @@ def check_heading_levels(rel, text):
         if previous is not None and level > previous + 1:
             errors.append(f"{rel}: heading level jumps from H{previous} to H{level}")
         previous = level
+    return errors
+
+
+def _table_columns(line):
+    stripped = line.strip()
+    if stripped.startswith("|"):
+        stripped = stripped[1:]
+    if stripped.endswith("|"):
+        stripped = stripped[:-1]
+    return len(re.split(r"(?<!\\)\|", stripped))
+
+
+def check_markdown_structure(rel, text):
+    errors = []
+    fence_char = ""
+    fence_len = 0
+    fence_start = 0
+    cleaned = []
+    for lineno, line in enumerate(text.splitlines(), 1):
+        match = FENCE_LINE_RE.match(line)
+        if fence_char:
+            if (
+                match
+                and match.group(1)[0] == fence_char
+                and len(match.group(1)) >= fence_len
+                and not line.strip()[len(match.group(1)):].strip()
+            ):
+                fence_char = ""
+            cleaned.append("")
+            continue
+        if match:
+            fence_char = match.group(1)[0]
+            fence_len = len(match.group(1))
+            fence_start = lineno
+            cleaned.append("")
+            continue
+        cleaned.append(line)
+    if fence_char:
+        errors.append(f"{rel}: unclosed code fence opened at line {fence_start}")
+    for index in range(len(cleaned) - 1):
+        header = cleaned[index]
+        separator = cleaned[index + 1]
+        if "|" not in header or not TABLE_SEPARATOR_RE.match(separator):
+            continue
+        header_cols = _table_columns(header)
+        separator_cols = _table_columns(separator)
+        if header_cols != separator_cols:
+            errors.append(
+                f"{rel}: table header has {header_cols} columns but separator has {separator_cols} (line {index + 1})"
+            )
     return errors
 
 
@@ -495,6 +547,7 @@ def main(argv=None):
         errors.extend(check_frontmatter_fields(rel, frontmatter))
         errors.extend(check_title_heading(rel, frontmatter.get("title", ""), text))
         errors.extend(check_heading_levels(rel, text))
+        errors.extend(check_markdown_structure(rel, text))
         errors.extend(check_python_snippets(rel, text))
 
         cleaned = strip_code(text)

@@ -412,3 +412,13 @@
 - 验证方式：python scripts/check_repository.py 输出 OK（368 篇文章正文标题层级无跳级）；python -m unittest discover -s scripts -p "test_*.py" 66 项通过；repo-doctor 扫描 daily 0 findings。
 - 结果：check_repository.py OK；66 项测试通过；repo-doctor 0 findings。
 - 状态：已采用
+
+### IMP-040
+- 日期：2027-01-01
+- 问题：scripts/check_repository.py 校验正文标题层级与 python 代码块语法，但不校验代码围栏是否闭合、Markdown 表格列数是否一致；未闭合围栏会让后续正文被当作代码块，表格错列会导致渲染错乱。
+- 证据等级：P0
+- 根因：Markdown 结构检查只覆盖标题层级。
+- 改动：scripts/check_repository.py 新增 check_markdown_structure(rel, text)：按行跟踪 ``` / ~~~ 围栏（关闭行须同字符且不短于打开行），文件结束仍在围栏内报「unclosed code fence opened at line N」；剥离代码块后对表头行与分隔行比较列数（忽略转义 \|），不一致报「table header has X columns but separator has Y (line N)」；main() 调用。scripts/test_check_repository.py 新增 MarkdownStructureTests 4 项（66 → 70）；README 用法、QUALITY_GATE.md E 节、REGRESSION_CHECKLIST.md 第 25 条与 ROADMAP 同步。
+- 验证方式：python scripts/check_repository.py 输出 OK（368 篇文章围栏闭合、表格列数一致）；python -m unittest discover -s scripts -p "test_*.py" 70 项通过；repo-doctor 扫描 daily 0 findings。
+- 结果：check_repository.py OK；70 项测试通过；repo-doctor 0 findings。
+- 状态：已采用
