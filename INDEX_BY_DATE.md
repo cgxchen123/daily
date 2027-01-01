@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-05-09
+
+- [模型输出的 Markdown 表格怎么解析：对齐、转义与列数校验](2027/05-May/ai-tools/2027-05-09-markdown-table-parse.md) — ai-tools
+
 ## 2027-05-08
 
 - [指标曲线别抖成锯齿：EWMA 指数加权移动平均与半衰期](2027/05-May/trends/2027-05-08-ewma-halflife.md) — trends

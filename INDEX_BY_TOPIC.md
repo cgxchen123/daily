@@ -67,6 +67,7 @@
 
 ## AI Tools
 
+- 2027-05-09 — [模型输出的 Markdown 表格怎么解析：对齐、转义与列数校验](2027/05-May/ai-tools/2027-05-09-markdown-table-parse.md)
 - 2027-05-01 — [发给模型前的消息整理：合并连续角色与校验工具调用配对](2027/05-May/ai-tools/2027-05-01-message-normalize.md)
 - 2027-04-23 — [别再手写工具 JSON Schema：从 Python 函数签名自动生成](2027/04-April/ai-tools/2027-04-23-tool-schema-from-signature.md)
 - 2027-04-17 — [识别模型响应截断：finish_reason 归一化与处理建议](2027/04-April/ai-tools/2027-04-17-response-truncation-check.md)
