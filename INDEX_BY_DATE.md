@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-05-03
+
+- [多个资源要清理别写层层嵌套 with：ExitStack 动态管理](2027/05-May/python/2027-05-03-exit-stack.md) — python
+
 ## 2027-05-02
 
 - [海量定时任务别一个任务一个线程：时间轮定时器](2027/05-May/engineering/2027-05-02-timing-wheel.md) — engineering
