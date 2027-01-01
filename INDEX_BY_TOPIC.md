@@ -136,6 +136,7 @@
 
 ## Security
 
+- 2027-05-23 — [CDN 脚本别裸奔：校验 Subresource Integrity 哈希与缺失检查](2027/05-May/security/2027-05-23-sri-check.md)
 - 2027-05-15 — [别被 URL 里的 @ 骗了：主机名解析与展示检查](2027/05-May/security/2027-05-15-url-host-check.md)
 - 2027-05-07 — [压缩包别直接解压：ZIP 炸弹与危险成员预检](2027/05-May/security/2027-05-07-zip-bomb-check.md)
 - 2027-04-29 — [XML 解析前先拒绝 DOCTYPE 与实体声明：防 XXE 与实体炸弹](2027/04-April/security/2027-04-29-xml-xxe-guard.md)

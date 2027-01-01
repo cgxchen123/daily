@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-05-23
+
+- [CDN 脚本别裸奔：校验 Subresource Integrity 哈希与缺失检查](2027/05-May/security/2027-05-23-sri-check.md) — security
+
 ## 2027-05-22
 
 - [Action 别用浮动 tag：检查 workflow 的 uses 是否固定到 SHA](2027/05-May/open-source/2027-05-22-action-pin-check.md) — open-source
