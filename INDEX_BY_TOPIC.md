@@ -352,6 +352,7 @@
 
 ## Open Source
 
+- 2027-06-15 — [README 目录别和标题对不上：Markdown 锚点检查](2027/06-June/open-source/2027-06-15-markdown-toc-check.md)
 - 2027-06-07 — [Makefile 别写成一次性脚本：审计 .PHONY、重复目标与常见命令](2027/06-June/open-source/2027-06-07-makefile-audit.md)
 - 2027-05-30 — [npm 包名和版本别写错：审计 package.json 的必填字段](2027/05-May/open-source/2027-05-30-package-json-audit.md)
 - 2027-05-22 — [Action 别用浮动 tag：检查 workflow 的 uses 是否固定到 SHA](2027/05-May/open-source/2027-05-22-action-pin-check.md)

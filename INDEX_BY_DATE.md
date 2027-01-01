@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-06-15
+
+- [README 目录别和标题对不上：Markdown 锚点检查](2027/06-June/open-source/2027-06-15-markdown-toc-check.md) — open-source
+
 ## 2027-06-14
 
 - [Webhook 投递失败别马上重试：按退避时间排队的重试队列](2027/06-June/automation/2027-06-14-webhook-retry-queue.md) — automation
