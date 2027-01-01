@@ -183,6 +183,7 @@
 
 ## Git / GitHub
 
+- 2027-03-28 — [提交太大难评审：解析 numstat 审计提交规模](2027/03-March/git-github/2027-03-28-commit-size-audit.md)
 - 2027-03-20 — [diff 里的空白错误：行尾空格、tab 前空格与 CRLF 混入](2027/03-March/git-github/2027-03-20-whitespace-diff-check.md)
 - 2027-03-13 — [提交信息末尾的 trailer：解析 Signed-off-by 并校验 DCO](2027/03-March/git-github/2027-03-13-trailer-parse.md)
 - 2027-03-08 — [git tag 版本序列校验：排序、重复与预发布](2027/03-March/git-github/2027-03-08-tag-sequence.md)

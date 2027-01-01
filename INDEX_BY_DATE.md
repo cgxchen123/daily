@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-03-28
+
+- [提交太大难评审：解析 numstat 审计提交规模](2027/03-March/git-github/2027-03-28-commit-size-audit.md) — git-github
+
 ## 2027-03-27
 
 - [日志脱敏：邮箱、手机号与银行卡号的掩码规则](2027/03-March/security/2027-03-27-pii-mask.md) — security
