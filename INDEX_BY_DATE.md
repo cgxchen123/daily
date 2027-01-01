@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-05-08
+
+- [指标曲线别抖成锯齿：EWMA 指数加权移动平均与半衰期](2027/05-May/trends/2027-05-08-ewma-halflife.md) — trends
+
 ## 2027-05-07
 
 - [压缩包别直接解压：ZIP 炸弹与危险成员预检](2027/05-May/security/2027-05-07-zip-bomb-check.md) — security
