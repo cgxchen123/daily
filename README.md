@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：458
-- 最后更新：2027-01-01（最新归档文章日期：2027-04-01）
+- 总文章数：459
+- 最后更新：2027-01-01（最新归档文章日期：2027-04-02）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 58、ai-tools 57、security 57、git-github 57、automation 57、open-source 57、engineering 58、trends 57
+- 分类统计：python 59、ai-tools 57、security 57、git-github 57、automation 57、open-source 57、engineering 58、trends 57
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-04-01，共 456 个已覆盖自然日；现有文章文件 458 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-04-02，共 457 个已覆盖自然日；现有文章文件 459 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-04-02 — CSV 结构检查：BOM、重复表头与列数不一致](2027/04-April/python/2027-04-02-csv-schema-check.md)
 - [2027-04-01 — SECURITY.md 检查：支持版本、报告渠道与响应时限](2027/04-April/open-source/2027-04-01-security-policy-check.md)
 - [2027-03-31 — 解析 Retry-After：秒数、HTTP 日期与等待上限](2027/03-March/automation/2027-03-31-retry-after.md)
 - [2027-03-30 — 多轮对话历史裁剪：token 预算与 system 消息保留](2027/03-March/ai-tools/2027-03-30-history-window.md)
@@ -197,6 +198,7 @@
 
 ## 按日期浏览
 
+- [2027-04-02](INDEX_BY_DATE.md#2027-04-02)
 - [2027-04-01](INDEX_BY_DATE.md#2027-04-01)
 - [2027-03-31](INDEX_BY_DATE.md#2027-03-31)
 - [2027-03-30](INDEX_BY_DATE.md#2027-03-30)

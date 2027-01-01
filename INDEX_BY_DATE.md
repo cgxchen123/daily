@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-04-02
+
+- [CSV 结构检查：BOM、重复表头与列数不一致](2027/04-April/python/2027-04-02-csv-schema-check.md) — python
+
 ## 2027-04-01
 
 - [SECURITY.md 检查：支持版本、报告渠道与响应时限](2027/04-April/open-source/2027-04-01-security-policy-check.md) — open-source
