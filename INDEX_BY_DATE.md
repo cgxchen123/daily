@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-04-28
+
+- [镜像别用 latest 跑 root：Dockerfile 静态审计](2027/04-April/open-source/2027-04-28-dockerfile-audit.md) — open-source
+
 ## 2027-04-27
 
 - [崩溃后别丢任务记录：JSONL 追加日志与尾部截断恢复](2027/04-April/automation/2027-04-27-jsonl-wal-recovery.md) — automation
