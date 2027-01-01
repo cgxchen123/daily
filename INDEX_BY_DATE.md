@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-05-16
+
+- [使用量是不是太集中：Gini 系数与洛伦兹曲线](2027/05-May/trends/2027-05-16-gini-coefficient.md) — trends
+
 ## 2027-05-15
 
 - [别被 URL 里的 @ 骗了：主机名解析与展示检查](2027/05-May/security/2027-05-15-url-host-check.md) — security
