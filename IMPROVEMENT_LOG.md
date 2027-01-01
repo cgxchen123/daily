@@ -242,3 +242,13 @@
 - 验证方式：python scripts/check_repository.py 输出 OK；repo-doctor 扫描 daily 输出 0 findings；GitHub Actions check-repository 成功。
 - 结果：check_repository.py OK；repo-doctor 0 findings；远端 main ce188b9；CI run 53082918486 success。
 - 状态：已采用
+
+### IMP-023
+- 日期：2027-01-01
+- 问题：IMPROVEMENT_LOG 的 IMP-021 已确立「只写当天或过去日期」规则，但 QUALITY_GATE.md 与 CONTRIBUTING.md 没有写入这条约束，规则只存在于日志里。
+- 证据等级：P0
+- 根因：未来日期文章纠正后只更新了日志与索引，没有把新约束固化到发布门禁与发布规范。
+- 改动：QUALITY_GATE.md 的 A. 内容新增「归档日期不得晚于发布当天：只写当天或过去日期，不预写未来文章」；CONTRIBUTING.md 发布规范新增第 4 条同一规则，后续条目顺延为 5–7。
+- 验证方式：运行 python scripts/check_repository.py 输出 OK；repo-doctor 扫描 daily 输出 0 findings；检查两个文件保持 CRLF。
+- 结果：check_repository.py OK；repo-doctor 0 findings；CI check-repository success。
+- 状态：已采用
