@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-04-13
+
+- [执行子进程别忘超时：subprocess.run 封装与输出截断](2027/04-April/automation/2027-04-13-run-command.md) — automation
+
 ## 2027-04-12
 
 - [分支领先还是落后：解析 git rev-list --left-right --count](2027/04-April/git-github/2027-04-12-branch-divergence.md) — git-github
