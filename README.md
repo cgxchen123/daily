@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：514
-- 最后更新：2027-01-01（最新归档文章日期：2027-05-27）
+- 总文章数：515
+- 最后更新：2027-01-01（最新归档文章日期：2027-05-28）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 65、ai-tools 64、security 64、git-github 64、automation 64、open-source 64、engineering 65、trends 64
+- 分类统计：python 65、ai-tools 64、security 64、git-github 65、automation 64、open-source 64、engineering 65、trends 64
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-05-27，共 512 个已覆盖自然日；现有文章文件 514 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-05-28，共 513 个已覆盖自然日；现有文章文件 515 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-05-28 — worktree 目录早删了 git 还记着：解析 git worktree list 清理孤儿工作区](2027/05-May/git-github/2027-05-28-worktree-audit.md)
 - [2027-05-27 — 命令行字符串别用 split 切：shlex 解析引号、转义与安全拼接](2027/05-May/python/2027-05-27-shlex-command-line.md)
 - [2027-05-26 — 分布式 ID 别用自增：雪花算法生成与解析](2027/05-May/engineering/2027-05-26-snowflake-id.md)
 - [2027-05-25 — 模型说“根据资料 3”但资料只有 2 条：RAG 答案引用校验](2027/05-May/ai-tools/2027-05-25-citation-check.md)
@@ -253,6 +254,7 @@
 
 ## 按日期浏览
 
+- [2027-05-28](INDEX_BY_DATE.md#2027-05-28)
 - [2027-05-27](INDEX_BY_DATE.md#2027-05-27)
 - [2027-05-26](INDEX_BY_DATE.md#2027-05-26)
 - [2027-05-25](INDEX_BY_DATE.md#2027-05-25)

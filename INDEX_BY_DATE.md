@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-05-28
+
+- [worktree 目录早删了 git 还记着：解析 git worktree list 清理孤儿工作区](2027/05-May/git-github/2027-05-28-worktree-audit.md) — git-github
+
 ## 2027-05-27
 
 - [命令行字符串别用 split 切：shlex 解析引号、转义与安全拼接](2027/05-May/python/2027-05-27-shlex-command-line.md) — python
