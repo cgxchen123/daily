@@ -83,6 +83,21 @@ class FrontmatterFieldTests(unittest.TestCase):
         self.assertIn("python_version must look like 3.11+", errors[0])
 
 
+class TitleHeadingTests(unittest.TestCase):
+    def test_matching_heading_passes(self):
+        text = '---\ntitle: "示例标题"\n---\n\n# 示例标题\n\n正文\n'
+        self.assertEqual(cr.check_title_heading("a.md", "示例标题", text), [])
+
+    def test_mismatched_heading_reported(self):
+        text = '---\ntitle: "示例标题"\n---\n\n# 另一个标题\n\n正文\n'
+        errors = cr.check_title_heading("a.md", "示例标题", text)
+        self.assertEqual(errors, ["a.md: H1 heading does not match frontmatter title"])
+
+    def test_missing_heading_is_not_reported(self):
+        text = "---\ntitle: 示例标题\n---\n\n正文没有一级标题\n"
+        self.assertEqual(cr.check_title_heading("a.md", "示例标题", text), [])
+
+
 class IndexGroupingTests(unittest.TestCase):
     def test_matching_groups_pass(self):
         date_index = (

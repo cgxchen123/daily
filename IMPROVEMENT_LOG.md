@@ -302,3 +302,13 @@
 - 验证方式：python scripts/check_repository.py 输出 OK（现有 368 篇全部通过）；python -m unittest discover -s scripts -p "test_*.py" 22 项通过；repo-doctor 扫描 daily 0 findings。
 - 结果：check_repository.py OK（368 篇文章，frontmatter 字段格式 0 错误）；22 项测试通过；repo-doctor 0 findings。
 - 状态：已采用
+
+### IMP-029
+- 日期：2027-01-01
+- 问题：scripts/check_repository.py 不检查文章一级标题与 frontmatter title 是否一致；新文章改标题时只改一处仍能通过门禁，索引标题与正文标题会不一致。
+- 证据等级：P0
+- 根因：frontmatter 校验只覆盖字段本身，没有比对正文一级标题。
+- 改动：scripts/check_repository.py 新增 check_title_heading(rel, title, text)：在 frontmatter 之后的正文里找第一个 `# ` 一级标题，存在时必须与 frontmatter title 一致（去掉首尾引号比较），没有一级标题的历史文章豁免；main() 调用该函数。scripts/test_check_repository.py 新增 3 项测试；README 用法、QUALITY_GATE.md A 节、REGRESSION_CHECKLIST.md 第 15 条与 ROADMAP 检查说明同步。
+- 验证方式：python scripts/check_repository.py 输出 OK（现有 368 篇全部通过：363 篇一级标题一致、5 篇无一级标题豁免）；python -m unittest discover -s scripts -p "test_*.py" 25 项通过；repo-doctor 扫描 daily 0 findings。
+- 结果：check_repository.py OK；25 项测试通过；repo-doctor 0 findings。
+- 状态：已采用

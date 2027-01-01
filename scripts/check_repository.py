@@ -137,6 +137,19 @@ def check_frontmatter_fields(rel, frontmatter):
     return errors
 
 
+def check_title_heading(rel, title, text):
+    end = text.find("\n---", 3)
+    body = text[end + 4:] if end != -1 else text
+    match = re.search(r"^# (.+?)\s*$", body, re.M)
+    if not match:
+        return []
+    heading = match.group(1).strip().strip("\"").strip("'")
+    clean_title = (title or "").strip().strip("\"").strip("'")
+    if clean_title and heading != clean_title:
+        return [f"{rel}: H1 heading does not match frontmatter title"]
+    return []
+
+
 def check_index_grouping(index_date, index_topic):
     errors = []
     heading = None
@@ -248,6 +261,7 @@ def main(argv=None):
         if frontmatter.get("category") and frontmatter["category"] != category:
             errors.append(f"{rel}: frontmatter category does not match directory")
         errors.extend(check_frontmatter_fields(rel, frontmatter))
+        errors.extend(check_title_heading(rel, frontmatter.get("title", ""), text))
 
         cleaned = strip_code(text)
         for target in local_links(cleaned):

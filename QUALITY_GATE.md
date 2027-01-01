@@ -12,6 +12,7 @@
 - 不使用虚假测试结果、虚假性能数字或不存在的 API。
 - 归档日期不得晚于发布当天：只写当天或过去日期，不预写未来文章；scripts/check_repository.py 会拒绝晚于今天（UTC+8）的文章日期。
 - frontmatter 字段格式：difficulty 取 beginner / intermediate / advanced，reading_time 以数字开头（如 `8` 或 `5 min`），python_version 形如 `"3.11+"`；scripts/check_repository.py 会校验这些格式。
+- 文章一级标题（如有）必须与 frontmatter title 一致；scripts/check_repository.py 会校验。
 
 ## B. 代码
 
