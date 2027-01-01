@@ -4,7 +4,7 @@
 
 ## 仓库统计
 
-- 总文章数：368
+- 总文章数：368 <!-- repo-doctor:count 368 "2026/**/*.md" "2027/**/*.md" -->
 - 最后更新：2027-01-01（最新归档文章日期：2027-01-01）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
 - 分类统计：python 51、ai-tools 44、security 46、git-github 42、automation 45、open-source 42、engineering 50、trends 48

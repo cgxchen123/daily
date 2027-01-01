@@ -262,3 +262,13 @@
 - 验证方式：python scripts/check_repository.py 输出 OK；--today 2026-12-31 应报 2027-01-01 文章为未来日期并返回 1；--today 2027-01-01 输出 OK；--today bad 返回 2；repo-doctor 扫描 daily 输出 0 findings。
 - 结果：check_repository.py OK；--today 2026-12-31 报 1 issue 返回 1；--today 2027-01-01 OK；--today bad 返回 2；repo-doctor 0 findings。
 - 状态：已采用
+
+### IMP-025
+- 日期：2027-01-01
+- 问题：daily README 的「总文章数」只由 scripts/check_repository.py 校验；IMPROVEMENT_LOG 的 IMP-024 新增的未来日期检查也没有写入 REGRESSION_CHECKLIST.md 的发布后断言。
+- 证据等级：P0
+- 根因：README 统计行没有给 repo-doctor 的 stale-counts 检查提供标记；回归清单停留在旧版断言。
+- 改动：README 的「总文章数：368」行追加 <!-- repo-doctor:count 368 "2026/**/*.md" "2027/**/*.md" --> 标记，让 repo-doctor 的 stale-counts 校验总数；REGRESSION_CHECKLIST.md 发布后断言新增第 12 条「所有文章日期不晚于今天（UTC+8），scripts/check_repository.py 通过」。
+- 验证方式：python scripts/check_repository.py 输出 OK；repo-doctor 扫描 daily 输出 0 findings（stale-counts 计数 368 一致）；临时把标记数字改成 999 时 repo-doctor 报 count mismatch，改回 368 后恢复 0 findings。
+- 结果：check_repository.py OK；repo-doctor 扫描 daily 0 findings；临时 999 报 count mismatch 后改回 368 恢复 0 findings。
+- 状态：已采用
