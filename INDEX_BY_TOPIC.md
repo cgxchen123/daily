@@ -127,6 +127,7 @@
 
 ## Security
 
+- 2027-04-14 — [gzip 解压也要设上限：防压缩炸弹的流式读取](2027/04-April/security/2027-04-14-gzip-limit.md)
 - 2027-04-04 — [上传文件别只看扩展名：魔数识别与一致性检查](2027/04-April/security/2027-04-04-file-signature-check.md)
 - 2027-03-27 — [日志脱敏：邮箱、手机号与银行卡号的掩码规则](2027/03-March/security/2027-03-27-pii-mask.md)
 - 2027-03-19 — [密码存储格式：PBKDF2 哈希、校验与参数审计](2027/03-March/security/2027-03-19-password-hash-check.md)
