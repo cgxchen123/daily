@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-03-22
+
+- [二项比例的置信区间：Wilson 公式与小样本](2027/03-March/trends/2027-03-22-wilson-interval.md) — trends
+
 ## 2027-03-21
 
 - [工具调用参数校验：必填、类型、枚举与未知字段](2027/03-March/ai-tools/2027-03-21-tool-args-check.md) — ai-tools
