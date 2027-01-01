@@ -211,6 +211,7 @@
 
 ## Git / GitHub
 
+- 2027-06-13 — [重命名别当成删了又加：解析 git diff --name-status -M](2027/06-June/git-github/2027-06-13-name-status-parse.md)
 - 2027-06-05 — [reset 之后后悔了：解析 git reflog 找回丢失的提交](2027/06-June/git-github/2027-06-05-reflog-recovery.md)
 - 2027-05-28 — [worktree 目录早删了 git 还记着：解析 git worktree list 清理孤儿工作区](2027/05-May/git-github/2027-05-28-worktree-audit.md)
 - 2027-05-20 — [远端分支都删了本地还留着：解析 git for-each-ref 清理过期分支](2027/05-May/git-github/2027-05-20-stale-branch-audit.md)

@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-06-13
+
+- [重命名别当成删了又加：解析 git diff --name-status -M](2027/06-June/git-github/2027-06-13-name-status-parse.md) — git-github
+
 ## 2027-06-12
 
 - [配置对象别到处传 dict：dataclass 的不可变、校验与替换](2027/06-June/python/2027-06-12-dataclass-config.md) — python

@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：530
-- 最后更新：2027-01-01（最新归档文章日期：2027-06-12）
+- 总文章数：531
+- 最后更新：2027-01-01（最新归档文章日期：2027-06-13）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 67、ai-tools 66、security 66、git-github 66、automation 66、open-source 66、engineering 67、trends 66
+- 分类统计：python 67、ai-tools 66、security 66、git-github 67、automation 66、open-source 66、engineering 67、trends 66
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-06-12，共 528 个已覆盖自然日；现有文章文件 530 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-06-13，共 529 个已覆盖自然日；现有文章文件 531 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-06-13 — 重命名别当成删了又加：解析 git diff --name-status -M](2027/06-June/git-github/2027-06-13-name-status-parse.md)
 - [2027-06-12 — 配置对象别到处传 dict：dataclass 的不可变、校验与替换](2027/06-June/python/2027-06-12-dataclass-config.md)
 - [2027-06-11 — 低优先级任务别饿死：优先级队列加等待老化](2027/06-June/engineering/2027-06-11-priority-aging-scheduler.md)
 - [2027-06-10 — 工具返回的日志太长别整个塞回模型：头尾保留截断](2027/06-June/ai-tools/2027-06-10-tool-result-truncate.md)
@@ -269,6 +270,7 @@
 
 ## 按日期浏览
 
+- [2027-06-13](INDEX_BY_DATE.md#2027-06-13)
 - [2027-06-12](INDEX_BY_DATE.md#2027-06-12)
 - [2027-06-11](INDEX_BY_DATE.md#2027-06-11)
 - [2027-06-10](INDEX_BY_DATE.md#2027-06-10)
