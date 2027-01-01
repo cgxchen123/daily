@@ -236,6 +236,10 @@ python scripts/check_repository.py
 
 写作与发布规范见 [CONTRIBUTING.md](CONTRIBUTING.md)：只使用固定分类、发布前检查当天是否已有文章、已发布历史文章默认只读。提交前请运行 `python scripts/check_repository.py` 并同步 [INDEX_BY_DATE.md](INDEX_BY_DATE.md)、[INDEX_BY_TOPIC.md](INDEX_BY_TOPIC.md) 与 README 统计。
 
+## 安全
+
+发现安全问题请按 [SECURITY.md](SECURITY.md) 私下报告，不要在公开 issue 中粘贴密钥、Token 或个人信息。
+
 ## 许可证
 
 [MIT](LICENSE)
