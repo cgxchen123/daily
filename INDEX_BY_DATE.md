@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-03-19
+
+- [密码存储格式：PBKDF2 哈希、校验与参数审计](2027/03-March/security/2027-03-19-password-hash-check.md) — security
+
 ## 2027-03-18
 
 - [AIMD 自适应并发限制：成功加性增，失败乘性减](2027/03-March/engineering/2027-03-18-aimd-limiter.md) — engineering
