@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-04-20
+
+- [行为准则别留占位符：CODE_OF_CONDUCT.md 检查](2027/04-April/open-source/2027-04-20-code-of-conduct-check.md) — open-source
+
 ## 2027-04-19
 
 - [停机后错过一堆定时触发：补跑计划与上限](2027/04-April/automation/2027-04-19-catch-up-plan.md) — automation
