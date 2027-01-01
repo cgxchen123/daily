@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-04-16
+
+- [分布漂移怎么量化：PSI 群体稳定性指标](2027/04-April/trends/2027-04-16-population-stability-index.md) — trends
+
 ## 2027-04-15
 
 - [CONTRIBUTING.md 检查：环境搭建、测试与 PR 流程](2027/04-April/open-source/2027-04-15-contributing-check.md) — open-source

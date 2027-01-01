@@ -440,6 +440,7 @@
 
 ## Trends
 
+- 2027-04-16 — [分布漂移怎么量化：PSI 群体稳定性指标](2027/04-April/trends/2027-04-16-population-stability-index.md)
 - 2027-04-08 — [Cronbach's alpha：多题项评测的一致性信度](2027/04-April/trends/2027-04-08-cronbach-alpha.md)
 - 2027-03-29 — [两模型评分差异显著吗：置换检验与 p 值](2027/03-March/trends/2027-03-29-permutation-test.md)
 - 2027-03-22 — [二项比例的置信区间：Wilson 公式与小样本](2027/03-March/trends/2027-03-22-wilson-interval.md)
