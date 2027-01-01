@@ -4,13 +4,15 @@
 Checks that articles, indexes and README statistics stay consistent.
 """
 
+import argparse
 import re
 import sys
 from collections import Counter
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+CST = timezone(timedelta(hours=8))
 
 CATEGORIES = (
     "python",
@@ -33,6 +35,26 @@ REQUIRED_FRONTMATTER = (
 LINK_RE = re.compile(r"\[[^\]]*\]\(([^)]+)\)")
 FENCE_RE = re.compile(r"^(`{3,}|~{3,}).*?^\1\s*$", re.S | re.M)
 INLINE_CODE_RE = re.compile(r"`[^`\n]*`")
+
+
+def current_day():
+    return datetime.now(CST).date()
+
+
+def parse_today(argv):
+    parser = argparse.ArgumentParser(description="Repository quality gate for Daily-Tech-Share.")
+    parser.add_argument(
+        "--today",
+        metavar="YYYY-MM-DD",
+        help="override today's date for the future-date check (default: current date in UTC+8)",
+    )
+    args = parser.parse_args(argv)
+    if args.today is None:
+        return current_day()
+    try:
+        return date.fromisoformat(args.today)
+    except ValueError:
+        parser.error(f"invalid --today value: {args.today}")
 
 
 def collect_articles():
@@ -98,8 +120,9 @@ def check_roadmap(roadmap, article_count, article_dates):
     return errors
 
 
-def main():
+def main(argv=None):
     errors = []
+    today = parse_today(sys.argv[1:] if argv is None else argv)
     articles = collect_articles()
     if not articles:
         print("FAIL: no articles found")
@@ -130,6 +153,8 @@ def main():
             errors.append(f"{rel}: invalid date in filename")
             continue
         article_dates.append(file_date)
+        if file_date > today:
+            errors.append(f"{rel}: date {file_date.isoformat()} is in the future (today is {today.isoformat()})")
         expected_folder = f"{file_month}-{MONTHS[int(file_month) - 1]}"
         if year != file_year or month_folder != expected_folder:
             errors.append(f"{rel}: path does not match date {file_date.isoformat()}")

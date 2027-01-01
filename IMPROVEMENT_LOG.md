@@ -252,3 +252,13 @@
 - 验证方式：运行 python scripts/check_repository.py 输出 OK；repo-doctor 扫描 daily 输出 0 findings；检查两个文件保持 CRLF。
 - 结果：check_repository.py OK；repo-doctor 0 findings；CI check-repository success。
 - 状态：已采用
+
+### IMP-024
+- 日期：2027-01-01
+- 问题：IMPROVEMENT_LOG 的 IMP-021 与 IMP-023 已确立「只写当天或过去日期」规则并写入 QUALITY_GATE.md 与 CONTRIBUTING.md，但 scripts/check_repository.py 只校验路径与文件名的日期格式，不比较当前日期，未来日期文章仍能通过本地与 CI 门禁。
+- 证据等级：P0
+- 根因：日期校验只做了格式与目录一致性，没有与当天日期比较；规则只停留在文档层面。
+- 改动：scripts/check_repository.py 增加 current_day()（UTC+8）与 --today YYYY-MM-DD 参数，main() 对 file_date > today 的文章报错并返回 1；QUALITY_GATE.md 与 CONTRIBUTING.md 的日期规则补充脚本门禁说明。
+- 验证方式：python scripts/check_repository.py 输出 OK；--today 2026-12-31 应报 2027-01-01 文章为未来日期并返回 1；--today 2027-01-01 输出 OK；--today bad 返回 2；repo-doctor 扫描 daily 输出 0 findings。
+- 结果：check_repository.py OK；--today 2026-12-31 报 1 issue 返回 1；--today 2027-01-01 OK；--today bad 返回 2；repo-doctor 0 findings。
+- 状态：已采用
