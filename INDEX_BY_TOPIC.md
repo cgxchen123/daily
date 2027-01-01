@@ -269,6 +269,7 @@
 
 ## Automation
 
+- 2027-05-21 — [定时任务跑得好不好：用 JSONL 运行日志算成功率与耗时分位](2027/05-May/automation/2027-05-21-run-log-stats.md)
 - 2027-05-13 — [同一个 key 的任务别乱序：按 key 串行执行器](2027/05-May/automation/2027-05-13-keyed-executor.md)
 - 2027-05-05 — [半夜别给用户发通知：安静时段与维护窗口判断](2027/05-May/automation/2027-05-05-quiet-hours.md)
 - 2027-04-27 — [崩溃后别丢任务记录：JSONL 追加日志与尾部截断恢复](2027/04-April/automation/2027-04-27-jsonl-wal-recovery.md)

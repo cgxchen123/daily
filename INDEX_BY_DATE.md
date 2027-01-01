@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-05-21
+
+- [定时任务跑得好不好：用 JSONL 运行日志算成功率与耗时分位](2027/05-May/automation/2027-05-21-run-log-stats.md) — automation
+
 ## 2027-05-20
 
 - [远端分支都删了本地还留着：解析 git for-each-ref 清理过期分支](2027/05-May/git-github/2027-05-20-stale-branch-audit.md) — git-github
