@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-05-06
+
+- [赞助按钮别配错：校验 .github/FUNDING.yml](2027/05-May/open-source/2027-05-06-funding-yml-check.md) — open-source
+
 ## 2027-05-05
 
 - [半夜别给用户发通知：安静时段与维护窗口判断](2027/05-May/automation/2027-05-05-quiet-hours.md) — automation
