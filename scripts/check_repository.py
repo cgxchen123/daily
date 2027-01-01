@@ -160,6 +160,19 @@ def check_title_heading(rel, title, text):
     return []
 
 
+def check_heading_levels(rel, text):
+    end = text.find("\n---", 3)
+    body = text[end + 4:] if end != -1 else text
+    errors = []
+    previous = None
+    for match in re.finditer(r"^(#{1,6}) ", strip_code(body), re.M):
+        level = len(match.group(1))
+        if previous is not None and level > previous + 1:
+            errors.append(f"{rel}: heading level jumps from H{previous} to H{level}")
+        previous = level
+    return errors
+
+
 def check_python_snippets(rel, text):
     errors = []
     for index, match in enumerate(PYTHON_FENCE_RE.finditer(text), start=1):
@@ -481,6 +494,7 @@ def main(argv=None):
             errors.append(f"{rel}: frontmatter category does not match directory")
         errors.extend(check_frontmatter_fields(rel, frontmatter))
         errors.extend(check_title_heading(rel, frontmatter.get("title", ""), text))
+        errors.extend(check_heading_levels(rel, text))
         errors.extend(check_python_snippets(rel, text))
 
         cleaned = strip_code(text)

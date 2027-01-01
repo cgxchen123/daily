@@ -61,6 +61,8 @@ README「最新文章」列表必须按日期倒序列出最新的 N 篇文章�
 
 日期索引与主题索引中每篇文章链接的文字必须与文章 frontmatter title 一致；scripts/check_repository.py 会校验。
 
+文章正文的 Markdown 标题层级不得跳级（如 H1 后直接出现 H3）；scripts/check_repository.py 会校验。
+
 README 统计行的「最后更新 / 最新归档文章日期 / 起始日期 / 日期覆盖（起止日期、已覆盖自然日数、现有文章文件数） / 历史重复日期说明」必须与实际文章一致；scripts/check_repository.py 会校验。
 
 ## F. 证据等级

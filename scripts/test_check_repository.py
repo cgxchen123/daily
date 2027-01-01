@@ -123,6 +123,27 @@ class TitleHeadingTests(unittest.TestCase):
         self.assertEqual(cr.check_title_heading("a.md", '"示例标题"', text), [])
 
 
+class HeadingLevelTests(unittest.TestCase):
+    def test_sequential_levels_pass(self):
+        text = "---\ntitle: A\n---\n# A\n## B\n### C\n## D\n"
+        self.assertEqual(cr.check_heading_levels("a.md", text), [])
+
+    def test_skipped_level_reported(self):
+        text = "---\ntitle: A\n---\n# A\n### C\n"
+        self.assertEqual(
+            cr.check_heading_levels("a.md", text),
+            ["a.md: heading level jumps from H1 to H3"],
+        )
+
+    def test_frontmatter_ignored(self):
+        text = "---\ntitle: A\n# not heading\n---\n## B\n### C\n"
+        self.assertEqual(cr.check_heading_levels("a.md", text), [])
+
+    def test_headings_inside_code_ignored(self):
+        text = "---\ntitle: A\n---\n# A\n```python\n### not heading\n```\n## B\n"
+        self.assertEqual(cr.check_heading_levels("a.md", text), [])
+
+
 class PythonSnippetTests(unittest.TestCase):
     def test_valid_python_block_passes(self):
         text = "```python\nprint('ok')\n```\n"

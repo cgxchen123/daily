@@ -402,3 +402,13 @@
 - 验证方式：python scripts/check_repository.py 输出 OK（368 篇文章在两个索引中的标题全部与 frontmatter title 一致）；python -m unittest discover -s scripts -p "test_*.py" 62 项通过；repo-doctor 扫描 daily 0 findings。
 - 结果：check_repository.py OK；62 项测试通过；repo-doctor 0 findings。
 - 状态：已采用
+
+### IMP-039
+- 日期：2027-01-01
+- 问题：scripts/check_repository.py 校验文章必需的一级标题与 frontmatter title 一致，但不校验正文标题层级；文章若在 H1 后直接跳到 H3 等跳级写法，门禁无感。
+- 证据等级：P0
+- 根因：标题检查只覆盖 H1 与 title 的一致性。
+- 改动：scripts/check_repository.py 新增 check_heading_levels(rel, text)：取 frontmatter 之后的正文并剥离代码块，相邻标题级别递增超过 1 时报「heading level jumps from Hn to Hm」；main() 调用。scripts/test_check_repository.py 新增 HeadingLevelTests 4 项（62 → 66）；README 用法、QUALITY_GATE.md E 节、REGRESSION_CHECKLIST.md 第 24 条与 ROADMAP 同步。
+- 验证方式：python scripts/check_repository.py 输出 OK（368 篇文章正文标题层级无跳级）；python -m unittest discover -s scripts -p "test_*.py" 66 项通过；repo-doctor 扫描 daily 0 findings。
+- 结果：check_repository.py OK；66 项测试通过；repo-doctor 0 findings。
+- 状态：已采用
