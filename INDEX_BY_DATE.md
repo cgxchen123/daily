@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-04-05
+
+- [解析 git status --porcelain：暂存、未暂存与冲突分类](2027/04-April/git-github/2027-04-05-status-parse.md) — git-github
+
 ## 2027-04-04
 
 - [上传文件别只看扩展名：魔数识别与一致性检查](2027/04-April/security/2027-04-04-file-signature-check.md) — security
