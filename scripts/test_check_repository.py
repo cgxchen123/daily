@@ -203,6 +203,40 @@ class TopicOrderTests(unittest.TestCase):
         self.assertEqual(cr.check_topic_order(topic), [])
 
 
+class IndexHeadingTests(unittest.TestCase):
+    DATE_INDEX = "## 2027-01-01\n\n- [a](2027/01-January/python/2027-01-01-a.md)\n"
+    TOPIC_INDEX = "## Python\n\n- 2027-01-01 — [a](2027/01-January/python/2027-01-01-a.md)\n"
+
+    def test_matching_headings_pass(self):
+        self.assertEqual(cr.check_index_headings(self.DATE_INDEX, self.TOPIC_INDEX), [])
+
+    def test_duplicate_date_heading_reported(self):
+        date_index = self.DATE_INDEX + "\n## 2027-01-01\n\n- [b](2027/01-January/python/2027-01-01-b.md)\n"
+        errors = cr.check_index_headings(date_index, self.TOPIC_INDEX)
+        self.assertIn("INDEX_BY_DATE.md: duplicate date heading 2027-01-01", errors)
+
+    def test_invalid_date_heading_reported(self):
+        date_index = self.DATE_INDEX + "\n## 归档\n\n- [b](2027/01-January/python/2027-01-01-b.md)\n"
+        errors = cr.check_index_headings(date_index, self.TOPIC_INDEX)
+        self.assertIn("INDEX_BY_DATE.md: invalid date heading 归档", errors)
+
+    def test_empty_date_heading_reported(self):
+        date_index = "## 2027-01-02\n\n" + self.DATE_INDEX
+        errors = cr.check_index_headings(date_index, self.TOPIC_INDEX)
+        self.assertIn("INDEX_BY_DATE.md: empty date heading 2027-01-02", errors)
+
+    def test_empty_topic_heading_reported(self):
+        topic_index = "## Security\n\n" + self.TOPIC_INDEX
+        errors = cr.check_index_headings(self.DATE_INDEX, topic_index)
+        self.assertIn("INDEX_BY_TOPIC.md: empty topic heading Security", errors)
+
+    def test_missing_headings_reported(self):
+        self.assertEqual(
+            cr.check_index_headings("", ""),
+            ["INDEX_BY_DATE.md: no date headings", "INDEX_BY_TOPIC.md: no topic headings"],
+        )
+
+
 class TodayTests(unittest.TestCase):
     def test_current_day_is_utc8_today(self):
         expected = datetime.now(timezone(timedelta(hours=8))).date()

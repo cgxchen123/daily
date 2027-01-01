@@ -242,6 +242,45 @@ def check_topic_order(index_topic):
     return errors
 
 
+def _index_headings(index_text):
+    entries = []
+    current = None
+    for line in index_text.splitlines():
+        if line.startswith("## "):
+            current = [line[3:].strip(), 0]
+            entries.append(current)
+        elif current is not None and local_links(line):
+            current[1] += 1
+    return entries
+
+
+def check_index_headings(index_date, index_topic):
+    errors = []
+    entries = _index_headings(index_date)
+    if not entries:
+        errors.append("INDEX_BY_DATE.md: no date headings")
+    seen = set()
+    for heading, count in entries:
+        if heading in seen:
+            errors.append(f"INDEX_BY_DATE.md: duplicate date heading {heading}")
+        seen.add(heading)
+        if not re.match(r"^\d{4}-\d{2}-\d{2}$", heading):
+            errors.append(f"INDEX_BY_DATE.md: invalid date heading {heading}")
+        elif count == 0:
+            errors.append(f"INDEX_BY_DATE.md: empty date heading {heading}")
+    entries = _index_headings(index_topic)
+    if not entries:
+        errors.append("INDEX_BY_TOPIC.md: no topic headings")
+    seen = set()
+    for heading, count in entries:
+        if heading in seen:
+            errors.append(f"INDEX_BY_TOPIC.md: duplicate topic heading {heading}")
+        seen.add(heading)
+        if count == 0:
+            errors.append(f"INDEX_BY_TOPIC.md: empty topic heading {heading}")
+    return errors
+
+
 LATEST_ITEM_RE = re.compile(r"^- \[(\d{4}-\d{2}-\d{2}) — (.+)\]\(([^)]+)\)$")
 
 
@@ -464,6 +503,7 @@ def main(argv=None):
 
     errors.extend(check_index_grouping(index_date, index_topic))
     errors.extend(check_topic_order(index_topic))
+    errors.extend(check_index_headings(index_date, index_topic))
 
     headings = re.findall(r"^## (\d{4}-\d{2}-\d{2})$", index_date, re.M)
     if headings != sorted(headings, reverse=True):

@@ -382,3 +382,13 @@
 - 验证方式：python scripts/check_repository.py 输出 OK（368 篇文章、2026-01-01 至 2027-01-01、366 个自然日、重复日期 2026-10-07 与 2026-10-11）；python -m unittest discover -s scripts -p "test_*.py" 52 项通过；repo-doctor 扫描 daily 0 findings。
 - 结果：check_repository.py OK；52 项测试通过；repo-doctor 0 findings。
 - 状态：已采用
+
+### IMP-037
+- 日期：2027-01-01
+- 问题：scripts/check_repository.py 校验索引链接集合、分组归属与日期排序，但不校验索引标题本身：重复的 `## YYYY-MM-DD` 标题、空标题（标题下没有文章）、非日期格式的日期索引标题都不会报错。
+- 证据等级：P0
+- 根因：索引检查只覆盖每篇文章的归属与排序，没有覆盖标题集合。
+- 改动：scripts/check_repository.py 新增 check_index_headings(index_date, index_topic)：日期索引标题必须唯一、格式为 YYYY-MM-DD 且每个标题下至少有一篇文章，主题索引标题必须唯一且每个分类标题下至少有一篇文章，缺标题也报错；main() 调用。scripts/test_check_repository.py 新增 IndexHeadingTests 6 项（52 → 58）；README 用法、QUALITY_GATE.md E 节、REGRESSION_CHECKLIST.md 第 22 条与 ROADMAP 同步。
+- 验证方式：python scripts/check_repository.py 输出 OK（366 个日期标题与 8 个分类标题均唯一且非空）；python -m unittest discover -s scripts -p "test_*.py" 58 项通过；repo-doctor 扫描 daily 0 findings。
+- 结果：check_repository.py OK；58 项测试通过；repo-doctor 0 findings。
+- 状态：已采用
