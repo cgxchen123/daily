@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-03-31
+
+- [解析 Retry-After：秒数、HTTP 日期与等待上限](2027/03-March/automation/2027-03-31-retry-after.md) — automation
+
 ## 2027-03-30
 
 - [多轮对话历史裁剪：token 预算与 system 消息保留](2027/03-March/ai-tools/2027-03-30-history-window.md) — ai-tools
