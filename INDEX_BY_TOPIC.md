@@ -480,6 +480,7 @@
 
 ## Trends
 
+- 2027-06-01 — [均值被一个异常值带偏：用中位数与 MAD 做稳健异常检测](2027/06-June/trends/2027-06-01-robust-zscore.md)
 - 2027-05-24 — [指标悄悄漂移别等告警爆表：CUSUM 累积和控制图](2027/05-May/trends/2027-05-24-cusum-control-chart.md)
 - 2027-05-16 — [使用量是不是太集中：Gini 系数与洛伦兹曲线](2027/05-May/trends/2027-05-16-gini-coefficient.md)
 - 2027-05-08 — [指标曲线别抖成锯齿：EWMA 指数加权移动平均与半衰期](2027/05-May/trends/2027-05-08-ewma-halflife.md)

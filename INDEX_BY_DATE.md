@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-06-01
+
+- [均值被一个异常值带偏：用中位数与 MAD 做稳健异常检测](2027/06-June/trends/2027-06-01-robust-zscore.md) — trends
+
 ## 2027-05-31
 
 - [请求头别直接拼用户输入：CRLF 注入与非法头名校验](2027/05-May/security/2027-05-31-header-injection-guard.md) — security
