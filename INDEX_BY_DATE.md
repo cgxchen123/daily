@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-06-03
+
+- [固定窗口会双倍突刺：滑动窗口日志限流实现](2027/06-June/engineering/2027-06-03-sliding-window-limiter.md) — engineering
+
 ## 2027-06-02
 
 - [向量维度不齐别等检索报错：embedding 数据体检与余弦相似度](2027/06-June/ai-tools/2027-06-02-embedding-validator.md) — ai-tools

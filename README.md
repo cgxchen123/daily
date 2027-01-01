@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：520
-- 最后更新：2027-01-01（最新归档文章日期：2027-06-02）
+- 总文章数：521
+- 最后更新：2027-01-01（最新归档文章日期：2027-06-03）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 65、ai-tools 65、security 65、git-github 65、automation 65、open-source 65、engineering 65、trends 65
+- 分类统计：python 65、ai-tools 65、security 65、git-github 65、automation 65、open-source 65、engineering 66、trends 65
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-06-02，共 518 个已覆盖自然日；现有文章文件 520 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-06-03，共 519 个已覆盖自然日；现有文章文件 521 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-06-03 — 固定窗口会双倍突刺：滑动窗口日志限流实现](2027/06-June/engineering/2027-06-03-sliding-window-limiter.md)
 - [2027-06-02 — 向量维度不齐别等检索报错：embedding 数据体检与余弦相似度](2027/06-June/ai-tools/2027-06-02-embedding-validator.md)
 - [2027-06-01 — 均值被一个异常值带偏：用中位数与 MAD 做稳健异常检测](2027/06-June/trends/2027-06-01-robust-zscore.md)
 - [2027-05-31 — 请求头别直接拼用户输入：CRLF 注入与非法头名校验](2027/05-May/security/2027-05-31-header-injection-guard.md)
@@ -259,6 +260,7 @@
 
 ## 按日期浏览
 
+- [2027-06-03](INDEX_BY_DATE.md#2027-06-03)
 - [2027-06-02](INDEX_BY_DATE.md#2027-06-02)
 - [2027-06-01](INDEX_BY_DATE.md#2027-06-01)
 - [2027-05-31](INDEX_BY_DATE.md#2027-05-31)
