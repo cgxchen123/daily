@@ -2,6 +2,7 @@
 
 ## Python
 
+- 2027-05-11 — [JSON 重复键别静默覆盖：严格解析与重复键检测](2027/05-May/python/2027-05-11-json-duplicate-keys.md)
 - 2027-05-03 — [多个资源要清理别写层层嵌套 with：ExitStack 动态管理](2027/05-May/python/2027-05-03-exit-stack.md)
 - 2027-04-25 — [IP 网段别用字符串前缀判断：ipaddress 做 CIDR 校验与归属判断](2027/04-April/python/2027-04-25-cidr-check.md)
 - 2027-04-10 — [大文件哈希校验：hashlib.file_digest 与常量时间比较](2027/04-April/python/2027-04-10-file-digest-check.md)

@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-05-11
+
+- [JSON 重复键别静默覆盖：严格解析与重复键检测](2027/05-May/python/2027-05-11-json-duplicate-keys.md) — python
+
 ## 2027-05-10
 
 - [并发更新别互相覆盖：版本号与 CAS 乐观锁](2027/05-May/engineering/2027-05-10-optimistic-lock.md) — engineering
