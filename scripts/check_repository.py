@@ -135,6 +135,15 @@ def check_frontmatter_fields(rel, frontmatter):
     python_version = frontmatter.get("python_version", "").strip("\"").strip("'")
     if not PYTHON_VERSION_RE.match(python_version):
         errors.append(f"{rel}: frontmatter python_version must look like 3.11+")
+    tags = frontmatter.get("tags", "")
+    if not (tags.startswith("[") and tags.endswith("]")) or tags == "[]":
+        errors.append(f"{rel}: frontmatter tags must be a non-empty list")
+    dependencies = frontmatter.get("dependencies", "")
+    if not (dependencies.startswith("[") and dependencies.endswith("]")):
+        errors.append(f"{rel}: frontmatter dependencies must be a list")
+    series = frontmatter.get("series", "")
+    if series != "null" and not (series.startswith('"') and series.endswith('"')):
+        errors.append(f"{rel}: frontmatter series must be null or a quoted string")
     return errors
 
 

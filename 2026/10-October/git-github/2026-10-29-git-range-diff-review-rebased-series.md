@@ -7,7 +7,7 @@ difficulty: intermediate
 reading_time: 8
 python_version: "3.10+"
 dependencies: []
-series: Git 变更审查
+series: "Git 变更审查"
 ---
 
 # rebase 后别只看最终 diff：用 git range-diff 审查提交序列

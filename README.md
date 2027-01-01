@@ -228,7 +228,7 @@ python scripts/check_repository.py
 
 ## 用法
 
-- 每篇文章路径为 `YYYY/YYYY-MM-Month/category/YYYY-MM-DD-kebab-case-short-title.md`，frontmatter 包含 `title`、`date`、`category`、`tags`、`difficulty`、`reading_time`、`python_version`、`dependencies`、`series` 字段；其中 `difficulty` 取 `beginner` / `intermediate` / `advanced`，`reading_time` 以数字开头（如 `8` 或 `5 min`），`python_version` 形如 `"3.11+"`，scripts/check_repository.py 会校验这些格式；文章的一级标题（如有）必须与 frontmatter `title` 一致；文章中的 `python` 代码块必须能通过语法编译。
+- 每篇文章路径为 `YYYY/YYYY-MM-Month/category/YYYY-MM-DD-kebab-case-short-title.md`，frontmatter 包含 `title`、`date`、`category`、`tags`、`difficulty`、`reading_time`、`python_version`、`dependencies`、`series` 字段；其中 `difficulty` 取 `beginner` / `intermediate` / `advanced`，`reading_time` 以数字开头（如 `8` 或 `5 min`），`python_version` 形如 `"3.11+"`，`tags` 为非空列表、`dependencies` 为列表、`series` 为 `null` 或带双引号字符串，scripts/check_repository.py 会校验这些格式；文章的一级标题（如有）必须与 frontmatter `title` 一致；文章中的 `python` 代码块必须能通过语法编译。
 - 文章里的代码块按 `python_version` 与 `dependencies` 标注环境，示例尽量只用标准库或写明第三方依赖。
 - 新增或修改文章后运行 `python scripts/check_repository.py`，确认文章数、分类统计、日期索引、主题索引与 README 一致。
 - 修改 `scripts/` 下的脚本后运行 `python -m unittest discover -s scripts -p "test_*.py"`，确认脚本单元测试通过。

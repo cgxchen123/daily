@@ -60,6 +60,9 @@ class FrontmatterFieldTests(unittest.TestCase):
             "difficulty": "intermediate",
             "reading_time": "8",
             "python_version": '"3.11+"',
+            "tags": '["python"]',
+            "dependencies": "[]",
+            "series": "null",
         }
         data.update(overrides)
         return data
@@ -81,6 +84,23 @@ class FrontmatterFieldTests(unittest.TestCase):
         errors = cr.check_frontmatter_fields("a.md", self.make_frontmatter(python_version='"3"'))
         self.assertEqual(len(errors), 1)
         self.assertIn("python_version must look like 3.11+", errors[0])
+
+    def test_tags_must_be_non_empty_list(self):
+        for value in ("[]", "python"):
+            errors = cr.check_frontmatter_fields("a.md", self.make_frontmatter(tags=value))
+            self.assertEqual(errors, ["a.md: frontmatter tags must be a non-empty list"])
+
+    def test_dependencies_must_be_list(self):
+        errors = cr.check_frontmatter_fields("a.md", self.make_frontmatter(dependencies="none"))
+        self.assertEqual(errors, ["a.md: frontmatter dependencies must be a list"])
+
+    def test_series_must_be_null_or_quoted(self):
+        self.assertEqual(
+            cr.check_frontmatter_fields("a.md", self.make_frontmatter(series='"Daily-Tech-Share"')),
+            [],
+        )
+        errors = cr.check_frontmatter_fields("a.md", self.make_frontmatter(series="Git 变更审查"))
+        self.assertEqual(errors, ["a.md: frontmatter series must be null or a quoted string"])
 
 
 class TitleHeadingTests(unittest.TestCase):

@@ -33,6 +33,7 @@
 14. 新文章 frontmatter 的 difficulty、reading_time 与 python_version 格式符合规范。
 15. 新文章一级标题（如有）与 frontmatter title 一致。
 16. 文章中的 python 代码块能通过语法编译（shell 命令不标成 python）。
+17. frontmatter 的 tags 为非空列表、dependencies 为列表、series 为 null 或带双引号字符串。
 
 ## 失败处理
 

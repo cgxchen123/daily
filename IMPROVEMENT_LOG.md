@@ -322,3 +322,13 @@
 - 验证方式：python scripts/check_repository.py 输出 OK（368 篇全部通过，255 个 python 代码块可编译）；python -m unittest discover -s scripts -p "test_*.py" 29 项通过；repo-doctor 扫描 daily 0 findings。
 - 结果：check_repository.py OK；29 项测试通过；repo-doctor 0 findings。
 - 状态：已采用
+
+### IMP-031
+- 日期：2027-01-01
+- 问题：scripts/check_repository.py 只检查 frontmatter 必填字段存在与 difficulty/reading_time/python_version 格式，不校验 tags、dependencies、series 的列表与引号格式；2026-10-29 的《rebase 后别只看最终 diff》把 series 写成未加引号的 `Git 变更审查`，与其余文章不一致。
+- 证据等级：P0
+- 根因：frontmatter 字段格式校验未覆盖列表字段与字符串引号约定。
+- 改动：scripts/check_repository.py 的 check_frontmatter_fields 增加 tags 必须是非空列表、dependencies 必须是列表、series 必须是 null 或带双引号字符串；修正 2026-10-29 文章 series 为带引号字符串（仅补引号，不改内容）。scripts/test_check_repository.py 新增 3 项测试；QUALITY_GATE.md A 节、README 用法与 REGRESSION_CHECKLIST.md 第 17 条同步。
+- 验证方式：python scripts/check_repository.py 输出 OK（368 篇全部通过）；python -m unittest discover -s scripts -p "test_*.py" 32 项通过；repo-doctor 扫描 daily 0 findings。
+- 结果：check_repository.py OK；32 项测试通过；repo-doctor 0 findings。
+- 状态：已采用
