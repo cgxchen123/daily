@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-05-17
+
+- [流式响应别只拼 content：增量 delta 与 tool_calls 分片合并](2027/05-May/ai-tools/2027-05-17-stream-assemble.md) — ai-tools
+
 ## 2027-05-16
 
 - [使用量是不是太集中：Gini 系数与洛伦兹曲线](2027/05-May/trends/2027-05-16-gini-coefficient.md) — trends
