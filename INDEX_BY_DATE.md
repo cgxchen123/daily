@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-06-09
+
+- [两个排名有多一致：Spearman 秩相关与并列处理](2027/06-June/trends/2027-06-09-spearman-rank-correlation.md) — trends
+
 ## 2027-06-08
 
 - [yaml.load 不是 SafeLoader 就别用：YAML 反序列化安全审计](2027/06-June/security/2027-06-08-yaml-load-audit.md) — security

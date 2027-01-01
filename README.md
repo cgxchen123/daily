@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：526
-- 最后更新：2027-01-01（最新归档文章日期：2027-06-08）
+- 总文章数：527
+- 最后更新：2027-01-01（最新归档文章日期：2027-06-09）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 66、ai-tools 65、security 66、git-github 66、automation 66、open-source 66、engineering 66、trends 65
+- 分类统计：python 66、ai-tools 65、security 66、git-github 66、automation 66、open-source 66、engineering 66、trends 66
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-06-08，共 524 个已覆盖自然日；现有文章文件 526 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-06-09，共 525 个已覆盖自然日；现有文章文件 527 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-06-09 — 两个排名有多一致：Spearman 秩相关与并列处理](2027/06-June/trends/2027-06-09-spearman-rank-correlation.md)
 - [2027-06-08 — yaml.load 不是 SafeLoader 就别用：YAML 反序列化安全审计](2027/06-June/security/2027-06-08-yaml-load-audit.md)
 - [2027-06-07 — Makefile 别写成一次性脚本：审计 .PHONY、重复目标与常见命令](2027/06-June/open-source/2027-06-07-makefile-audit.md)
 - [2027-06-06 — 整点任务别一起冲：按哈希错峰分配调度偏移](2027/06-June/automation/2027-06-06-stagger-schedule.md)
@@ -265,6 +266,7 @@
 
 ## 按日期浏览
 
+- [2027-06-09](INDEX_BY_DATE.md#2027-06-09)
 - [2027-06-08](INDEX_BY_DATE.md#2027-06-08)
 - [2027-06-07](INDEX_BY_DATE.md#2027-06-07)
 - [2027-06-06](INDEX_BY_DATE.md#2027-06-06)
