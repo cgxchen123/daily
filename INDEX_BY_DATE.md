@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-03-29
+
+- [两模型评分差异显著吗：置换检验与 p 值](2027/03-March/trends/2027-03-29-permutation-test.md) — trends
+
 ## 2027-03-28
 
 - [提交太大难评审：解析 numstat 审计提交规模](2027/03-March/git-github/2027-03-28-commit-size-audit.md) — git-github

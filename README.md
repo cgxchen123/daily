@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：454
-- 最后更新：2027-01-01（最新归档文章日期：2027-03-28）
+- 总文章数：455
+- 最后更新：2027-01-01（最新归档文章日期：2027-03-29）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 58、ai-tools 56、security 57、git-github 57、automation 56、open-source 56、engineering 58、trends 56
+- 分类统计：python 58、ai-tools 56、security 57、git-github 57、automation 56、open-source 56、engineering 58、trends 57
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-03-28，共 452 个已覆盖自然日；现有文章文件 454 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-03-29，共 453 个已覆盖自然日；现有文章文件 455 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-03-29 — 两模型评分差异显著吗：置换检验与 p 值](2027/03-March/trends/2027-03-29-permutation-test.md)
 - [2027-03-28 — 提交太大难评审：解析 numstat 审计提交规模](2027/03-March/git-github/2027-03-28-commit-size-audit.md)
 - [2027-03-27 — 日志脱敏：邮箱、手机号与银行卡号的掩码规则](2027/03-March/security/2027-03-27-pii-mask.md)
 - [2027-03-26 — 特性开关求值：白名单、百分比分桶与默认值](2027/03-March/engineering/2027-03-26-feature-flag.md)
@@ -193,6 +194,7 @@
 
 ## 按日期浏览
 
+- [2027-03-29](INDEX_BY_DATE.md#2027-03-29)
 - [2027-03-28](INDEX_BY_DATE.md#2027-03-28)
 - [2027-03-27](INDEX_BY_DATE.md#2027-03-27)
 - [2027-03-26](INDEX_BY_DATE.md#2027-03-26)
