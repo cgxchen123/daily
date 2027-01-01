@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-04-17
+
+- [识别模型响应截断：finish_reason 归一化与处理建议](2027/04-April/ai-tools/2027-04-17-response-truncation-check.md) — ai-tools
+
 ## 2027-04-16
 
 - [分布漂移怎么量化：PSI 群体稳定性指标](2027/04-April/trends/2027-04-16-population-stability-index.md) — trends
