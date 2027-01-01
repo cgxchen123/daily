@@ -292,6 +292,57 @@ def check_readme_latest(readme, article_titles):
     return errors
 
 
+README_DUP_RE = re.compile(r"(\d{4}-\d{2}-\d{2})（(\d+) 篇）")
+
+
+def check_readme_stats(readme, article_dates, article_count):
+    errors = []
+    if not article_dates:
+        return errors
+    earliest = min(article_dates).isoformat()
+    latest = max(article_dates).isoformat()
+    match = re.search(r"最后更新：(\d{4}-\d{2}-\d{2})（最新归档文章日期：(\d{4}-\d{2}-\d{2})）", readme)
+    if not match:
+        errors.append("README.md: missing 最后更新 statistics line")
+    else:
+        if match.group(1) != latest:
+            errors.append(f"README.md: 最后更新 {match.group(1)} != latest article date {latest}")
+        if match.group(2) != latest:
+            errors.append(
+                f"README.md: 最新归档文章日期 {match.group(2)} != latest article date {latest}"
+            )
+    match = re.search(r"起始日期：(\d{4}-\d{2}-\d{2})", readme)
+    if not match:
+        errors.append("README.md: missing 起始日期 line")
+    elif match.group(1) != earliest:
+        errors.append(f"README.md: 起始日期 {match.group(1)} != earliest article date {earliest}")
+    match = re.search(
+        r"日期覆盖：(\d{4}-\d{2}-\d{2}) 至 (\d{4}-\d{2}-\d{2})，共 (\d+) 个已覆盖自然日；现有文章文件 (\d+) 篇",
+        readme,
+    )
+    if not match:
+        errors.append("README.md: missing 日期覆盖 statistics line")
+    else:
+        start, end, days, files = match.groups()
+        if (start, end) != (earliest, latest):
+            errors.append(f"README.md: 日期覆盖 {start} 至 {end} != {earliest} 至 {latest}")
+        if int(days) != len(set(article_dates)):
+            errors.append(f"README.md: 已覆盖自然日 {days} != actual {len(set(article_dates))}")
+        if int(files) != article_count:
+            errors.append(f"README.md: 现有文章文件 {files} != actual {article_count}")
+    actual_dups = {
+        day.isoformat(): count for day, count in sorted(Counter(article_dates).items()) if count > 1
+    }
+    match = re.search(r"历史文件中 (.+?)，未擅自删除历史文件", readme)
+    if not match:
+        errors.append("README.md: missing 重复日期说明")
+    else:
+        listed = {day: int(count) for day, count in README_DUP_RE.findall(match.group(1))}
+        if listed != actual_dups:
+            errors.append(f"README.md: 历史重复日期 {listed} != actual {actual_dups}")
+    return errors
+
+
 def check_improvement_log(log_text):
     errors = []
     numbers = [int(n) for n in re.findall(r"^### IMP-(\d+)", log_text, re.M)]
@@ -389,6 +440,7 @@ def main(argv=None):
 
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     errors.extend(check_readme_latest(readme, article_titles))
+    errors.extend(check_readme_stats(readme, article_dates, len(articles)))
     index_date = (ROOT / "INDEX_BY_DATE.md").read_text(encoding="utf-8")
     index_topic = (ROOT / "INDEX_BY_TOPIC.md").read_text(encoding="utf-8")
 

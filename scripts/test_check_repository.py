@@ -291,6 +291,52 @@ class LatestArticleTests(unittest.TestCase):
     def test_missing_section_reported(self):
         self.assertEqual(cr.check_readme_latest("# README\n", {}), ["README.md: missing 最新文章 section"])
 
+class ReadmeStatsTests(unittest.TestCase):
+    DATES = [date(2026, 1, 1), date(2026, 10, 7), date(2026, 10, 7), date(2027, 1, 1)]
+
+    def make_readme(self, **overrides):
+        values = {
+            "latest": "2027-01-01",
+            "earliest": "2026-01-01",
+            "days": "3",
+            "files": "4",
+            "dups": "2026-10-07（2 篇）",
+        }
+        values.update(overrides)
+        return (
+            f"- 最后更新：{values['latest']}（最新归档文章日期：{values['latest']}）\n"
+            f"- 起始日期：{values['earliest']}\n"
+            f"- 日期覆盖：{values['earliest']} 至 {values['latest']}，共 {values['days']} 个已覆盖自然日；"
+            f"现有文章文件 {values['files']} 篇。历史文件中 {values['dups']}，未擅自删除历史文件。\n"
+        )
+
+    def test_matching_stats_pass(self):
+        self.assertEqual(cr.check_readme_stats(self.make_readme(), self.DATES, 4), [])
+
+    def test_latest_date_mismatch_reported(self):
+        errors = cr.check_readme_stats(self.make_readme(latest="2026-12-31"), self.DATES, 4)
+        self.assertIn("README.md: 最后更新 2026-12-31 != latest article date 2027-01-01", errors)
+
+    def test_earliest_date_mismatch_reported(self):
+        errors = cr.check_readme_stats(self.make_readme(earliest="2026-01-02"), self.DATES, 4)
+        self.assertIn("README.md: 起始日期 2026-01-02 != earliest article date 2026-01-01", errors)
+
+    def test_day_and_file_counts_mismatch_reported(self):
+        errors = cr.check_readme_stats(self.make_readme(days="4", files="5"), self.DATES, 4)
+        self.assertIn("README.md: 已覆盖自然日 4 != actual 3", errors)
+        self.assertIn("README.md: 现有文章文件 5 != actual 4", errors)
+
+    def test_duplicate_dates_mismatch_reported(self):
+        errors = cr.check_readme_stats(self.make_readme(dups="2026-10-08（2 篇）"), self.DATES, 4)
+        self.assertIn(
+            "README.md: 历史重复日期 {'2026-10-08': 2} != actual {'2026-10-07': 2}", errors
+        )
+
+    def test_missing_lines_reported(self):
+        errors = cr.check_readme_stats("", self.DATES, 4)
+        self.assertEqual(len(errors), 4)
+
+
 class ImprovementLogTests(unittest.TestCase):
     def test_sequential_entries_pass(self):
         log = "### IMP-001\n- 状态：已采用\n\n### IMP-002\n- 状态：候选\n"

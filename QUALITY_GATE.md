@@ -59,6 +59,8 @@ README、INDEX_BY_TOPIC、INDEX_BY_DATE 中的每一个文章链接都必须能�
 
 README「最新文章」列表必须按日期倒序列出最新的 N 篇文章（N 为列表条目数），每条日期与文件名日期一致、标题与 frontmatter title 一致；scripts/check_repository.py 会校验。
 
+README 统计行的「最后更新 / 最新归档文章日期 / 起始日期 / 日期覆盖（起止日期、已覆盖自然日数、现有文章文件数） / 历史重复日期说明」必须与实际文章一致；scripts/check_repository.py 会校验。
+
 ## F. 证据等级
 
 - P0：实际执行结果、Git 提交、文件回读。

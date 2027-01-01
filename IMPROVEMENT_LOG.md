@@ -372,3 +372,13 @@
 - 验证方式：python scripts/check_repository.py 输出 OK（现有 IMP-001 至 IMP-034 连续且均有状态行）；python -m unittest discover -s scripts -p "test_*.py" 46 项通过；repo-doctor 扫描 daily 0 findings。
 - 结果：check_repository.py OK；46 项测试通过；repo-doctor 0 findings。
 - 状态：已采用
+
+### IMP-036
+- 日期：2027-01-01
+- 问题：scripts/check_repository.py 校验 README 的总文章数、分类统计与最新文章列表，但不校验 README 统计行的「最后更新 / 最新归档文章日期 / 起始日期 / 日期覆盖（起止日期、已覆盖自然日数、现有文章文件数） / 历史重复日期说明」；文章增减后这些手写数字可能过期。
+- 证据等级：P0
+- 根因：README 统计行只有总文章数与分类统计纳入门禁。
+- 改动：scripts/check_repository.py 新增 check_readme_stats(readme, article_dates, article_count)：校验最后更新与最新归档文章日期等于最新文章日期、起始日期等于最早文章日期、日期覆盖的起止日期/自然日数/文章文件数正确、历史重复日期列表与实际重复日期及篇数一致；main() 调用。scripts/test_check_repository.py 新增 ReadmeStatsTests 6 项（46 → 52）；README 用法、QUALITY_GATE.md E 节、REGRESSION_CHECKLIST.md 第 21 条与 ROADMAP 同步。
+- 验证方式：python scripts/check_repository.py 输出 OK（368 篇文章、2026-01-01 至 2027-01-01、366 个自然日、重复日期 2026-10-07 与 2026-10-11）；python -m unittest discover -s scripts -p "test_*.py" 52 项通过；repo-doctor 扫描 daily 0 findings。
+- 结果：check_repository.py OK；52 项测试通过；repo-doctor 0 findings。
+- 状态：已采用
