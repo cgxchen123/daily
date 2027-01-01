@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-04-11
+
+- [协作式取消令牌：检查点、回调与取消原因](2027/04-April/engineering/2027-04-11-cancel-token.md) — engineering
+
 ## 2027-04-10
 
 - [大文件哈希校验：hashlib.file_digest 与常量时间比较](2027/04-April/python/2027-04-10-file-digest-check.md) — python
