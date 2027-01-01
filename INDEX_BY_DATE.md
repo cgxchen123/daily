@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-04-10
+
+- [大文件哈希校验：hashlib.file_digest 与常量时间比较](2027/04-April/python/2027-04-10-file-digest-check.md) — python
+
 ## 2027-04-09
 
 - [提取模型输出里的代码块：语言标签、嵌套围栏与未闭合处理](2027/04-April/ai-tools/2027-04-09-code-block-extract.md) — ai-tools

@@ -2,6 +2,7 @@
 
 ## Python
 
+- 2027-04-10 — [大文件哈希校验：hashlib.file_digest 与常量时间比较](2027/04-April/python/2027-04-10-file-digest-check.md)
 - 2027-04-02 — [CSV 结构检查：BOM、重复表头与列数不一致](2027/04-April/python/2027-04-02-csv-schema-check.md)
 - 2027-03-25 — [解析 PNG 文件头：签名、IHDR 字段与 CRC 校验](2027/03-March/python/2027-03-25-png-header.md)
 - 2027-03-17 — [SQLite 批量写入：UPSERT、分块提交与失败回滚](2027/03-March/python/2027-03-17-sqlite-batch.md)
