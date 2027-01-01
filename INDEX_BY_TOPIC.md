@@ -2,6 +2,7 @@
 
 ## Python
 
+- 2027-06-04 — [成绩排名别每次 sort：bisect 有序插入与分数段映射](2027/06-June/python/2027-06-04-bisect-sorted-scores.md)
 - 2027-05-27 — [命令行字符串别用 split 切：shlex 解析引号、转义与安全拼接](2027/05-May/python/2027-05-27-shlex-command-line.md)
 - 2027-05-19 — [Base64 别用错变体：标准、URL-safe、无填充与严格校验](2027/05-May/python/2027-05-19-base64-codec.md)
 - 2027-05-11 — [JSON 重复键别静默覆盖：严格解析与重复键检测](2027/05-May/python/2027-05-11-json-duplicate-keys.md)

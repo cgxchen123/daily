@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-06-04
+
+- [成绩排名别每次 sort：bisect 有序插入与分数段映射](2027/06-June/python/2027-06-04-bisect-sorted-scores.md) — python
+
 ## 2027-06-03
 
 - [固定窗口会双倍突刺：滑动窗口日志限流实现](2027/06-June/engineering/2027-06-03-sliding-window-limiter.md) — engineering
