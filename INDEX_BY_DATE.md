@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-03-17
+
+- [SQLite 批量写入：UPSERT、分块提交与失败回滚](2027/03-March/python/2027-03-17-sqlite-batch.md) — python
+
 ## 2027-03-16
 
 - [Issue 模板校验：frontmatter 字段与表单结构](2027/03-March/open-source/2027-03-16-issue-template-check.md) — open-source
