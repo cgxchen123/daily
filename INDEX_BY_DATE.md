@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-05-13
+
+- [同一个 key 的任务别乱序：按 key 串行执行器](2027/05-May/automation/2027-05-13-keyed-executor.md) — automation
+
 ## 2027-05-12
 
 - [发布前先看远端引用：解析 git ls-remote 输出](2027/05-May/git-github/2027-05-12-ls-remote-parse.md) — git-github

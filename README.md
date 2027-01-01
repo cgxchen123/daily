@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：499
-- 最后更新：2027-01-01（最新归档文章日期：2027-05-12）
+- 总文章数：500
+- 最后更新：2027-01-01（最新归档文章日期：2027-05-13）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 63、ai-tools 62、security 62、git-github 63、automation 62、open-source 62、engineering 63、trends 62
+- 分类统计：python 63、ai-tools 62、security 62、git-github 63、automation 63、open-source 62、engineering 63、trends 62
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-05-12，共 497 个已覆盖自然日；现有文章文件 499 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-05-13，共 498 个已覆盖自然日；现有文章文件 500 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-05-13 — 同一个 key 的任务别乱序：按 key 串行执行器](2027/05-May/automation/2027-05-13-keyed-executor.md)
 - [2027-05-12 — 发布前先看远端引用：解析 git ls-remote 输出](2027/05-May/git-github/2027-05-12-ls-remote-parse.md)
 - [2027-05-11 — JSON 重复键别静默覆盖：严格解析与重复键检测](2027/05-May/python/2027-05-11-json-duplicate-keys.md)
 - [2027-05-10 — 并发更新别互相覆盖：版本号与 CAS 乐观锁](2027/05-May/engineering/2027-05-10-optimistic-lock.md)
@@ -238,6 +239,7 @@
 
 ## 按日期浏览
 
+- [2027-05-13](INDEX_BY_DATE.md#2027-05-13)
 - [2027-05-12](INDEX_BY_DATE.md#2027-05-12)
 - [2027-05-11](INDEX_BY_DATE.md#2027-05-11)
 - [2027-05-10](INDEX_BY_DATE.md#2027-05-10)
