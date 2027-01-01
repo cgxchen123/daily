@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-04-03
+
+- [stale-while-revalidate 缓存：过期了也能先返回旧值](2027/04-April/engineering/2027-04-03-stale-cache.md) — engineering
+
 ## 2027-04-02
 
 - [CSV 结构检查：BOM、重复表头与列数不一致](2027/04-April/python/2027-04-02-csv-schema-check.md) — python

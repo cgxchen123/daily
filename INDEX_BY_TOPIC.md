@@ -367,6 +367,7 @@
 
 ## Engineering
 
+- 2027-04-03 — [stale-while-revalidate 缓存：过期了也能先返回旧值](2027/04-April/engineering/2027-04-03-stale-cache.md)
 - 2027-03-26 — [特性开关求值：白名单、百分比分桶与默认值](2027/03-March/engineering/2027-03-26-feature-flag.md)
 - 2027-03-18 — [AIMD 自适应并发限制：成功加性增，失败乘性减](2027/03-March/engineering/2027-03-18-aimd-limiter.md)
 - 2027-03-10 — [带过期时间的租约锁：获取、续约与抢占](2027/03-March/engineering/2027-03-10-lease-lock.md)
