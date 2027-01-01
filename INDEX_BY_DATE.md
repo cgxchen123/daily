@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-04-30
+
+- [P95 延迟到底怎么算：最近秩法与线性插值](2027/04-April/trends/2027-04-30-percentile-calc.md) — trends
+
 ## 2027-04-29
 
 - [XML 解析前先拒绝 DOCTYPE 与实体声明：防 XXE 与实体炸弹](2027/04-April/security/2027-04-29-xml-xxe-guard.md) — security

@@ -452,6 +452,7 @@
 
 ## Trends
 
+- 2027-04-30 — [P95 延迟到底怎么算：最近秩法与线性插值](2027/04-April/trends/2027-04-30-percentile-calc.md)
 - 2027-04-22 — [供应商别只靠一家：HHI 集中度指数怎么算](2027/04-April/trends/2027-04-22-hhi-concentration.md)
 - 2027-04-16 — [分布漂移怎么量化：PSI 群体稳定性指标](2027/04-April/trends/2027-04-16-population-stability-index.md)
 - 2027-04-08 — [Cronbach's alpha：多题项评测的一致性信度](2027/04-April/trends/2027-04-08-cronbach-alpha.md)
