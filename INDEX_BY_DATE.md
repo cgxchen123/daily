@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-05-15
+
+- [别被 URL 里的 @ 骗了：主机名解析与展示检查](2027/05-May/security/2027-05-15-url-host-check.md) — security
+
 ## 2027-05-14
 
 - [README 徽章别指向不存在的 workflow：徽章链接检查](2027/05-May/open-source/2027-05-14-readme-badge-check.md) — open-source

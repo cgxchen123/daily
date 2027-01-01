@@ -134,6 +134,7 @@
 
 ## Security
 
+- 2027-05-15 — [别被 URL 里的 @ 骗了：主机名解析与展示检查](2027/05-May/security/2027-05-15-url-host-check.md)
 - 2027-05-07 — [压缩包别直接解压：ZIP 炸弹与危险成员预检](2027/05-May/security/2027-05-07-zip-bomb-check.md)
 - 2027-04-29 — [XML 解析前先拒绝 DOCTYPE 与实体声明：防 XXE 与实体炸弹](2027/04-April/security/2027-04-29-xml-xxe-guard.md)
 - 2027-04-21 — [源码里的隐形字符：检测零宽、双向控制符与标签字符](2027/04-April/security/2027-04-21-hidden-chars-check.md)
