@@ -215,3 +215,28 @@
 ## 运行要求
 
 示例代码明确标注 Python 版本和依赖。涉及外部服务时，区分本地可运行示例与接入真实服务所需的额外配置。
+
+## 快速开始
+
+- 想先看最近更新：直接读上面的「最新文章」或打开 [INDEX_BY_DATE.md](INDEX_BY_DATE.md)。
+- 按主题找文章：看「按主题浏览」或 [INDEX_BY_TOPIC.md](INDEX_BY_TOPIC.md)。
+- 本地校验索引与统计是否一致（需要 Python 3）：
+
+```bash
+python scripts/check_repository.py
+```
+
+## 用法
+
+- 每篇文章路径为 `YYYY/YYYY-MM-Month/category/YYYY-MM-DD-kebab-case-short-title.md`，frontmatter 包含 `title`、`date`、`category`、`tags`、`difficulty`、`reading_time`、`python_version`、`dependencies`、`series` 字段。
+- 文章里的代码块按 `python_version` 与 `dependencies` 标注环境，示例尽量只用标准库或写明第三方依赖。
+- 新增或修改文章后运行 `python scripts/check_repository.py`，确认文章数、分类统计、日期索引、主题索引与 README 一致。
+
+## 贡献
+
+写作与发布规范见 [CONTRIBUTING.md](CONTRIBUTING.md)：只使用固定分类、发布前检查当天是否已有文章、已发布历史文章默认只读。提交前请运行 `python scripts/check_repository.py` 并同步 [INDEX_BY_DATE.md](INDEX_BY_DATE.md)、[INDEX_BY_TOPIC.md](INDEX_BY_TOPIC.md) 与 README 统计。
+
+## 许可证
+
+[MIT](LICENSE)
+
