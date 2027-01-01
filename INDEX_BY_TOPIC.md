@@ -65,6 +65,7 @@
 
 ## AI Tools
 
+- 2027-04-23 — [别再手写工具 JSON Schema：从 Python 函数签名自动生成](2027/04-April/ai-tools/2027-04-23-tool-schema-from-signature.md)
 - 2027-04-17 — [识别模型响应截断：finish_reason 归一化与处理建议](2027/04-April/ai-tools/2027-04-17-response-truncation-check.md)
 - 2027-04-09 — [提取模型输出里的代码块：语言标签、嵌套围栏与未闭合处理](2027/04-April/ai-tools/2027-04-09-code-block-extract.md)
 - 2027-03-30 — [多轮对话历史裁剪：token 预算与 system 消息保留](2027/03-March/ai-tools/2027-03-30-history-window.md)

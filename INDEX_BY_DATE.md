@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-04-23
+
+- [别再手写工具 JSON Schema：从 Python 函数签名自动生成](2027/04-April/ai-tools/2027-04-23-tool-schema-from-signature.md) — ai-tools
+
 ## 2027-04-22
 
 - [供应商别只靠一家：HHI 集中度指数怎么算](2027/04-April/trends/2027-04-22-hhi-concentration.md) — trends

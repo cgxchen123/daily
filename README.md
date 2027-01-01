@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：479
-- 最后更新：2027-01-01（最新归档文章日期：2027-04-22）
+- 总文章数：480
+- 最后更新：2027-01-01（最新归档文章日期：2027-04-23）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 60、ai-tools 59、security 60、git-github 60、automation 60、open-source 60、engineering 60、trends 60
+- 分类统计：python 60、ai-tools 60、security 60、git-github 60、automation 60、open-source 60、engineering 60、trends 60
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-04-22，共 477 个已覆盖自然日；现有文章文件 479 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-04-23，共 478 个已覆盖自然日；现有文章文件 480 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-04-23 — 别再手写工具 JSON Schema：从 Python 函数签名自动生成](2027/04-April/ai-tools/2027-04-23-tool-schema-from-signature.md)
 - [2027-04-22 — 供应商别只靠一家：HHI 集中度指数怎么算](2027/04-April/trends/2027-04-22-hhi-concentration.md)
 - [2027-04-21 — 源码里的隐形字符：检测零宽、双向控制符与标签字符](2027/04-April/security/2027-04-21-hidden-chars-check.md)
 - [2027-04-20 — 行为准则别留占位符：CODE_OF_CONDUCT.md 检查](2027/04-April/open-source/2027-04-20-code-of-conduct-check.md)
@@ -218,6 +219,7 @@
 
 ## 按日期浏览
 
+- [2027-04-23](INDEX_BY_DATE.md#2027-04-23)
 - [2027-04-22](INDEX_BY_DATE.md#2027-04-22)
 - [2027-04-21](INDEX_BY_DATE.md#2027-04-21)
 - [2027-04-20](INDEX_BY_DATE.md#2027-04-20)
