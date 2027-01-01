@@ -222,3 +222,23 @@
 - 验证方式：运行 python scripts/check_repository.py 应输出 OK；check_roadmap() 对错误文章数、错误日期范围与错误自然日数应分别返回错误。
 - 结果：本地 check_repository.py 通过；错误输入校验见本轮验证记录。
 - 状态：已采用
+
+### IMP-021
+- 日期：2027-01-01
+- 问题：仓库曾把文章预写到 2027-06-18 等未来日期（晚于当天 2027-01-01 的文章共 168 篇），与真实日期不符。
+- 证据等级：P0
+- 根因：此前按日期递增批量生成文章时没有以当天日期为上限，发布后也没有检查文章日期是否超过当天。
+- 改进：撤下 168 篇日期晚于 2027-01-01 的文章（内容保留在 git 历史），同步 INDEX_BY_DATE.md、INDEX_BY_TOPIC.md、README.md 与 ROADMAP.md 统计；确立规则：daily 只写当天或过去日期，不预写未来。修复 api_update.py：删除条目若不在远端树中则跳过，避免推送报 422。
+- 验证方式：运行 python scripts/check_repository.py 输出 OK；远端 main 的 2027 目录只保留 01-January，2027/06-June 返回 404；GitHub Actions check-repository 成功。
+- 结果：check_repository.py 输出 OK: 368 articles, 8 categories, indexes in sync, README statistics match；远端 main 74558e5；CI run 53079709081 success。
+- 状态：已采用
+
+### IMP-022
+- 日期：2027-01-01
+- 问题：README 缺少「快速开始 / 用法 / 贡献 / 许可证」章节，仓库缺少 .gitignore，repo-doctor 扫描报 5 个 warning。
+- 证据等级：P0
+- 根因：README 以文章索引为主，未补充使用与治理章节；仓库此前没有提交忽略规则。
+- 改进：README 末尾新增快速开始、用法、贡献、许可证 4 个章节；新增 .gitignore（__pycache__/、*.py[cod]、.DS_Store、Thumbs.db）；不改动文章、索引与统计。
+- 验证方式：python scripts/check_repository.py 输出 OK；repo-doctor 扫描 daily 输出 0 findings；GitHub Actions check-repository 成功。
+- 结果：check_repository.py OK；repo-doctor 0 findings；远端 main ce188b9；CI run 53082918486 success。
+- 状态：已采用
