@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-05-12
+
+- [发布前先看远端引用：解析 git ls-remote 输出](2027/05-May/git-github/2027-05-12-ls-remote-parse.md) — git-github
+
 ## 2027-05-11
 
 - [JSON 重复键别静默覆盖：严格解析与重复键检测](2027/05-May/python/2027-05-11-json-duplicate-keys.md) — python

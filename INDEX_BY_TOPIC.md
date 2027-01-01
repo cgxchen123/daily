@@ -199,6 +199,7 @@
 
 ## Git / GitHub
 
+- 2027-05-12 — [发布前先看远端引用：解析 git ls-remote 输出](2027/05-May/git-github/2027-05-12-ls-remote-parse.md)
 - 2027-05-04 — [仓库有没有损坏对象：解析 git fsck 输出做体检](2027/05-May/git-github/2027-05-04-git-fsck-audit.md)
 - 2027-04-26 — [别在冲突中途乱提交：检测仓库是否处于 merge/rebase 进行中](2027/04-April/git-github/2027-04-26-git-state-check.md)
 - 2027-04-18 — [文件权限位别悄悄丢：解析 git diff --raw 检测可执行位与类型变化](2027/04-April/git-github/2027-04-18-raw-diff-mode-check.md)
