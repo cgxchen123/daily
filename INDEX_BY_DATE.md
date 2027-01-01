@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-06-11
+
+- [低优先级任务别饿死：优先级队列加等待老化](2027/06-June/engineering/2027-06-11-priority-aging-scheduler.md) — engineering
+
 ## 2027-06-10
 
 - [工具返回的日志太长别整个塞回模型：头尾保留截断](2027/06-June/ai-tools/2027-06-10-tool-result-truncate.md) — ai-tools
