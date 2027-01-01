@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-04-07
+
+- [PR 模板检查：检查清单、测试说明与关联 issue](2027/04-April/open-source/2027-04-07-pr-template-check.md) — open-source
+
 ## 2027-04-06
 
 - [任务进度与 ETA：滑动窗口估算剩余时间](2027/04-April/automation/2027-04-06-eta-tracker.md) — automation
