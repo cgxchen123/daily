@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-06-02
+
+- [向量维度不齐别等检索报错：embedding 数据体检与余弦相似度](2027/06-June/ai-tools/2027-06-02-embedding-validator.md) — ai-tools
+
 ## 2027-06-01
 
 - [均值被一个异常值带偏：用中位数与 MAD 做稳健异常检测](2027/06-June/trends/2027-06-01-robust-zscore.md) — trends
