@@ -305,6 +305,7 @@
 
 ## Open Source
 
+- 2027-04-01 — [SECURITY.md 检查：支持版本、报告渠道与响应时限](2027/04-April/open-source/2027-04-01-security-policy-check.md)
 - 2027-03-24 — [requirements.txt 固定版本检查：==、范围与未固定依赖](2027/03-March/open-source/2027-03-24-requirements-pin-check.md)
 - 2027-03-16 — [Issue 模板校验：frontmatter 字段与表单结构](2027/03-March/open-source/2027-03-16-issue-template-check.md)
 - 2027-03-07 — [拿到一个 LICENSE 文件：识别协议与版权年份](2027/03-March/open-source/2027-03-07-license-identify.md)

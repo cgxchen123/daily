@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-04-01
+
+- [SECURITY.md 检查：支持版本、报告渠道与响应时限](2027/04-April/open-source/2027-04-01-security-policy-check.md) — open-source
+
 ## 2027-03-31
 
 - [解析 Retry-After：秒数、HTTP 日期与等待上限](2027/03-March/automation/2027-03-31-retry-after.md) — automation
