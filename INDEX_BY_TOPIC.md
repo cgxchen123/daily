@@ -120,6 +120,7 @@
 
 ## Security
 
+- 2027-03-12 — [HS256 JWT 校验：签名、算法白名单与声明检查](2027/03-March/security/2027-03-12-jwt-claims-check.md)
 - 2027-03-04 — [HTTP 安全响应头巡检：CSP、HSTS 与版本泄露](2027/03-March/security/2027-03-04-security-headers-audit.md)
 - 2027-02-26 — [API Key 别用 random 生成：secrets 与熵校验](2027/02-February/security/2027-02-26-token-gen.md)
 - 2027-02-20 — [用户给的 URL 别直接请求：SSRF 防护检查](2027/02-February/security/2027-02-20-ssrf-guard.md)

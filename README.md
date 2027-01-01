@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：437
-- 最后更新：2027-01-01（最新归档文章日期：2027-03-11）
+- 总文章数：438
+- 最后更新：2027-01-01（最新归档文章日期：2027-03-12）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 56、ai-tools 55、security 54、git-github 54、automation 54、open-source 54、engineering 56、trends 54
+- 分类统计：python 56、ai-tools 55、security 55、git-github 54、automation 54、open-source 54、engineering 56、trends 54
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-03-11，共 435 个已覆盖自然日；现有文章文件 437 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-03-12，共 436 个已覆盖自然日；现有文章文件 438 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-03-12 — HS256 JWT 校验：签名、算法白名单与声明检查](2027/03-March/security/2027-03-12-jwt-claims-check.md)
 - [2027-03-11 — 提示词模板变量校验：缺失、多余与转义大括号](2027/03-March/ai-tools/2027-03-11-prompt-template-check.md)
 - [2027-03-10 — 带过期时间的租约锁：获取、续约与抢占](2027/03-March/engineering/2027-03-10-lease-lock.md)
 - [2027-03-09 — 金额分摊别用浮点数：Decimal 均分与按权重分配](2027/03-March/python/2027-03-09-money-split.md)
@@ -176,6 +177,7 @@
 
 ## 按日期浏览
 
+- [2027-03-12](INDEX_BY_DATE.md#2027-03-12)
 - [2027-03-11](INDEX_BY_DATE.md#2027-03-11)
 - [2027-03-10](INDEX_BY_DATE.md#2027-03-10)
 - [2027-03-09](INDEX_BY_DATE.md#2027-03-09)

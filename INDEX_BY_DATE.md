@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-03-12
+
+- [HS256 JWT 校验：签名、算法白名单与声明检查](2027/03-March/security/2027-03-12-jwt-claims-check.md) — security
+
 ## 2027-03-11
 
 - [提示词模板变量校验：缺失、多余与转义大括号](2027/03-March/ai-tools/2027-03-11-prompt-template-check.md) — ai-tools
