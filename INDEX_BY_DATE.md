@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-06-12
+
+- [配置对象别到处传 dict：dataclass 的不可变、校验与替换](2027/06-June/python/2027-06-12-dataclass-config.md) — python
+
 ## 2027-06-11
 
 - [低优先级任务别饿死：优先级队列加等待老化](2027/06-June/engineering/2027-06-11-priority-aging-scheduler.md) — engineering
