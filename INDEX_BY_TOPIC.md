@@ -401,6 +401,7 @@
 
 ## Engineering
 
+- 2027-05-18 — [模块之间别互相 import：同步事件总线与异常隔离](2027/05-May/engineering/2027-05-18-event-bus.md)
 - 2027-05-10 — [并发更新别互相覆盖：版本号与 CAS 乐观锁](2027/05-May/engineering/2027-05-10-optimistic-lock.md)
 - 2027-05-02 — [海量定时任务别一个任务一个线程：时间轮定时器](2027/05-May/engineering/2027-05-02-timing-wheel.md)
 - 2027-04-24 — [读多写少别全用互斥锁：写优先的读写锁实现](2027/04-April/engineering/2027-04-24-rwlock.md)

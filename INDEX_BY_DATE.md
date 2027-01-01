@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-05-18
+
+- [模块之间别互相 import：同步事件总线与异常隔离](2027/05-May/engineering/2027-05-18-event-bus.md) — engineering
+
 ## 2027-05-17
 
 - [流式响应别只拼 content：增量 delta 与 tool_calls 分片合并](2027/05-May/ai-tools/2027-05-17-stream-assemble.md) — ai-tools
