@@ -330,37 +330,37 @@
 
 ## 2026-10-11
 
-- [ai coding worktree isolation](2026/10-October/trends/2026-10-11-ai-coding-worktree-isolation.md) — trends
-- [rag retrieval offline evaluation](2026/10-October/trends/2026-10-11-rag-retrieval-offline-evaluation.md) — trends
+- [AI 编码任务并行时，别共用一个工作目录：用 Git worktree 做隔离](2026/10-October/trends/2026-10-11-ai-coding-worktree-isolation.md) — trends
+- [RAG 检索效果别靠感觉：用 Recall@K 和 MRR 做离线回归](2026/10-October/trends/2026-10-11-rag-retrieval-offline-evaluation.md) — trends
 
 ## 2026-10-10
 
-- [python cli json errors](2026/10-October/engineering/2026-10-10-python-cli-json-errors.md) — engineering
+- [别让命令行工具只会报错：用 Python 统一日志、JSON 输出与退出码](2026/10-October/engineering/2026-10-10-python-cli-json-errors.md) — engineering
 
 ## 2026-10-09
 
-- [verify release sha256](2026/10-October/open-source/2026-10-09-verify-release-sha256.md) — open-source
+- [下载开源发布包后，先验 SHA-256：一个零依赖校验器](2026/10-October/open-source/2026-10-09-verify-release-sha256.md) — open-source
 
 ## 2026-10-08
 
-- [github actions permission auditor](2026/10-October/git-github/2026-10-08-github-actions-permission-auditor.md) — git-github
+- [别让 GitHub Actions 拿到多余权限：用 Python 做一个工作流审计器](2026/10-October/git-github/2026-10-08-github-actions-permission-auditor.md) — git-github
 
 ## 2026-10-07
 
-- [idempotent job lock](2026/10-October/automation/2026-10-07-idempotent-job-lock.md) — automation
-- [secret scanner](2026/10-October/security/2026-10-07-secret-scanner.md) — security
+- [定时任务最怕重复执行：用 SQLite 做一个可恢复的幂等锁](2026/10-October/automation/2026-10-07-idempotent-job-lock.md) — automation
+- [别等密钥泄漏后再处理：用 Python 做一个提交前的敏感信息扫描器](2026/10-October/security/2026-10-07-secret-scanner.md) — security
 
 ## 2026-10-06
 
-- [ai output contract](2026/10-October/ai-tools/2026-10-06-ai-output-contract.md) — ai-tools
+- [别只给 AI 写提示词：给输出加一个可验证的契约](2026/10-October/ai-tools/2026-10-06-ai-output-contract.md) — ai-tools
 
 ## 2026-10-05
 
-- [file deduplicator](2026/10-October/python/2026-10-05-file-deduplicator.md) — python
+- [别急着删文件：用 Python 做一个安全的重复文件扫描器](2026/10-October/python/2026-10-05-file-deduplicator.md) — python
 
 ## 2026-10-04
 
-- [ai agent approval gateway](2026/10-October/trends/2026-10-04-ai-agent-approval-gateway.md) — trends
+- [AI Agent 开始替你做事后，先给它加一扇可审批的门](2026/10-October/trends/2026-10-04-ai-agent-approval-gateway.md) — trends
 
 ## 2026-10-03
 
@@ -392,7 +392,7 @@
 
 ## 2026-09-26
 
-- [用 unittest mock 隔离外部依赖](2026/09-September/python/2026-09-26-用-unittest-mock-隔离外部依赖.md) — python
+- [用 unittest.mock 隔离外部依赖](2026/09-September/python/2026-09-26-用-unittest-mock-隔离外部依赖.md) — python
 
 ## 2026-09-25
 
@@ -552,7 +552,7 @@
 
 ## 2026-08-17
 
-- [使用 functools lru cache 缓存纯函数](2026/08-August/python/2026-08-17-使用-functools-lru-cache-缓存纯函数.md) — python
+- [使用 functools.lru_cache 缓存纯函数](2026/08-August/python/2026-08-17-使用-functools-lru-cache-缓存纯函数.md) — python
 
 ## 2026-08-16
 
@@ -888,7 +888,7 @@
 
 ## 2026-05-25
 
-- [用 functools partial 固定常用参数](2026/05-May/python/2026-05-25-用-functools-partial-固定常用参数.md) — python
+- [用 functools.partial 固定常用参数](2026/05-May/python/2026-05-25-用-functools-partial-固定常用参数.md) — python
 
 ## 2026-05-24
 
@@ -984,7 +984,7 @@
 
 ## 2026-05-01
 
-- [用 heapq 处理 Top K 问题](2026/05-May/python/2026-05-01-用-heapq-处理-Top-K-问题.md) — python
+- [用 heapq 处理 Top-K 问题](2026/05-May/python/2026-05-01-用-heapq-处理-Top-K-问题.md) — python
 
 ## 2026-04-30
 
@@ -1016,7 +1016,7 @@
 
 ## 2026-04-23
 
-- [用 functools lru cache 缓存纯函数](2026/04-April/python/2026-04-23-用-functools-lru-cache-缓存纯函数.md) — python
+- [用 functools.lru_cache 缓存纯函数](2026/04-April/python/2026-04-23-用-functools-lru-cache-缓存纯函数.md) — python
 
 ## 2026-04-22
 
@@ -1176,7 +1176,7 @@
 
 ## 2026-03-14
 
-- [用 collections Counter 统计频次](2026/03-March/python/2026-03-14-用-collections-Counter-统计频次.md) — python
+- [用 collections.Counter 统计频次](2026/03-March/python/2026-03-14-用-collections-Counter-统计频次.md) — python
 
 ## 2026-03-13
 
@@ -1248,7 +1248,7 @@
 
 ## 2026-02-24
 
-- [用 cherry pick 移植修复](2026/02-February/git-github/2026-02-24-用-cherry-pick-移植修复.md) — git-github
+- [用 cherry-pick 移植修复](2026/02-February/git-github/2026-02-24-用-cherry-pick-移植修复.md) — git-github
 
 ## 2026-02-23
 

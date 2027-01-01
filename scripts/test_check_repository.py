@@ -237,6 +237,28 @@ class IndexHeadingTests(unittest.TestCase):
         )
 
 
+class IndexTitleTests(unittest.TestCase):
+    REL = "2027/01-January/python/2027-01-01-a.md"
+    DATE_INDEX = f"## 2027-01-01\n\n- [A]({REL}) — python\n"
+    TOPIC_INDEX = f"## Python\n\n- 2027-01-01 — [A]({REL})\n"
+
+    def test_matching_titles_pass(self):
+        self.assertEqual(cr.check_index_titles(self.DATE_INDEX, self.TOPIC_INDEX, {self.REL: "A"}), [])
+
+    def test_date_index_title_mismatch_reported(self):
+        date_index = f"## 2027-01-01\n\n- [Old]({self.REL}) — python\n"
+        errors = cr.check_index_titles(date_index, self.TOPIC_INDEX, {self.REL: "A"})
+        self.assertEqual(errors, [f"INDEX_BY_DATE.md: title for {self.REL} does not match frontmatter title"])
+
+    def test_topic_index_title_mismatch_reported(self):
+        topic_index = f"## Python\n\n- 2027-01-01 — [Old]({self.REL})\n"
+        errors = cr.check_index_titles(self.DATE_INDEX, topic_index, {self.REL: "A"})
+        self.assertEqual(errors, [f"INDEX_BY_TOPIC.md: title for {self.REL} does not match frontmatter title"])
+
+    def test_unknown_article_skipped(self):
+        self.assertEqual(cr.check_index_titles(self.DATE_INDEX, self.TOPIC_INDEX, {}), [])
+
+
 class TodayTests(unittest.TestCase):
     def test_current_day_is_utc8_today(self):
         expected = datetime.now(timezone(timedelta(hours=8))).date()

@@ -392,3 +392,13 @@
 - 验证方式：python scripts/check_repository.py 输出 OK（366 个日期标题与 8 个分类标题均唯一且非空）；python -m unittest discover -s scripts -p "test_*.py" 58 项通过；repo-doctor 扫描 daily 0 findings。
 - 结果：check_repository.py OK；58 项测试通过；repo-doctor 0 findings。
 - 状态：已采用
+
+### IMP-038
+- 日期：2027-01-01
+- 问题：scripts/check_repository.py 校验 README「最新文章」标题与 frontmatter title 一致，但不校验 INDEX_BY_DATE.md 与 INDEX_BY_TOPIC.md 中文章链接文字；实际有 17 篇历史文章（2026-02 至 2026-10）的索引标题是早期英文 slug 或去标点写法，与 frontmatter title 不一致。
+- 证据等级：P0
+- 根因：索引检查只覆盖链接集合、分组与排序，没有覆盖链接文字。
+- 改动：scripts/check_repository.py 新增 check_index_titles(index_date, index_topic, article_titles)：两个索引中每篇文章的链接文字必须等于 frontmatter title，否则报「title for <rel> does not match frontmatter title」；main() 调用。修正 INDEX_BY_DATE.md 与 INDEX_BY_TOPIC.md 中 17 篇文章的链接文字（只改索引标题，不改文章内容）。scripts/test_check_repository.py 新增 IndexTitleTests 4 项（58 → 62）；README 用法、QUALITY_GATE.md E 节、REGRESSION_CHECKLIST.md 第 23 条与 ROADMAP 同步。
+- 验证方式：python scripts/check_repository.py 输出 OK（368 篇文章在两个索引中的标题全部与 frontmatter title 一致）；python -m unittest discover -s scripts -p "test_*.py" 62 项通过；repo-doctor 扫描 daily 0 findings。
+- 结果：check_repository.py OK；62 项测试通过；repo-doctor 0 findings。
+- 状态：已采用

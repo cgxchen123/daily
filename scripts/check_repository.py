@@ -281,6 +281,20 @@ def check_index_headings(index_date, index_topic):
     return errors
 
 
+INDEX_TITLE_RE = re.compile(r"\[([^\]]*)\]\(([^)]+)\)")
+
+
+def check_index_titles(index_date, index_topic, article_titles):
+    errors = []
+    for name, text in (("INDEX_BY_DATE.md", index_date), ("INDEX_BY_TOPIC.md", index_topic)):
+        for title, rel in INDEX_TITLE_RE.findall(text):
+            rel = rel.split("#")[0]
+            expected = article_titles.get(rel)
+            if expected is not None and title.strip() != expected:
+                errors.append(f"{name}: title for {rel} does not match frontmatter title")
+    return errors
+
+
 LATEST_ITEM_RE = re.compile(r"^- \[(\d{4}-\d{2}-\d{2}) — (.+)\]\(([^)]+)\)$")
 
 
@@ -504,6 +518,7 @@ def main(argv=None):
     errors.extend(check_index_grouping(index_date, index_topic))
     errors.extend(check_topic_order(index_topic))
     errors.extend(check_index_headings(index_date, index_topic))
+    errors.extend(check_index_titles(index_date, index_topic, article_titles))
 
     headings = re.findall(r"^## (\d{4}-\d{2}-\d{2})$", index_date, re.M)
     if headings != sorted(headings, reverse=True):
