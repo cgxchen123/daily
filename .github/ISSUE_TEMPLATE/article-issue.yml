@@ -1,0 +1,45 @@
+name: 文章问题反馈
+description: 反馈某篇文章中的错误、失效链接或不可运行的代码
+title: "[文章问题] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。提交前请先确认已有 issue 中没有相同问题；issue 中请只描述问题本身，不要粘贴任何密钥、Token 或个人信息。
+  - type: input
+    id: article
+    attributes:
+      label: 文章路径或标题
+      description: 文章在仓库中的路径，或文章标题
+      placeholder: 2026/01-January/python/2026-01-01-xxx.md
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 问题类型
+      options:
+        - 代码无法运行或输出与文章不符
+        - 事实、结论或引用有误
+        - 链接失效或指向错误
+        - 索引、统计或 README 不一致
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 问题描述
+      description: 请写明具体位置（章节、命令或行号）以及实际看到的结果。
+    validations:
+      required: true
+  - type: textarea
+    id: verify
+    attributes:
+      label: 复现或验证方式（可选）
+      description: 运行环境、执行的命令和报错信息；如已核对官方文档，可附上来源链接。
+  - type: input
+    id: suggestion
+    attributes:
+      label: 建议的修正（可选）
