@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-06-06
+
+- [整点任务别一起冲：按哈希错峰分配调度偏移](2027/06-June/automation/2027-06-06-stagger-schedule.md) — automation
+
 ## 2027-06-05
 
 - [reset 之后后悔了：解析 git reflog 找回丢失的提交](2027/06-June/git-github/2027-06-05-reflog-recovery.md) — git-github
