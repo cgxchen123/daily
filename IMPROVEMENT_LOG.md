@@ -422,3 +422,13 @@
 - 验证方式：python scripts/check_repository.py 输出 OK（368 篇文章围栏闭合、表格列数一致）；python -m unittest discover -s scripts -p "test_*.py" 70 项通过；repo-doctor 扫描 daily 0 findings。
 - 结果：check_repository.py OK；70 项测试通过；repo-doctor 0 findings。
 - 状态：已采用
+
+### IMP-041
+- 日期：2027-01-02
+- 问题：scripts/check_repository.py 校验日期索引的标题、分组与链接文字，但不校验日期索引条目末尾的「— category」后缀与文章 frontmatter category 是否一致；分类改动后索引后缀可能过期而门禁不报。
+- 证据等级：P0
+- 根因：索引检查只覆盖标题、分组归属与链接文字。
+- 改动：scripts/check_repository.py 新增 check_index_date_categories(index_date, article_categories)：解析日期索引中以「- [」开头的条目，校验格式为「- [title](路径) — category」且 category 等于文章 frontmatter category，格式不符报「malformed entry」，不一致报「category X for 路径 does not match frontmatter category Y」；main() 传入由文章目录（已与 frontmatter 校验一致）构建的分类映射。scripts/test_check_repository.py 新增 IndexDateCategoryTests 4 项（70 → 74）；README 用法、ROADMAP、QUALITY_GATE.md E 节与 REGRESSION_CHECKLIST.md 第 26 条同步。
+- 验证方式：python scripts/check_repository.py 输出 OK（369 篇文章日期索引分类后缀一致）；python -m unittest discover -s scripts -p "test_*.py" 74 项通过；repo-doctor 扫描 daily 0 findings。
+- 结果：check_repository.py OK；74 项测试通过；repo-doctor 0 findings。
+- 状态：已采用

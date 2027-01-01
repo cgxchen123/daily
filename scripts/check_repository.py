@@ -360,6 +360,28 @@ def check_index_titles(index_date, index_topic, article_titles):
     return errors
 
 
+INDEX_DATE_ENTRY_RE = re.compile(r"^- \[([^\]]*)\]\(([^)]+)\) — ([a-z-]+)\s*$")
+
+
+def check_index_date_categories(index_date, article_categories):
+    errors = []
+    for line in index_date.splitlines():
+        line = line.strip()
+        if not line.startswith("- ["):
+            continue
+        match = INDEX_DATE_ENTRY_RE.match(line)
+        if not match:
+            errors.append(f"INDEX_BY_DATE.md: malformed entry: {line}")
+            continue
+        rel = match.group(2).split("#")[0]
+        expected = article_categories.get(rel)
+        if expected is not None and match.group(3) != expected:
+            errors.append(
+                f"INDEX_BY_DATE.md: category {match.group(3)} for {rel} does not match frontmatter category {expected}"
+            )
+    return errors
+
+
 LATEST_ITEM_RE = re.compile(r"^- \[(\d{4}-\d{2}-\d{2}) — (.+)\]\(([^)]+)\)$")
 
 
@@ -502,6 +524,7 @@ def main(argv=None):
     article_dates = []
     dated_articles = []
     article_titles = {}
+    article_categories = {}
 
     for rel in articles:
         path = ROOT / rel
@@ -540,6 +563,7 @@ def main(argv=None):
             if not frontmatter.get(key):
                 errors.append(f"{rel}: frontmatter missing {key}")
         article_titles[rel] = (frontmatter.get("title") or "").strip().strip("\"").strip("'")
+        article_categories[rel] = category
         if frontmatter.get("date") and frontmatter["date"] != file_date.isoformat():
             errors.append(f"{rel}: frontmatter date does not match filename")
         if frontmatter.get("category") and frontmatter["category"] != category:
@@ -586,6 +610,7 @@ def main(argv=None):
     errors.extend(check_topic_order(index_topic))
     errors.extend(check_index_headings(index_date, index_topic))
     errors.extend(check_index_titles(index_date, index_topic, article_titles))
+    errors.extend(check_index_date_categories(index_date, article_categories))
 
     headings = re.findall(r"^## (\d{4}-\d{2}-\d{2})$", index_date, re.M)
     if headings != sorted(headings, reverse=True):

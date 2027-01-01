@@ -304,6 +304,30 @@ class IndexTitleTests(unittest.TestCase):
         self.assertEqual(cr.check_index_titles(self.DATE_INDEX, self.TOPIC_INDEX, {}), [])
 
 
+class IndexDateCategoryTests(unittest.TestCase):
+    REL = "2027/01-January/python/2027-01-01-a.md"
+    DATE_INDEX = f"## 2027-01-01\n\n- [A]({REL}) — python\n"
+
+    def test_matching_category_passes(self):
+        self.assertEqual(cr.check_index_date_categories(self.DATE_INDEX, {self.REL: "python"}), [])
+
+    def test_category_mismatch_reported(self):
+        date_index = f"## 2027-01-01\n\n- [A]({self.REL}) — automation\n"
+        errors = cr.check_index_date_categories(date_index, {self.REL: "python"})
+        self.assertEqual(
+            errors,
+            [f"INDEX_BY_DATE.md: category automation for {self.REL} does not match frontmatter category python"],
+        )
+
+    def test_malformed_entry_reported(self):
+        date_index = f"## 2027-01-01\n\n- [A]({self.REL})\n"
+        errors = cr.check_index_date_categories(date_index, {self.REL: "python"})
+        self.assertEqual(errors, [f"INDEX_BY_DATE.md: malformed entry: - [A]({self.REL})"])
+
+    def test_unknown_article_skipped(self):
+        self.assertEqual(cr.check_index_date_categories(self.DATE_INDEX, {}), [])
+
+
 class TodayTests(unittest.TestCase):
     def test_current_day_is_utc8_today(self):
         expected = datetime.now(timezone(timedelta(hours=8))).date()
