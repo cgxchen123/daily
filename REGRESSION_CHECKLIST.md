@@ -35,6 +35,7 @@
 16. 文章中的 python 代码块能通过语法编译（shell 命令不标成 python）。
 17. frontmatter 的 tags 为非空列表、dependencies 为列表、series 为 null 或带双引号字符串。
 18. 日期索引标题按日期降序，主题索引每个分类内条目按日期降序。
+19. README「最新文章」列表为最新 N 篇文章，按日期倒序，日期与标题与文章一致。
 
 ## 失败处理
 

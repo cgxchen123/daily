@@ -242,6 +242,56 @@ def check_topic_order(index_topic):
     return errors
 
 
+LATEST_ITEM_RE = re.compile(r"^- \[(\d{4}-\d{2}-\d{2}) — (.+)\]\(([^)]+)\)$")
+
+
+def check_readme_latest(readme, article_titles):
+    errors = []
+    match = re.search(r"^## 最新文章\s*$(.*?)^## ", readme, re.S | re.M)
+    if not match:
+        return ["README.md: missing 最新文章 section"]
+    entries = []
+    for line in match.group(1).splitlines():
+        line = line.strip()
+        if not line.startswith("- "):
+            continue
+        item = LATEST_ITEM_RE.match(line)
+        if not item:
+            errors.append(f"README.md: malformed latest article entry: {line}")
+            continue
+        entries.append(item.groups())
+    if not entries:
+        return errors + ["README.md: no latest article entries"]
+    seen = set()
+    for date_text, title, rel in entries:
+        if rel in seen:
+            errors.append(f"README.md: duplicate latest article entry {rel}")
+        seen.add(rel)
+        if rel not in article_titles:
+            errors.append(f"README.md: latest article links to unknown article {rel}")
+            continue
+        if rel.split("/")[-1][:10] != date_text:
+            errors.append(f"README.md: latest article {rel} date {date_text} does not match filename")
+        expected_title = article_titles[rel]
+        if expected_title and title != expected_title:
+            errors.append(f"README.md: latest article {rel} title does not match frontmatter title")
+    dates = [date_text for date_text, _, _ in entries]
+    for previous, current in zip(dates, dates[1:]):
+        if current > previous:
+            errors.append(
+                f"README.md: latest articles are not in descending date order ({current} after {previous})"
+            )
+    ordered = sorted(article_titles, key=lambda rel: (rel.split("/")[-1][:10], rel), reverse=True)
+    expected = ordered[: len(entries)]
+    missing = sorted(set(expected) - seen)
+    extra = sorted(seen - set(expected))
+    if missing:
+        errors.append(f"README.md: latest articles missing {len(missing)} newer article(s), first: {missing[0]}")
+    if extra:
+        errors.append(f"README.md: latest articles include {len(extra)} older article(s), first: {extra[0]}")
+    return errors
+
+
 def check_future_dates(dated_articles, today):
     errors = []
     for rel, file_date in dated_articles:
@@ -262,6 +312,7 @@ def main(argv=None):
     category_counts = Counter()
     article_dates = []
     dated_articles = []
+    article_titles = {}
 
     for rel in articles:
         path = ROOT / rel
@@ -299,6 +350,7 @@ def main(argv=None):
         for key in REQUIRED_FRONTMATTER:
             if not frontmatter.get(key):
                 errors.append(f"{rel}: frontmatter missing {key}")
+        article_titles[rel] = (frontmatter.get("title") or "").strip().strip("\"").strip("'")
         if frontmatter.get("date") and frontmatter["date"] != file_date.isoformat():
             errors.append(f"{rel}: frontmatter date does not match filename")
         if frontmatter.get("category") and frontmatter["category"] != category:
@@ -316,6 +368,7 @@ def main(argv=None):
     errors.extend(check_future_dates(dated_articles, today))
 
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    errors.extend(check_readme_latest(readme, article_titles))
     index_date = (ROOT / "INDEX_BY_DATE.md").read_text(encoding="utf-8")
     index_topic = (ROOT / "INDEX_BY_TOPIC.md").read_text(encoding="utf-8")
 

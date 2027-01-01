@@ -232,6 +232,65 @@ class FutureDateTests(unittest.TestCase):
         entries = [("2027/01-January/open-source/2027-01-01-c.md", date(2027, 1, 1))]
         self.assertEqual(cr.check_future_dates(entries, date(2027, 1, 1)), [])
 
+class LatestArticleTests(unittest.TestCase):
+    def make_readme(self, entries):
+        lines = ["## 最新文章", ""]
+        for date_text, title, rel in entries:
+            lines.append(f"- [{date_text} — {title}]({rel})")
+        lines.append("")
+        lines.append("## 按主题浏览")
+        return "\n".join(lines) + "\n"
+
+    def test_matching_latest_entries_pass(self):
+        titles = {
+            "2026/10-October/python/2026-10-03-c.md": "标题 C",
+            "2026/10-October/python/2026-10-02-b.md": "标题 B",
+            "2026/10-October/python/2026-10-01-a.md": "标题 A",
+        }
+        readme = self.make_readme([
+            ("2026-10-03", "标题 C", "2026/10-October/python/2026-10-03-c.md"),
+            ("2026-10-02", "标题 B", "2026/10-October/python/2026-10-02-b.md"),
+        ])
+        self.assertEqual(cr.check_readme_latest(readme, titles), [])
+
+    def test_missing_newer_article_reported(self):
+        titles = {
+            "2026/10-October/python/2026-10-03-c.md": "标题 C",
+            "2026/10-October/python/2026-10-02-b.md": "标题 B",
+        }
+        readme = self.make_readme([("2026-10-02", "标题 B", "2026/10-October/python/2026-10-02-b.md")])
+        errors = cr.check_readme_latest(readme, titles)
+        self.assertIn("README.md: latest articles missing 1 newer article(s), first: 2026/10-October/python/2026-10-03-c.md", errors)
+
+    def test_older_article_reported(self):
+        titles = {
+            "2026/10-October/python/2026-10-03-c.md": "标题 C",
+            "2026/10-October/python/2026-10-02-b.md": "标题 B",
+            "2026/10-October/python/2026-10-01-a.md": "标题 A",
+        }
+        readme = self.make_readme([
+            ("2026-10-03", "标题 C", "2026/10-October/python/2026-10-03-c.md"),
+            ("2026-10-01", "标题 A", "2026/10-October/python/2026-10-01-a.md"),
+        ])
+        errors = cr.check_readme_latest(readme, titles)
+        self.assertIn("README.md: latest articles include 1 older article(s), first: 2026/10-October/python/2026-10-01-a.md", errors)
+
+    def test_title_and_order_mismatch_reported(self):
+        titles = {
+            "2026/10-October/python/2026-10-02-b.md": "标题 B",
+            "2026/10-October/python/2026-10-01-a.md": "标题 A",
+        }
+        readme = self.make_readme([
+            ("2026-10-01", "错误标题", "2026/10-October/python/2026-10-01-a.md"),
+            ("2026-10-02", "标题 B", "2026/10-October/python/2026-10-02-b.md"),
+        ])
+        errors = cr.check_readme_latest(readme, titles)
+        self.assertIn("README.md: latest article 2026/10-October/python/2026-10-01-a.md title does not match frontmatter title", errors)
+        self.assertTrue(any("not in descending date order" in error for error in errors))
+
+    def test_missing_section_reported(self):
+        self.assertEqual(cr.check_readme_latest("# README\n", {}), ["README.md: missing 最新文章 section"])
+
 
 if __name__ == "__main__":
     unittest.main()

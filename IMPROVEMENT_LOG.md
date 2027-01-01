@@ -352,3 +352,13 @@
 - 验证方式：python scripts/check_repository.py 输出 OK（368 篇全部通过）；python -m unittest discover -s scripts -p "test_*.py" 37 项通过；repo-doctor 扫描 daily 0 findings。
 - 结果：check_repository.py OK；37 项测试通过；repo-doctor 0 findings。
 - 状态：已采用
+
+### IMP-034
+- 日期：2027-01-01
+- 问题：scripts/check_repository.py 只检查 README 中的文章总数、分类统计、最新日期文章出现与本地链接存在，不校验 README「最新文章」列表是否为最新 N 篇、日期倒序、标题与 frontmatter title 一致；手工维护列表可能漏掉新文章或标题过期。
+- 证据等级：P0
+- 根因：README 最新文章列表没有纳入门禁。
+- 改动：scripts/check_repository.py 新增 check_readme_latest(readme, article_titles)：解析「## 最新文章」条目，校验格式、重复、未知文章、日期与文件名一致、标题与 frontmatter title 一致、日期非递增，且条目集合等于按日期倒序的最新 N 篇；main() 调用。scripts/test_check_repository.py 新增 LatestArticleTests 5 项（37 → 42）；README 用法、QUALITY_GATE.md E 节、REGRESSION_CHECKLIST.md 第 19 条与 ROADMAP 同步。
+- 验证方式：python scripts/check_repository.py 输出 OK（现有 80 条最新文章全部通过）；python -m unittest discover -s scripts -p "test_*.py" 42 项通过；repo-doctor 扫描 daily 0 findings。
+- 结果：check_repository.py OK；42 项测试通过；repo-doctor 0 findings。
+- 状态：已采用

@@ -57,6 +57,8 @@ README、INDEX_BY_TOPIC、INDEX_BY_DATE 中的每一个文章链接都必须能�
 
 日期索引中每篇文章必须归在文件名日期对应的 `## YYYY-MM-DD` 标题下，主题索引中每篇文章必须归在所属分类的标题下，同一分类不得跨标题重复；日期索引标题按日期降序，主题索引每个分类内条目按日期降序；scripts/check_repository.py 会校验分组归属与排序。
 
+README「最新文章」列表必须按日期倒序列出最新的 N 篇文章（N 为列表条目数），每条日期与文件名日期一致、标题与 frontmatter title 一致；scripts/check_repository.py 会校验。
+
 ## F. 证据等级
 
 - P0：实际执行结果、Git 提交、文件回读。
