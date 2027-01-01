@@ -4,15 +4,16 @@
 
 ## 仓库统计
 
-- 总文章数：483
-- 最后更新：2027-01-01（最新归档文章日期：2027-04-26）
+- 总文章数：484
+- 最后更新：2027-01-01（最新归档文章日期：2027-04-27）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 61、ai-tools 60、security 60、git-github 61、automation 60、open-source 60、engineering 61、trends 60
+- 分类统计：python 61、ai-tools 60、security 60、git-github 61、automation 61、open-source 60、engineering 61、trends 60
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-04-26，共 481 个已覆盖自然日；现有文章文件 483 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-04-27，共 482 个已覆盖自然日；现有文章文件 484 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
+- [2027-04-27 — 崩溃后别丢任务记录：JSONL 追加日志与尾部截断恢复](2027/04-April/automation/2027-04-27-jsonl-wal-recovery.md)
 - [2027-04-26 — 别在冲突中途乱提交：检测仓库是否处于 merge/rebase 进行中](2027/04-April/git-github/2027-04-26-git-state-check.md)
 - [2027-04-25 — IP 网段别用字符串前缀判断：ipaddress 做 CIDR 校验与归属判断](2027/04-April/python/2027-04-25-cidr-check.md)
 - [2027-04-24 — 读多写少别全用互斥锁：写优先的读写锁实现](2027/04-April/engineering/2027-04-24-rwlock.md)
@@ -222,6 +223,7 @@
 
 ## 按日期浏览
 
+- [2027-04-27](INDEX_BY_DATE.md#2027-04-27)
 - [2027-04-26](INDEX_BY_DATE.md#2027-04-26)
 - [2027-04-25](INDEX_BY_DATE.md#2027-04-25)
 - [2027-04-24](INDEX_BY_DATE.md#2027-04-24)

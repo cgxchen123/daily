@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-04-27
+
+- [崩溃后别丢任务记录：JSONL 追加日志与尾部截断恢复](2027/04-April/automation/2027-04-27-jsonl-wal-recovery.md) — automation
+
 ## 2027-04-26
 
 - [别在冲突中途乱提交：检测仓库是否处于 merge/rebase 进行中](2027/04-April/git-github/2027-04-26-git-state-check.md) — git-github
