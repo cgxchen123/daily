@@ -383,6 +383,7 @@
 
 ## Engineering
 
+- 2027-04-24 — [读多写少别全用互斥锁：写优先的读写锁实现](2027/04-April/engineering/2027-04-24-rwlock.md)
 - 2027-04-11 — [协作式取消令牌：检查点、回调与取消原因](2027/04-April/engineering/2027-04-11-cancel-token.md)
 - 2027-04-03 — [stale-while-revalidate 缓存：过期了也能先返回旧值](2027/04-April/engineering/2027-04-03-stale-cache.md)
 - 2027-03-26 — [特性开关求值：白名单、百分比分桶与默认值](2027/03-March/engineering/2027-03-26-feature-flag.md)

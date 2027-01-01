@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-04-24
+
+- [读多写少别全用互斥锁：写优先的读写锁实现](2027/04-April/engineering/2027-04-24-rwlock.md) — engineering
+
 ## 2027-04-23
 
 - [别再手写工具 JSON Schema：从 Python 函数签名自动生成](2027/04-April/ai-tools/2027-04-23-tool-schema-from-signature.md) — ai-tools
