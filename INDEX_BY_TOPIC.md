@@ -71,6 +71,7 @@
 
 ## AI Tools
 
+- 2027-06-10 — [工具返回的日志太长别整个塞回模型：头尾保留截断](2027/06-June/ai-tools/2027-06-10-tool-result-truncate.md)
 - 2027-06-02 — [向量维度不齐别等检索报错：embedding 数据体检与余弦相似度](2027/06-June/ai-tools/2027-06-02-embedding-validator.md)
 - 2027-05-25 — [模型说“根据资料 3”但资料只有 2 条：RAG 答案引用校验](2027/05-May/ai-tools/2027-05-25-citation-check.md)
 - 2027-05-17 — [流式响应别只拼 content：增量 delta 与 tool_calls 分片合并](2027/05-May/ai-tools/2027-05-17-stream-assemble.md)

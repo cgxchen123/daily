@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-06-10
+
+- [工具返回的日志太长别整个塞回模型：头尾保留截断](2027/06-June/ai-tools/2027-06-10-tool-result-truncate.md) — ai-tools
+
 ## 2027-06-09
 
 - [两个排名有多一致：Spearman 秩相关与并列处理](2027/06-June/trends/2027-06-09-spearman-rank-correlation.md) — trends
