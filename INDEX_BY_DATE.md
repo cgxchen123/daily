@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-03-16
+
+- [Issue 模板校验：frontmatter 字段与表单结构](2027/03-March/open-source/2027-03-16-issue-template-check.md) — open-source
+
 ## 2027-03-15
 
 - [两个排名有多一致：Kendall's tau-b 与并列处理](2027/03-March/trends/2027-03-15-kendall-tau.md) — trends
