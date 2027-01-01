@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-05-30
+
+- [npm 包名和版本别写错：审计 package.json 的必填字段](2027/05-May/open-source/2027-05-30-package-json-audit.md) — open-source
+
 ## 2027-05-29
 
 - [定时抓取别每次全量下载：If-None-Match 与 304 条件请求缓存](2027/05-May/automation/2027-05-29-conditional-fetch-cache.md) — automation
