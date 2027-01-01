@@ -1,5 +1,9 @@
 # 按日期索引
 
+## 2027-04-09
+
+- [提取模型输出里的代码块：语言标签、嵌套围栏与未闭合处理](2027/04-April/ai-tools/2027-04-09-code-block-extract.md) — ai-tools
+
 ## 2027-04-08
 
 - [Cronbach's alpha：多题项评测的一致性信度](2027/04-April/trends/2027-04-08-cronbach-alpha.md) — trends
