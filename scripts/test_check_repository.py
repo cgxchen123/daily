@@ -352,6 +352,36 @@ class IndexDateCategoryTests(unittest.TestCase):
         self.assertEqual(cr.check_index_date_categories(self.DATE_INDEX, {}), [])
 
 
+class IndexDateOrderTests(unittest.TestCase):
+    REL_A = "2027/01-January/python/2027-01-01-a.md"
+    REL_B = "2027/01-January/python/2027-01-01-b.md"
+
+    def test_ascending_filenames_pass(self):
+        date_index = f"## 2027-01-01\n\n- [A]({self.REL_A}) — python\n- [B]({self.REL_B}) — python\n"
+        self.assertEqual(cr.check_index_date_order(date_index), [])
+
+    def test_descending_filenames_reported(self):
+        date_index = f"## 2027-01-01\n\n- [B]({self.REL_B}) — python\n- [A]({self.REL_A}) — python\n"
+        self.assertEqual(
+            cr.check_index_date_order(date_index),
+            [
+                "INDEX_BY_DATE.md: 2027-01-01 entries are not in ascending filename order "
+                "(2027-01-01-a.md after 2027-01-01-b.md)"
+            ],
+        )
+
+    def test_order_resets_per_date_heading(self):
+        date_index = (
+            f"## 2027-01-01\n\n- [B]({self.REL_B}) — python\n\n"
+            "## 2026-12-31\n\n- [A](2026/12-December/python/2026-12-31-a.md) — python\n"
+        )
+        self.assertEqual(cr.check_index_date_order(date_index), [])
+
+    def test_malformed_entries_skipped(self):
+        date_index = "## 2027-01-01\n\n- [A](2027/01-January/python/2027-01-01-a.md)\n"
+        self.assertEqual(cr.check_index_date_order(date_index), [])
+
+
 class TodayTests(unittest.TestCase):
     def test_current_day_is_utc8_today(self):
         expected = datetime.now(timezone(timedelta(hours=8))).date()

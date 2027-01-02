@@ -404,6 +404,30 @@ def check_index_date_categories(index_date, article_categories):
     return errors
 
 
+def check_index_date_order(index_date):
+    errors = []
+    heading = None
+    previous = None
+    for line in index_date.splitlines():
+        if line.startswith("## "):
+            heading = line[3:].strip() or None
+            previous = None
+            continue
+        if heading is None:
+            continue
+        match = INDEX_DATE_ENTRY_RE.match(line.strip())
+        if not match:
+            continue
+        rel = match.group(2).split("#")[0]
+        name = rel.split("/")[-1]
+        if previous is not None and name < previous:
+            errors.append(
+                f"INDEX_BY_DATE.md: {heading} entries are not in ascending filename order ({name} after {previous})"
+            )
+        previous = name
+    return errors
+
+
 LATEST_ITEM_RE = re.compile(r"^- \[(\d{4}-\d{2}-\d{2}) — (.+)\]\(([^)]+)\)$")
 
 
@@ -636,6 +660,7 @@ def main(argv=None):
     errors.extend(check_index_headings(index_date, index_topic))
     errors.extend(check_index_titles(index_date, index_topic, article_titles))
     errors.extend(check_index_date_categories(index_date, article_categories))
+    errors.extend(check_index_date_order(index_date))
 
     headings = re.findall(r"^## (\d{4}-\d{2}-\d{2})$", index_date, re.M)
     if headings != sorted(headings, reverse=True):

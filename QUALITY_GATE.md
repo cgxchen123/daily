@@ -65,6 +65,8 @@ README「最新文章」列表必须按日期倒序列出最新的 N 篇文章�
 
 主题索引条目的日期（`- YYYY-MM-DD — ...`）必须与链接文章文件名日期一致；scripts/check_repository.py 会校验。
 
+日期索引中同一日期标题下的条目必须按链接文件名升序排列；scripts/check_repository.py 会校验。
+
 文章正文的 Markdown 标题层级不得跳级（如 H1 后直接出现 H3）；scripts/check_repository.py 会校验。
 
 文章正文的 Markdown 代码围栏（``` 或 ~~~）必须成对闭合，表格的表头行与分隔行列数必须一致；scripts/check_repository.py 会校验。

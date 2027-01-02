@@ -442,3 +442,13 @@
 - 验证方式：python scripts/check_repository.py 输出 OK（369 篇文章主题索引日期与文件名一致）；python -m unittest discover -s scripts -p "test_*.py" 78 项通过；repo-doctor 扫描 daily 0 findings。
 - 结果：check_repository.py OK；78 项测试通过；repo-doctor 0 findings。
 - 状态：已采用
+
+### IMP-043
+- 日期：2027-01-02
+- 问题：scripts/check_repository.py 校验日期索引的分组归属、日期标题与分类后缀，但不校验同一日期标题下多篇条目的顺序；同一天存在两篇文章时日期索引顺序写乱门禁不报。
+- 证据等级：P0
+- 根因：日期索引检查只覆盖标题、日期与分类，没有分组内顺序检查。
+- 改动：scripts/check_repository.py 新增 check_index_date_order(index_date)：解析日期索引条目 `- [title](路径) — category`，在同一 `## YYYY-MM-DD` 标题下比较链接文件名，出现比前一条更小的文件名时报「entries are not in ascending filename order」；main() 调用该检查。scripts/test_check_repository.py 新增 IndexDateOrderTests 4 项（78 → 82）；ROADMAP、QUALITY_GATE.md E 节与 REGRESSION_CHECKLIST.md 第 28 条同步。
+- 验证方式：python scripts/check_repository.py 输出 OK（369 篇文章日期索引同日条目按文件名升序）；python -m unittest discover -s scripts -p "test_*.py" 82 项通过；repo-doctor 扫描 daily 0 findings。
+- 结果：check_repository.py OK；82 项测试通过；repo-doctor 0 findings。
+- 状态：已采用
