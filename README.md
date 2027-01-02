@@ -245,3 +245,18 @@ python scripts/check_repository.py
 
 [MIT](LICENSE)
 
+<!-- repo-stats:start -->
+## 仓库数据
+
+| 指标 | 数量 |
+| --- | ---: |
+| 收藏（Stars） | 0 |
+| 关注（Watchers） | 0 |
+| 复刻（Forks） | 0 |
+| 最近 14 天浏览（独立访客） | 0（0） |
+| 累计浏览 | 0 |
+| 最近 14 天克隆（独立克隆） | 1559（256） |
+| 累计克隆 | 1559 |
+
+<sub>数据来自 GitHub Traffic API；最近 14 天由 GitHub 提供，累计值由每日自动记录。最后更新：2027-01-02</sub>
+<!-- repo-stats:end -->
