@@ -382,6 +382,31 @@ class IndexDateOrderTests(unittest.TestCase):
         self.assertEqual(cr.check_index_date_order(date_index), [])
 
 
+class ImprovementLogDateTests(unittest.TestCase):
+    LOG = "### IMP-001\n- 日期：2027-01-02\n- 状态：已采用\n"
+
+    def test_valid_past_and_today_dates_pass(self):
+        self.assertEqual(cr.check_improvement_log_dates(self.LOG, date(2027, 1, 2)), [])
+
+    def test_future_date_reported(self):
+        log = "### IMP-001\n- 日期：2027-01-03\n- 状态：已采用\n"
+        self.assertEqual(
+            cr.check_improvement_log_dates(log, date(2027, 1, 2)),
+            ["IMPROVEMENT_LOG.md: IMP-001 date 2027-01-03 is in the future (today is 2027-01-02)"],
+        )
+
+    def test_invalid_date_reported(self):
+        log = "### IMP-001\n- 日期：2027-13-40\n- 状态：已采用\n"
+        self.assertEqual(
+            cr.check_improvement_log_dates(log, date(2027, 1, 2)),
+            ["IMPROVEMENT_LOG.md: IMP-001 invalid date 2027-13-40"],
+        )
+
+    def test_entries_without_date_line_skipped(self):
+        log = "### IMP-001\n- 问题：早期格式没有日期行\n- 状态：已采用\n"
+        self.assertEqual(cr.check_improvement_log_dates(log, date(2027, 1, 2)), [])
+
+
 class TodayTests(unittest.TestCase):
     def test_current_day_is_utc8_today(self):
         expected = datetime.now(timezone(timedelta(hours=8))).date()

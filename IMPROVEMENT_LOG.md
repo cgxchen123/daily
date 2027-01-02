@@ -452,3 +452,13 @@
 - 验证方式：python scripts/check_repository.py 输出 OK（369 篇文章日期索引同日条目按文件名升序）；python -m unittest discover -s scripts -p "test_*.py" 82 项通过；repo-doctor 扫描 daily 0 findings。
 - 结果：check_repository.py OK；82 项测试通过；repo-doctor 0 findings。
 - 状态：已采用
+
+### IMP-044
+- 日期：2027-01-02
+- 问题：scripts/check_repository.py 校验文章日期不晚于今天，但不校验 IMPROVEMENT_LOG.md 中各 IMP 记录的「- 日期：」行；改进记录写成未来日期或非法日期时门禁不报。
+- 证据等级：P0
+- 根因：改进日志检查只覆盖编号唯一/连续与状态行。
+- 改动：scripts/check_repository.py 新增 check_improvement_log_dates(log_text, today)：解析每条 IMP 记录的 `- 日期：` 行，日期非法报「invalid date」，晚于今天（UTC+8）报「date X is in the future」；没有日期行的历史条目跳过；main() 传入 today 调用。scripts/test_check_repository.py 新增 ImprovementLogDateTests 4 项（82 → 86）；ROADMAP、QUALITY_GATE.md G 节与 REGRESSION_CHECKLIST.md 第 29 条同步。
+- 验证方式：python scripts/check_repository.py 输出 OK（369 篇文章与改进记录日期合法且不晚于今天）；python -m unittest discover -s scripts -p "test_*.py" 86 项通过；repo-doctor 扫描 daily 0 findings。
+- 结果：check_repository.py OK；86 项测试通过；repo-doctor 0 findings。
+- 状态：已采用

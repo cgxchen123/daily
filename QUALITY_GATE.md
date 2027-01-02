@@ -95,5 +95,5 @@ P3 不得单独支撑文章中的事实性结论。
 
 没有验证结果的规则只能标记为“候选”。
 
-改进日志 `IMPROVEMENT_LOG.md` 的 IMP 编号必须唯一且从 IMP-001 连续递增，每条记录包含「- 状态：」行；scripts/check_repository.py 会校验。
+改进日志 `IMPROVEMENT_LOG.md` 的 IMP 编号必须唯一且从 IMP-001 连续递增，每条记录包含「- 状态：」行；带「- 日期：」行的记录日期必须是合法 `YYYY-MM-DD` 且不晚于今天（UTC+8）；scripts/check_repository.py 会校验。
 

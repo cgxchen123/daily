@@ -4,7 +4,7 @@
 
 - 369 篇文章，覆盖 2026-01-01 至 2027-01-02 共 367 个自然日（2026-10-07、2026-10-11 各有 2 篇，按 12 小时发布窗口规则保留）。
 - 8 个固定分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends。
-- 质量门禁：`scripts/check_repository.py` 校验索引链接、分组归属、索引标题唯一性、索引标题与文章 title 一致性与日期排序、主题索引条目日期与文件名日期一致、日期索引分类后缀与 frontmatter category 一致、日期索引同日条目按文件名升序、frontmatter（含字段格式）与必需的一级标题一致、正文标题层级不跳级、Markdown 代码围栏闭合与表格列数一致、python 代码块语法、文章总数与分类统计、本地链接与锚点、README 统计行与最新文章列表、ROADMAP 状态、改进日志编号；CI（`Quality Gate`）在推送和拉取请求时运行。
+- 质量门禁：`scripts/check_repository.py` 校验索引链接、分组归属、索引标题唯一性、索引标题与文章 title 一致性与日期排序、主题索引条目日期与文件名日期一致、日期索引分类后缀与 frontmatter category 一致、日期索引同日条目按文件名升序、frontmatter（含字段格式）与必需的一级标题一致、正文标题层级不跳级、Markdown 代码围栏闭合与表格列数一致、python 代码块语法、文章总数与分类统计、本地链接与锚点、README 统计行与最新文章列表、ROADMAP 状态、改进日志编号与改进记录日期；CI（`Quality Gate`）在推送和拉取请求时运行。
 - 2026 年全年 365 个自然日已全部覆盖，2027-01-01 起继续每日更新；历史重复日期保留。
 
 ## 近期

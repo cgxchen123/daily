@@ -549,6 +549,28 @@ def check_improvement_log(log_text):
     return errors
 
 
+def check_improvement_log_dates(log_text, today):
+    errors = []
+    for block in re.split(r"^(?=### IMP-)", log_text, flags=re.M):
+        match = re.match(r"### IMP-(\d+)", block)
+        if not match:
+            continue
+        date_match = re.search(r"^- 日期：(.+)$", block, re.M)
+        if not date_match:
+            continue
+        value = date_match.group(1).strip()
+        try:
+            parsed = date.fromisoformat(value)
+        except ValueError:
+            errors.append(f"IMPROVEMENT_LOG.md: IMP-{int(match.group(1)):03d} invalid date {value}")
+            continue
+        if parsed > today:
+            errors.append(
+                f"IMPROVEMENT_LOG.md: IMP-{int(match.group(1)):03d} date {value} is in the future (today is {today.isoformat()})"
+            )
+    return errors
+
+
 def check_future_dates(dated_articles, today):
     errors = []
     for rel, file_date in dated_articles:
@@ -709,6 +731,7 @@ def main(argv=None):
     errors.extend(check_roadmap(roadmap, len(articles), article_dates))
     improvement_log = (ROOT / "IMPROVEMENT_LOG.md").read_text(encoding="utf-8")
     errors.extend(check_improvement_log(improvement_log))
+    errors.extend(check_improvement_log_dates(improvement_log, today))
 
     if errors:
         print(f"FAIL: {len(errors)} issue(s)")
