@@ -472,3 +472,13 @@
 - 验证方式：python scripts/check_repository.py 输出 OK（10 个根目录文档均在 README 链接）；python -m unittest discover -s scripts -p "test_*.py" 90 项通过；repo-doctor 扫描 daily 0 findings。
 - 结果：check_repository.py OK；90 项测试通过；repo-doctor 0 findings。
 - 状态：已采用
+
+### IMP-046
+- 日期：2027-01-02
+- 问题：部分历史文章的 frontmatter tags 含重复标签（如 `engineering, engineering, verification`），门禁只校验 tags 是非空列表，不检查重复与空项，36 篇文章的重复标签一直未被发现。
+- 证据等级：P0
+- 根因：check_frontmatter_fields 只检查 tags 的方括号与非空，没有解析列表元素。
+- 改动：scripts/check_repository.py 新增 check_frontmatter_tags(rel, tags)：解析 tags 列表元素，空项报「contains an empty tag」，重复项报「contains duplicate tag 'xxx'」；main() 调用该检查；修复 36 篇历史文章重复的 engineering 标签（tags 行去重，不改正文）。scripts/test_check_repository.py 新增 FrontmatterTagTests 5 项（90 → 95）；ROADMAP、QUALITY_GATE.md A 节与 REGRESSION_CHECKLIST.md 第 17 条同步。
+- 验证方式：python scripts/check_repository.py 输出 OK（369 篇文章 tags 无重复与空项）；python -m unittest discover -s scripts -p "test_*.py" 95 项通过；repo-doctor 扫描 daily 0 findings。
+- 结果：check_repository.py OK；95 项测试通过；repo-doctor 0 findings。
+- 状态：已采用

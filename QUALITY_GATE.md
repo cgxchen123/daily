@@ -11,7 +11,7 @@
 - 时效信息有当天可核验的一手来源。
 - 不使用虚假测试结果、虚假性能数字或不存在的 API。
 - 归档日期不得晚于发布当天：只写当天或过去日期，不预写未来文章；scripts/check_repository.py 会拒绝晚于今天（UTC+8）的文章日期。
-- frontmatter 字段格式：difficulty 取 beginner / intermediate / advanced，reading_time 以数字开头（如 `8` 或 `5 min`），python_version 形如 `"3.11+"`；tags 为非空列表，dependencies 为列表（可为 `[]`），series 为 `null` 或带双引号的字符串；scripts/check_repository.py 会校验这些格式。
+- frontmatter 字段格式：difficulty 取 beginner / intermediate / advanced，reading_time 以数字开头（如 `8` 或 `5 min`），python_version 形如 `"3.11+"`；tags 为非空列表且标签不重复、不含空项，dependencies 为列表（可为 `[]`），series 为 `null` 或带双引号的字符串；scripts/check_repository.py 会校验这些格式。
 - 文章必须有一级标题且与 frontmatter title 一致，缺失一级标题视为失败；scripts/check_repository.py 会校验。
 
 ## B. 代码

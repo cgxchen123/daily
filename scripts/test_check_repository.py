@@ -561,6 +561,32 @@ class ReadmeStatsTests(unittest.TestCase):
         self.assertEqual(len(errors), 4)
 
 
+class FrontmatterTagTests(unittest.TestCase):
+    def test_unique_tags_pass(self):
+        self.assertEqual(cr.check_frontmatter_tags("2027/01-January/python/x.md", "[python, testing]"), [])
+
+    def test_duplicate_tag_reported(self):
+        self.assertEqual(
+            cr.check_frontmatter_tags("2027/01-January/python/x.md", "[python, python, testing]"),
+            ["2027/01-January/python/x.md: frontmatter tags contains duplicate tag 'python'"],
+        )
+
+    def test_empty_tag_reported(self):
+        self.assertEqual(
+            cr.check_frontmatter_tags("2027/01-January/python/x.md", "[python, ]"),
+            ["2027/01-January/python/x.md: frontmatter tags contains an empty tag"],
+        )
+
+    def test_empty_list_skips_tag_checks(self):
+        self.assertEqual(cr.check_frontmatter_tags("2027/01-January/python/x.md", "[]"), [])
+
+    def test_repository_articles_have_unique_tags(self):
+        for rel in cr.collect_articles():
+            text = (cr.ROOT / rel).read_text(encoding="utf-8")
+            frontmatter = cr.parse_frontmatter(text)
+            self.assertEqual(cr.check_frontmatter_tags(rel, frontmatter.get("tags", "")), [], rel)
+
+
 class ImprovementLogTests(unittest.TestCase):
     def test_sequential_entries_pass(self):
         log = "### IMP-001\n- 状态：已采用\n\n### IMP-002\n- 状态：候选\n"
