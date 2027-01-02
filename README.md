@@ -4,16 +4,17 @@
 
 ## 仓库统计
 
-- 总文章数：369 <!-- repo-doctor:count 369 "2026/**/*.md" "2027/**/*.md" -->
+- 总文章数：370 <!-- repo-doctor:count 370 "2026/**/*.md" "2027/**/*.md" -->
 - 最后更新：2027-01-02（最新归档文章日期：2027-01-02）
 - 覆盖分类：python、ai-tools、security、git-github、automation、open-source、engineering、trends
-- 分类统计：python 51、ai-tools 44、security 46、git-github 42、automation 46、open-source 42、engineering 50、trends 48
+- 分类统计：python 51、ai-tools 45、security 46、git-github 42、automation 46、open-source 42、engineering 50、trends 48
 - 起始日期：2026-01-01
-- 日期覆盖：2026-01-01 至 2027-01-02，共 367 个已覆盖自然日；现有文章文件 369 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇），未擅自删除历史文件。
+- 日期覆盖：2026-01-01 至 2027-01-02，共 367 个已覆盖自然日；现有文章文件 370 篇。2026 年全年 365 天已全部覆盖；历史文件中 2026-10-07（2 篇）、2026-10-11（2 篇）、2027-01-02（2 篇），未擅自删除历史文件。
 
 ## 最新文章
 
 - [2027-01-02 — 启动脚本别用 sleep 猜时间：轮询等待依赖端口就绪并设置总时限](2027/01-January/automation/2027-01-02-wait-for-port-ready.md)
+- [2027-01-02 — 模型生成的 Python 别直接 exec：用 AST 白名单检查导入与危险调用](2027/01-January/ai-tools/2027-01-02-model-code-ast-check.md)
 - [2027-01-01 — 引入依赖前先查许可证兼容性：用规则矩阵挡住 GPL/AGPL 混入宽松项目](2027/01-January/open-source/2027-01-01-license-compatibility-check.md)
 - [2026-12-31 — 看起来一样的字符为什么不相等：比较与存储前先做 Unicode 规范化](2026/12-December/python/2026-12-31-unicode-normalization.md)
 - [2026-12-30 — .gitignore 别漏掉该忽略的：用简化匹配规则审计常见敏感与生成文件](2026/12-December/git-github/2026-12-30-gitignore-audit.md)
@@ -92,7 +93,6 @@
 - [2026-10-18 — 让配置错误尽早暴露：在程序启动时集中验证](2026/10-October/engineering/2026-10-18-startup-config-validation.md)
 - [2026-10-17 — 引入开源依赖前先做清单：版本、许可证与来源都要留证](2026/10-October/open-source/2026-10-17-dependency-inventory.md)
 - [2026-10-16 — 接口失败别无限重试：实现带上限的指数退避](2026/10-October/automation/2026-10-16-bounded-retry-backoff.md)
-- [2026-10-15 — 提交前先看清改了什么：用 Git diff 降低误提交](2026/10-October/git-github/2026-10-15-review-staged-diff.md)
 
 ## 按主题浏览
 
@@ -245,18 +245,3 @@ python scripts/check_repository.py
 
 [MIT](LICENSE)
 
-<!-- repo-stats:start -->
-## 仓库数据
-
-| 指标 | 数量 |
-| --- | ---: |
-| 收藏（Stars） | 0 |
-| 关注（Watchers） | 0 |
-| 复刻（Forks） | 0 |
-| 最近 14 天浏览（独立访客） | 0（0） |
-| 累计浏览 | 0 |
-| 最近 14 天克隆（独立克隆） | 1559（256） |
-| 累计克隆 | 1559 |
-
-<sub>数据来自 GitHub Traffic API；最近 14 天由 GitHub 提供，累计值由每日自动记录。最后更新：2027-01-02</sub>
-<!-- repo-stats:end -->

@@ -2,6 +2,7 @@
 
 ## 2027-01-02
 
+- [模型生成的 Python 别直接 exec：用 AST 白名单检查导入与危险调用](2027/01-January/ai-tools/2027-01-02-model-code-ast-check.md) — ai-tools
 - [启动脚本别用 sleep 猜时间：轮询等待依赖端口就绪并设置总时限](2027/01-January/automation/2027-01-02-wait-for-port-ready.md) — automation
 
 ## 2027-01-01

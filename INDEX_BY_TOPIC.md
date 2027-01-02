@@ -56,6 +56,7 @@
 
 ## AI Tools
 
+- 2027-01-02 — [模型生成的 Python 别直接 exec：用 AST 白名单检查导入与危险调用](2027/01-January/ai-tools/2027-01-02-model-code-ast-check.md)
 - 2026-12-21 — [上下文快满了？用可解释的字符规则估算 token 并裁剪消息](2026/12-December/ai-tools/2026-12-21-token-estimate-and-trim.md)
 - 2026-12-11 — [Agent 别在同一个工具调用上打转：用步数上限与重复调用检测兜底](2026/12-December/ai-tools/2026-12-11-agent-call-guard.md)
 - 2026-12-06 — [流式响应别用 split 硬切：按规范解析 SSE 事件流](2026/12-December/ai-tools/2026-12-06-sse-event-stream-parser.md)
