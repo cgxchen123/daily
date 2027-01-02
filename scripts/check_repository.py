@@ -169,6 +169,26 @@ def check_frontmatter_tags(rel, tags):
     return errors
 
 
+def check_frontmatter_dependencies(rel, dependencies):
+    errors = []
+    if not (dependencies.startswith("[") and dependencies.endswith("]")):
+        return errors
+    body = dependencies[1:-1].strip()
+    if not body:
+        return errors
+    items = [item.strip() for item in body.split(",")]
+    if any(not item for item in items):
+        errors.append(f"{rel}: frontmatter dependencies contains an empty item")
+    seen = set()
+    for item in items:
+        if not item:
+            continue
+        if item in seen:
+            errors.append(f"{rel}: frontmatter dependencies contains duplicate item '{item}'")
+        seen.add(item)
+    return errors
+
+
 def check_title_heading(rel, title, text):
     end = text.find("\n---", 3)
     body = text[end + 4:] if end != -1 else text
@@ -668,6 +688,7 @@ def main(argv=None):
             errors.append(f"{rel}: frontmatter category does not match directory")
         errors.extend(check_frontmatter_fields(rel, frontmatter))
         errors.extend(check_frontmatter_tags(rel, frontmatter.get("tags", "")))
+        errors.extend(check_frontmatter_dependencies(rel, frontmatter.get("dependencies", "")))
         errors.extend(check_title_heading(rel, frontmatter.get("title", ""), text))
         errors.extend(check_heading_levels(rel, text))
         errors.extend(check_markdown_structure(rel, text))

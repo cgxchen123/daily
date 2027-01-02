@@ -561,6 +561,32 @@ class ReadmeStatsTests(unittest.TestCase):
         self.assertEqual(len(errors), 4)
 
 
+class DependencyListTests(unittest.TestCase):
+    def test_unique_dependencies_pass(self):
+        self.assertEqual(cr.check_frontmatter_dependencies("2027/01-January/python/x.md", "[requests, numpy]"), [])
+
+    def test_duplicate_dependency_reported(self):
+        self.assertEqual(
+            cr.check_frontmatter_dependencies("2027/01-January/python/x.md", "[requests, requests, numpy]"),
+            ["2027/01-January/python/x.md: frontmatter dependencies contains duplicate item 'requests'"],
+        )
+
+    def test_empty_dependency_reported(self):
+        self.assertEqual(
+            cr.check_frontmatter_dependencies("2027/01-January/python/x.md", "[requests, ]"),
+            ["2027/01-January/python/x.md: frontmatter dependencies contains an empty item"],
+        )
+
+    def test_empty_list_skips_dependency_checks(self):
+        self.assertEqual(cr.check_frontmatter_dependencies("2027/01-January/python/x.md", "[]"), [])
+
+    def test_repository_articles_have_unique_dependencies(self):
+        for rel in cr.collect_articles():
+            text = (cr.ROOT / rel).read_text(encoding="utf-8")
+            frontmatter = cr.parse_frontmatter(text)
+            self.assertEqual(cr.check_frontmatter_dependencies(rel, frontmatter.get("dependencies", "")), [], rel)
+
+
 class FrontmatterTagTests(unittest.TestCase):
     def test_unique_tags_pass(self):
         self.assertEqual(cr.check_frontmatter_tags("2027/01-January/python/x.md", "[python, testing]"), [])

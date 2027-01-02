@@ -482,3 +482,13 @@
 - 验证方式：python scripts/check_repository.py 输出 OK（369 篇文章 tags 无重复与空项）；python -m unittest discover -s scripts -p "test_*.py" 95 项通过；repo-doctor 扫描 daily 0 findings。
 - 结果：check_repository.py OK；95 项测试通过；repo-doctor 0 findings。
 - 状态：已采用
+
+### IMP-047
+- 日期：2027-01-02
+- 问题：文章 frontmatter 的 dependencies 列表与 tags 一样只校验方括号，不检查元素重复与空项；写错依赖列表（如重复条目）时门禁不报。
+- 证据等级：P0
+- 根因：check_frontmatter_fields 只检查 dependencies 的方括号，没有解析列表元素。
+- 改动：scripts/check_repository.py 新增 check_frontmatter_dependencies(rel, dependencies)：解析 dependencies 列表元素，空项报「contains an empty item」，重复项报「contains duplicate item 'xxx'」；空列表 `[]` 跳过；main() 调用该检查。scripts/test_check_repository.py 新增 DependencyListTests 5 项（95 → 100）；ROADMAP、QUALITY_GATE.md A 节与 REGRESSION_CHECKLIST.md 第 17 条同步。
+- 验证方式：python scripts/check_repository.py 输出 OK（369 篇文章 dependencies 无重复与空项）；python -m unittest discover -s scripts -p "test_*.py" 100 项通过；repo-doctor 扫描 daily 0 findings。
+- 结果：check_repository.py OK；100 项测试通过；repo-doctor 0 findings。
+- 状态：已采用
