@@ -529,6 +529,14 @@ def check_readme_stats(readme, article_dates, article_count):
     return errors
 
 
+def check_readme_docs(readme, doc_names):
+    errors = []
+    for name in sorted(doc_names):
+        if f"]({name})" not in readme:
+            errors.append(f"README.md: missing link to {name}")
+    return errors
+
+
 def check_improvement_log(log_text):
     errors = []
     numbers = [int(n) for n in re.findall(r"^### IMP-(\d+)", log_text, re.M)]
@@ -655,6 +663,8 @@ def main(argv=None):
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     errors.extend(check_readme_latest(readme, article_titles))
     errors.extend(check_readme_stats(readme, article_dates, len(articles)))
+    root_docs = sorted(path.name for path in ROOT.glob("*.md") if path.name != "README.md")
+    errors.extend(check_readme_docs(readme, root_docs))
     index_date = (ROOT / "INDEX_BY_DATE.md").read_text(encoding="utf-8")
     index_topic = (ROOT / "INDEX_BY_TOPIC.md").read_text(encoding="utf-8")
 

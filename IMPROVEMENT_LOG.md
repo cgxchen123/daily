@@ -462,3 +462,13 @@
 - 验证方式：python scripts/check_repository.py 输出 OK（369 篇文章与改进记录日期合法且不晚于今天）；python -m unittest discover -s scripts -p "test_*.py" 86 项通过；repo-doctor 扫描 daily 0 findings。
 - 结果：check_repository.py OK；86 项测试通过；repo-doctor 0 findings。
 - 状态：已采用
+
+### IMP-045
+- 日期：2027-01-02
+- 问题：根目录新增或改名文档后，README 可能漏掉链接，读者无法从首页找到该文档；门禁只校验 README 本地链接不悬空，不校验覆盖全部根目录文档。
+- 证据等级：P0
+- 根因：README 链接检查是单向的（README → 目标存在），没有反向覆盖检查。
+- 改动：scripts/check_repository.py 新增 check_readme_docs(readme, doc_names)：根目录每个 `.md`（README.md 自身除外）必须在 README 中以 `(文件名)` 链接出现，缺失报「README.md: missing link to 文件名」；main() 收集根目录 Markdown 后调用。scripts/test_check_repository.py 新增 ReadmeDocLinkTests 4 项（86 → 90）；ROADMAP、QUALITY_GATE.md G 节与 REGRESSION_CHECKLIST.md 第 30 条同步。
+- 验证方式：python scripts/check_repository.py 输出 OK（10 个根目录文档均在 README 链接）；python -m unittest discover -s scripts -p "test_*.py" 90 项通过；repo-doctor 扫描 daily 0 findings。
+- 结果：check_repository.py OK；90 项测试通过；repo-doctor 0 findings。
+- 状态：已采用

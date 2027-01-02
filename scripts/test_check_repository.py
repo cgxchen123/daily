@@ -407,6 +407,26 @@ class ImprovementLogDateTests(unittest.TestCase):
         self.assertEqual(cr.check_improvement_log_dates(log, date(2027, 1, 2)), [])
 
 
+class ReadmeDocLinkTests(unittest.TestCase):
+    def test_all_docs_linked_pass(self):
+        readme = "见 [A](A.md) 与 [B](B.md)。\n"
+        self.assertEqual(cr.check_readme_docs(readme, ["A.md", "B.md"]), [])
+
+    def test_missing_doc_link_reported(self):
+        readme = "见 [A](A.md)。\n"
+        self.assertEqual(cr.check_readme_docs(readme, ["A.md", "B.md"]), ["README.md: missing link to B.md"])
+
+    def test_plain_text_mention_not_enough(self):
+        readme = "见 B.md 说明。\n"
+        self.assertEqual(cr.check_readme_docs(readme, ["B.md"]), ["README.md: missing link to B.md"])
+
+    def test_repository_readme_links_all_docs(self):
+        readme = (cr.ROOT / "README.md").read_text(encoding="utf-8")
+        doc_names = sorted(path.name for path in cr.ROOT.glob("*.md") if path.name != "README.md")
+        self.assertTrue(doc_names)
+        self.assertEqual(cr.check_readme_docs(readme, doc_names), [])
+
+
 class TodayTests(unittest.TestCase):
     def test_current_day_is_utc8_today(self):
         expected = datetime.now(timezone(timedelta(hours=8))).date()
